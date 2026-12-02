@@ -1,14 +1,13 @@
 {
-  "cursor": 5,
-  "last_run": "2026-12-01T07:17:13.210104+00:00",
+  "cursor": 33,
+  "last_run": "2026-12-02T04:59:41.752537+00:00",
   "last_stats": {
     "profiles_total": 47,
-    "requests": 28,
-    "entries_seen": 133,
+    "requests": 10,
+    "entries_seen": 114,
     "accepted": 80,
-    "duplicates": 47,
-    "request_failed": 7,
-    "editorial_rejected": 4,
-    "empty_feeds": 5
+    "duplicates": 29,
+    "editorial_rejected": 5,
+    "empty_feeds": 2
   }
 }
