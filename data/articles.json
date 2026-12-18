@@ -1,5 +1,555 @@
 [
   {
+    "id": "6c0a46be1d7d028c5eb4a92b",
+    "title": "David Martínez vuelve a River: la postura del club con el defensor para el 2027",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGtKRXZYUzJVT2ZaZGJ1bFBhWkR6VVBtR2dJUDF5MFdPaDk1LVVOYkZaREs2LXQzRU1RdHk1QnU0M2wyRjZydS10Z2RfbThWX3VPQ0RlUmFLaG1RUm94UkRyZll2anYybVNhUXhveHBnc2RQUHF1MHI2V1duRkRGc3hXOE42U0NOVFUxSWlPNW5Kb0tEb2xTeUxR?oc=5",
+    "published": "2026-12-18T11:48:59+00:00",
+    "description": "David Martínez vuelve a River: la postura del club con el defensor para el 2027 El Intransigente",
+    "source": "El Intransigente",
+    "category": "ufc_mma",
+    "athlete": "David Martínez",
+    "score": 0
+  },
+  {
+    "id": "0adbfe750daf8abb6b6ec69f",
+    "title": "Alberto Contador critica el supuesto fichaje de Seixas por UAE y pide a la UCI que se pronuncie",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUFDQzNmcFdxbDg2a0t6dG9wR0VkdzRzU2NZMkRlZzlYSlRFR2ptcXRxd0F2cHZHdy1GV2xxNVR6X0FGM0F4aERONUEzbGFONEpjUGNYcHFjOFVXY1o4RWdCSGVxNDhBbW5GYWRCMmNVanN4dVlzamRSTFAwbjI2cjZXNWY4ZmlVSjFFcWRuMG1nOUQxU25FZ1RwYkZWTzRyWEFZVGs3WExTMnZlZTBlTkJWQXY1cWEtUWVOMHpIUUNIN25VUEFZMA?oc=5",
+    "published": "2026-12-18T10:22:00+00:00",
+    "description": "Alberto Contador critica el supuesto fichaje de Seixas por UAE y pide a la UCI que se pronuncie Ciclismoaldia.es",
+    "source": "Ciclismoaldia.es",
+    "category": "ciclismo",
+    "athlete": "Isaac del Toro",
+    "score": 3
+  },
+  {
+    "id": "6910b79351b1699b635df26a",
+    "title": "Verstappen and Perez react to ‘hairy’ battle in Austria",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT3RTT1lVV1d2bTYxVi1nQ21VNFhQb2JiNk1nSkNGVWpKVDlRVllMS1hEUDhtV1FyOGJZcjRZYkxmZFdMUHBlMDdJTzR2VzdjZHdOeVM4a08wLWdPNlFIeGxMMUFfSWpZUkF0NzZaYmFSWlV3QVBiRmdBelhMeHZmYm5UQnhwSFZkVUltU212LXFiMFZoSnlxRV9WTWk0aTdrMkhLLXhEb2ZpUDAzdUdQX3lUNjc0Q2h4Z2R0RjZIbGVwUmxpOENOeGVvTVlNd0VEb3JXRVpHWHd6bmVGSE9FNXJuRHhUcHFqdklpVVRIOVRFbEF1cVFSYg?oc=5",
+    "published": "2026-12-18T10:16:23+00:00",
+    "description": "Verstappen and Perez react to ‘hairy’ battle in Austria Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "d694de51a2d330187d3a6831",
+    "title": "Perez reveals he's had an approach from a rival team amid Vettel to Racing Point rumours",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSmFjdng5Mm50UjFLTzhJZ2NiSEIwLWV0QmlMdXZhcDFza2JDRWt6WE9mNWRWeGxlSklJbnNNX3NBV1N6cnZTSGx0eUZDcFlYbXVLMjNmSllEMDk1ajRSNGJrclR6VXZ0UkdmYlpLckZrelhvR3ZpMmxNYm9MY2JURFN4QTBaM1R4Y2s2RzNqRE5VMlJGaGhlZXR5cGVaODFNZnNhOXA5UjNuS2hhVEI3Z2s0eHlRbElhMHFhbjhJY2pDVVp0cXNpc0dSZnk5c29qT3RVLTlmWWF0MVZhcVV1Z2tBNEpKQTdYLWd0TjMzNVRTcnlTVDROcks0c2pwMUtXbEh2MDI4UTJEaHVjZ1hwOHBXQUNvdw?oc=5",
+    "published": "2026-12-18T10:12:22+00:00",
+    "description": "Perez reveals he's had an approach from a rival team amid Vettel to Racing Point rumours Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 3
+  },
+  {
+    "id": "b015cfb2a9a7e0460dd99c30",
+    "title": "Racing Point's Sergio Perez says he ‘didn’t understand the strategy’ that left him P10 in 2020 Belgian GP | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRHZKb2M2QzNqOE5xQWVhQzVLT09QdUxJR0lyd2gtdUtBSXJmSkxMTUNWamUyeV9fOG4zbEowaFVscTd3MGl1LWJfb2xDLWIwXzktV0Y0VzVlVXZzZzFBQTg0Q1JHR2tIS2J3SHB2UzVOc1Jfc1lyVlJPRTVhdS1KV3FLMDZkSkd4YVdac3dXRG9zZExXTC1tUFVUMVY5WUZWMWZhWVA0RU1rOXpHa0lhdEljcHhZZ3g1ZDZuUVNMRlZwdXhvSWZLaGgzM2UzaWR0N09NMkJtR1JHOTFV?oc=5",
+    "published": "2026-12-18T10:07:41+00:00",
+    "description": "Racing Point's Sergio Perez says he ‘didn’t understand the strategy’ that left him P10 in 2020 Belgian GP | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "016af46a181aa98f90470719",
+    "title": "Verstappen says car felt good ‘from the first run’ in Spa as Horner explains why title leader opted for engine penalties",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT1JUMGJXYjAwcV9nWWRNUURsWV9wRHU2Q2MwY19JUkEtRmVEWHpDdTkwdnpaVGh3b2lsS05HNWFxX1JVTTk1RnV5eWl6alJ2OUkzekxLY2hqMmZOSExiOVgtTDVCa05mWTVmTmRSTFJMb3ZlbjJSN2RVY2wwZkdzNmxhaFJTOXN2b1Jnd3NWbWdIcnhXb1JkUjNJdFpLYUROS0RucWxlTVZBcTc1dVBGREV0cldJVGZkZ2NQR0hWZDJZeW9TYjBOYnpSTWlUWVNqMFNqU00yUzN6Wkl0d29venp2T1oyRnUzZEFGWE1aTHc3UHVuSFFMWA?oc=5",
+    "published": "2026-12-18T09:55:41+00:00",
+    "description": "Verstappen says car felt good ‘from the first run’ in Spa as Horner explains why title leader opted for engine penalties Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "2a53718133b4cef7bdd7b9bf",
+    "title": "Perez explains Cadillac’s ‘biggest test’ in Miami",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNX2pfejEyR3NmY0FmNkduWU5WQTdfMENna2stVkF5eW5pNll1YnJtZTJ2SnRjTkdaQkhrODVyVENqNWRDQlUyUnZYZ2hTNko3eHpiQlppdFo4UU9YZlBfcHBwVUg1eDk3eUpkTjdZZ1NzYjJOTU9CaDlpVUIzRjFUOENxSFpvSjBPZTJpLU9weEVtWldzVENwVERoUm1USlc4ZVg1Q1JTS25BMGVLTUVyTDRtVnZodjlfVmdKQ3FsWi15eTh2R01pZGhyS2pwVElpcnNtU2RDbUdxYklJNUVLeC1adGNOYXcwdVFtQnRNdGNLZEppQzdxZ3Z5bU0yRTFiYzB6czhXdkFUMVRi?oc=5",
+    "published": "2026-12-18T09:48:26+00:00",
+    "description": "Perez explains Cadillac’s ‘biggest test’ in Miami Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "0e6e6bd8fc338f97d0801475",
+    "title": "ANALYSIS: Does Sergio Perez’s future lie with Alfa Romeo amid Sebastian Vettel links to Racing Point? | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNb3RhNHNLZDI4ZXhac0ZJQVI2V0Y0WFFidlcyejJqTE01RXRDZTdUd1E5b3FfUzdYSFQ0aWtqYjVONWIzdjF5Mk05RWdtQUJoS2gxaC1QVUQyWW41Y3ZqVHd2YmNVdzY3amQ5SERvZ1FrcGlRXzBlLU5HZjh0dDZ3TUZrNnZMWVQzdjJ2bnFLeU5wMHBtSmJHT3VqaDFFbHZDbFI1UWpCWHFWcVRVdmRhTnZhcU5QSWdDLTJmbzg3QVJnUndiOHBhYURCWGZtdGg3eDhLQmFjdmV4dkVWaVg0VnlQSDNsSVlZQmVqUXh4ZE9FZ2w1OXdyck1Xcw?oc=5",
+    "published": "2026-12-18T09:46:29+00:00",
+    "description": "ANALYSIS: Does Sergio Perez’s future lie with Alfa Romeo amid Sebastian Vettel links to Racing Point? | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "72983d3d9dbf81a2a57c6b06",
+    "title": "Sergio Perez admits error that sparked penalty as he reflects on ‘chaotic’ race to P2 in Saudi Arabia | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU1VleXRoT0pOTnB2TFdWSDBqTnJZLTNsVHBiQW5OZF9Ub3BqQmptRldWUFVYQ3h4amdvNnVaSWFXSTZOZklLN0VwMU9xQkRLVnlETW1Qa0I0MkcxbW5xNVhQclpiS2NLRmtZZV9HYmhLa3VvSGFTYVhuOEhmZDBiYnN6UlRTeVZvMEtzWmtGbnhUVkZza3MzMWNCMVBfU0JuTVZVUHAwbHp2U2tVdW02NzgwQ0ZGX2F3bUs2eTlMREtBZFBkdnFzT0lSVHVVSlZsM3hGMzNPNDBSVnpjZ19qOV9XVzZ2bEppbUhGTmVDaUU0MlBtR1Nta2gyc1I?oc=5",
+    "published": "2026-12-18T09:45:00+00:00",
+    "description": "Sergio Perez admits error that sparked penalty as he reflects on ‘chaotic’ race to P2 in Saudi Arabia | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "8867fed385b99c51547d448a",
+    "title": "Alberto Contador slams reported Seixas UAE transfer - Urges UCI to speak out on move",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzlDTGVJeWdtRDZSOU5aeGJrblhrTVB5TFItTGxET2xweVFCZnNEUktNazVYZ3BXcVV5NTlzZzV0dXA1S2twMXpfNm01LTNFandOOVE4T3ZpLTZEQzBNU1RrSzJObm40XzgwZ3NHZWpaTTctQ1Y4SEdGUEpZNlFKLWRVdnVlSUZKd21MVFNhQnlwd2FLVURtZDFwdmhMUWdKZ3pjR2p6N2ZRS3pHUm1hZEVHTVlsejBqYlE?oc=5",
+    "published": "2026-12-18T09:44:00+00:00",
+    "description": "Alberto Contador slams reported Seixas UAE transfer - Urges UCI to speak out on move CyclingUpToDate.com",
+    "source": "CyclingUpToDate.com",
+    "category": "ciclismo",
+    "athlete": "Isaac del Toro",
+    "score": 3
+  },
+  {
+    "id": "0e51bd61d79a3f5db32e62f5",
+    "title": "Lack of tow was ‘costly’ says Perez as he looks to take second straight win at Baku",
+    "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQVm5HcjRaenpoZzhyZ3J0MDdTLVN4dzFMRzhUQm9DSHMtR3RDcDRHWGtsN0p4RzV5QTV6OWVHZXpwOGVoREkyaFVVS3VwSVA3ZDBuOXVPRlM1QUIyaUhoaHNYVVV1b0ZycHJJRjN6RzJRbWJVeUlLTVpJb0pMZU1lLTdOWDdqVENzRnZWM0wwcXNyelM1MHFpUlB3aHZSY0p6UnlRQ1FEa2hscTJfSzd6dzM3WHd3R2tWYkt6REJUdFh5TnlJVHZzNUFYckJaRU0zUXE0a04xOFE3ZGJvMHdZT3BkUVBqdEppRDFlQXNSc1pXRmVranZpZzBsRXA0LWJyVkZtRkN5Ym1haWlYUUgzN1RGQWVUMXFHTEo1d1dmMmI5d1YyMVIxeFF4a0tQQW1CV09KTzJKbXBrUWZMYUlwcUIxR3hoMXQzVlUtOWN6RTdHbGdoSExLVGRIMktlMEJjeTNDSlZlVEZZZHFyNDhzbFJmYXJyZw?oc=5",
+    "published": "2026-12-18T09:36:52+00:00",
+    "description": "Lack of tow was ‘costly’ says Perez as he looks to take second straight win at Baku Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "2e06d4c0787501c6d19986d2",
+    "title": "Horner says brace of Red Bull tests ‘of huge value’ to new recruit Perez",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV0tQMUY3OF9pMUlMQ0U2MDdKVjBTNlBVZXNxcjl2SF85amlUODZMZ2lnWi0zSGsycGVZMjdsN20tbUxFekJHS09YQ2JubUR4d0h0Y3hqTG1ZS3U0S2JFQWFWZlB6N2E4WHpFOTBJWGxNdUt3UkNEeE5US2hZeGRvWDlVVnh3NWdSOEh4TklkMnZsYzBFRWJnMlFDTGZ0Z0hIRzZvbUJqVHpKWGdPQlZKM215cm1hSE9VN2JlcDdrdWJweWNQU3Z3NjBuZWl3U3hDMmZSZ1FIdHVCcERpdmRtUjBxelQwRnhXOG5tY045ZkxjYlZI?oc=5",
+    "published": "2026-12-18T09:31:35+00:00",
+    "description": "Horner says brace of Red Bull tests ‘of huge value’ to new recruit Perez Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "feb9b145a7ec8edbbf8fe0a3",
+    "title": "Video: Chicharito se desnuda y enciende las redes",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNm9BMW85YTNCWFptenFvbEdxZkEzRFNqRmI5c3lvZEsyblBsbkI1Y05kMVRMN0h6UC1wdHRtX0I3T0NYalByZXVLS2phSW9vcGhQcWN4WmxBX1pnOThOdC1IczEtQk1yby1BQmpwN3ZKdVlYVGlCQi1qZm5hRGVhNDE2YVpxWk5XWGcxSlktMlFFdHhuOS1R?oc=5",
+    "published": "2026-12-18T09:30:31+00:00",
+    "description": "Video: Chicharito se desnuda y enciende las redes TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 0
+  },
+  {
+    "id": "1add0959c1a264bd9cbc5135",
+    "title": "Sergio Perez 'ready to jump back behind the wheel' at 2020 Spanish Grand Prix if cleared to race | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOGlLYWZGS1VBTEw2aTNuNzlXcFBIbEQ0Z0UxRW5NWXljLVE1QkRHbTA0NjYzTmR2eUdULWk3RWFoemZFY0x2OW1feThZLXUzd1NJS0NwM0wtZllRUXBIdkQ4OXZUQWxmbGVoNkRWczdVSjVfTXlhdV9nb2RWT1JjWVFselF5VDRRLXNoR0NIaGpHMjRkOEtmOThMb0JseWZPTXJLRHNOWWRUZ3Ffdl82RzR3OVpyRHBtclBtRkZlcUVEWmc2MU9qQVJjdHBCclhxNTZ3aG1sWHFXaXJudWs0VjIzYjBqaC05azZ2MXFZcng1Tk0?oc=5",
+    "published": "2026-12-18T09:28:27+00:00",
+    "description": "Sergio Perez 'ready to jump back behind the wheel' at 2020 Spanish Grand Prix if cleared to race | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "56e138bcde905fb6b0ca1c74",
+    "title": "Horner says Verstappen’s Hungary win was ‘one of his best drives’ and backs Perez to ‘come back stronger’",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYXhTSFpPRjdWVnBWWWdJUERzQ0JhMkptamJUN1p3QkxWZVFlWm9qbDVwTTM4TDhTY21sUGRidDVoUUNwczl6MjBEVE10Q2ZFSFU0aHFKdmVxTWY4VEFkTkZVcEotVU9lNkJTUWF3OWlPamtONWRtaDlaYTVrcC15NDdaekFaYmxzTzZ5WFpESHdQa1hxOVBTcGYta3NRQWhMLV9KUUQ5OEZLYVhIdHBydkhxYlF2Uy1qTGZwNEZWanI4ak92OFZEWjRxWEVUTE9WQzRpa19CZHU?oc=5",
+    "published": "2026-12-18T09:21:18+00:00",
+    "description": "Horner says Verstappen’s Hungary win was ‘one of his best drives’ and backs Perez to ‘come back stronger’ Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "8ffae6b0422665f650e23b77",
+    "title": "Video: 'Chucky' Lozano revela qué le pide su DT: \"Sé el diablo\"",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZjdHQ0J3UklHR3QtcmN3U3IxQ3VxSWc3aHpjZ0hUNzF3YVdCR25xZ0Y2NUtiZ0pRY19lUWdnQ1NBaFZoQ3hLN0lIX05JcEtjaTU3ZHJhQlExWmhsV1hsYWYweVRxbVJDamFBRGZ3cThBcldKUjBaTm1OZjQxTUktT185SU54WkZpQUNJVHFkLUVfbUtrRE90Yklickpvdw?oc=5",
+    "published": "2026-12-18T09:16:41+00:00",
+    "description": "Video: 'Chucky' Lozano revela qué le pide su DT: \"Sé el diablo\" TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Hirving Lozano",
+    "score": 3
+  },
+  {
+    "id": "20c458c4b7c277745d36aaf3",
+    "title": "Verstappen not surprised by internal battle at Red Bull as Perez vows to keep team mate ‘under pressure’",
+    "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQY0dLX2VWN3ppUEI1SDNxWVVYWURYRThTTndUdWxGVU9rSGVaQk9BaXVSZkF2RmtmVDRsdnBzVjlaNUROV3lNYnNmWGRjcU9nX0dxSDNObWZaSjRIQkdBSnFJNC01NE1iTnZGU2FjMktEcXVSWFp0eWV2SkJiR0hmbHlIb3F6cTV1NTBGck5kV2NfVWN0U3BzODFWLU1MTWc5SDdGQjR2SzRIanpTeEQxbFR1Q2lkUlFZaWxPa0tyM0xVdjN1SUlMVEpfMnJYTm5XanlpVUQ3UjkxYmMxWldvTkRBRGZqYlRMQUdNTnFJcE1EMEc1Yk14YWdrb09PODZVWnNob19qenBmZElKamk1dEFQVXZzT3NMa2NQaUdpenZyMGR1bGNxSW9CaWwzQ2FSVmZDVzdNblVCeWtoWEtUR2dNa3BLR0hhMnB0Y1oyQS1xS1hVX2NUdl9Gc2h5WHJQTHEtWFZpeDM1NDZVWUZ1SDVn?oc=5",
+    "published": "2026-12-18T09:13:02+00:00",
+    "description": "Verstappen not surprised by internal battle at Red Bull as Perez vows to keep team mate ‘under pressure’ Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "12808cbaf659b6a5fa8bbc13",
+    "title": "‘We knew this was the price we were going to pay’ says Perez after quali crash results in P16 finish in Monaco",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTmVuNWNxWXhGQ1RGWFVQYmpmbTdpenlYSUdyQTdzb2hRNDFDbzJrdW4yeURGaEtGTEdtNUZDR18zcHkxbS1zQlVWYjZNclJ2UGhtb0xveEZ2Z2JxVlY2d2pCYy1YSHRYaVFPbXh0WEJ5T05Bak1ORTl6ZFJmYzZYT1pDTVdWT1RxQ0FxLWJIc3M2b3d0LTFwQUlVbHBjVjZXcWV3S21HZ3VIcFFocThMUlBLWG5Sb01VRG13SmV3b2NrYUNsb0JJb1ZQck9MazZzaU5PR3Nsd3JUckZ0?oc=5",
+    "published": "2026-12-18T09:11:15+00:00",
+    "description": "‘We knew this was the price we were going to pay’ says Perez after quali crash results in P16 finish in Monaco Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "85c4fa80cd7ba2dbfe005fa8",
+    "title": "Frustrated Perez implores Red Bull to get on top of reliability issues after DNF in Montreal",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQk1aWFdrQVZ2UmQyV0gzUmRuUUJYNjZ6akNfWXdxMlRYZUJVTEFDYmx3OGhCWWNJY1M4cEkyeWo1aFByZ0JORjUwT0hjNWd0cHdfU2hNRHRVYWNkeUpVei1JM0IxNFV3WmdFREZ4cm9MRDUySndVSmZ4cFFnX3oxWmZVd1NfYVFvaTFHWHpjTGdZZDFGZXRsSktQZlBYZ2tWelFNUHdkbG9iNF9lYV8wa2p0dmxzNG5RaVBTaXhDaFg2OFhOTk5uSzNoRktHUzZWVzlRMS0yR0JXbENzUzFzZTZyaFUxdzRFVEJIeElmcEZLWUduYU9Ic3gxcEkyNlQ2aGEzeDlieUFtdDNXRkdESnpaTXkybFU?oc=5",
+    "published": "2026-12-18T09:04:26+00:00",
+    "description": "Frustrated Perez implores Red Bull to get on top of reliability issues after DNF in Montreal Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "bf2804659c2e4f96eca4ca34",
+    "title": "Red Bull confirm new Sergio Perez deal",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNeVVtZE9rSUtZalNSVk4xSXdsU2JPVkliUVJDbFFzY2cyQ0NHZmIycUVPWkJlUTktZlZLSEpkWlAxS2x4U2hGWHlTcWxGUkhDVnhFcFd1ZC0xa2N5bmRFTlFQV1lQMEQ4Y3ZMZjFfS1g3aWd3SFRjWUZVa3M3TmRXQUd5MDZJQzNTVF90U3Y3YmFaMGt5OG52RVNoM0c2c1FNMUFDWi1XZDhmb1dlTDl5RTVsb2U0d1RTUWEwQ2xPT1JBUV8xMU9kUU8weHZ0UVQ4T1hmazFqeVdNN0swU2Z4eG11bEJIZ0l1WUhTR0tvM01kUFYtV3l5R09NQ1RCTk1VM3RFYlVZSVJmM3JzUGdDalJmeEZVaTV0WHdTb082WmhTdDFyeXR3WGw3MloxcnZ2TUxkUlhha1ZRazVyLTNiM3dCSQ?oc=5",
+    "published": "2026-12-18T08:12:56+00:00",
+    "description": "Red Bull confirm new Sergio Perez deal Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "820c324ab71e20ae1f13c496",
+    "title": "Perez says collision with Bottas in Abu Dhabi ‘sums it up’ as he admits uncertainty around his future",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdWJISFBYbzhsSC1OM2V2R2E2V19kWnh6YkdCQ195enhfZDhaY0hWQUlJZVFfaW1oTmkzaUk5a0s0eUNXVHFabVpRbTZwN3BqcGZKLXlPanhxWFlqSVJ5TVpCSGZmRGk5bUhZTUYyX2JFdEJKcG94T25ycl9falNFSW1wTXJaR01BekwxYmpUZ1lCZnZLV1gyTXdrZ3dtbjJINlZBcGRXeW1ZTC16dG5JZ1FuVWd5dzVVdElZaHZhdFFWay1kdVdKb3VmVXZaYjljQWhRRjZ3U3ZtdmFoNlM3VVdDSUhsWTM1Yi12VDUxajQ?oc=5",
+    "published": "2026-12-18T08:11:40+00:00",
+    "description": "Perez says collision with Bottas in Abu Dhabi ‘sums it up’ as he admits uncertainty around his future Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "6ece97ffab111442e8b2ad5d",
+    "title": "‘It feels amazing’ says Perez, after becoming first Mexican pole-sitter in F1 history",
+    "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWEYxRW1aVE5UNWY3T0s4a0FyVWpKb1pRc0kzTmpkYW5XVndBNWVBS2FsQWtWMmRnMXI0S1JLTktRTFdzYVVJcEQwZTBvZno4a1pOdm4xZENiUkF5RjBlbUtuUk9kSHVFUUZhNmRUdk1nZlNnbldBZHVTT0NranZjbGZOYTRzcTEwWFRZa3BOMnFRYzc3bTlEOXJibTZnN3B3d2YwTTB3YVBXVEN0TThleENxZlhlR3VSbUt3aGd3MnQ3Z0FUMERBUjdITXhQaHJVUnhQOFBVY2dTb2NOVnpaVEFGemhBNXVsaE5LM0hFa1JPcVc0WlFzWlFnV19rcGhpTlpPbDRNMDEyVzlBX3NvUk5VT2N2ZG01czBYQVJmZWZ5YnpjcXBTSjFTUjlIUlBXbEthcTQxbw?oc=5",
+    "published": "2026-12-18T08:11:07+00:00",
+    "description": "‘It feels amazing’ says Perez, after becoming first Mexican pole-sitter in F1 history Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "92b8447216dd650786848997",
+    "title": "George Russell says Williams exit rumours ‘fed by Perez camp’ as Mercedes vow to back him | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZDdCVFFNRWNsXzNhdnYyVnQ1b2MzNDRMeTYtcUFFWUJWVkRPSzdRcFlBVUczb085MVFGaW83bXRHa1YtZmpxbTFPRnlCYVZJVHlGZ2FWZ1BEWmhiNnd0blBtcE1HQ1hXWkJoRjYxVGpYN1B1bmV3YjUyNXBoWURfRy12M3RCdGE3bHhjUEtfOV9ESm9QUlo1RkpZNXpiSmVRNUxNWUgxdHY0YzZOdFl1MHhZTk5XY2NjcUU5Y08wQlhPblJpYVJyR2tDR1lYR2t1eEtSR2oxQ1FrbkFTakxEaDV4cEpXcFVxMTA3ZkIxQ2F6aTRiVG5MSkF3T3ZhZ2x6WElwbExFMDhud3Q3XzRXOGxlX2NWaEEteGNF?oc=5",
+    "published": "2026-12-18T08:04:13+00:00",
+    "description": "George Russell says Williams exit rumours ‘fed by Perez camp’ as Mercedes vow to back him | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "e8146175375b9a4248f8addc",
+    "title": "Perez reflects on his F1 career in photos ahead of 300th GP",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOd096R2pRbEJuN055SEYyNVY3MjFQZUszYXBWS0g3VnVySmhQU2EtNThVTFRhRndoYkVLOWtoQm5HZUQzRTJWb250UDVsa2RJR0piaER3OHVaampkZXlBZVJIVG4yb0dJOFZhSE15bkFQd2d4eUw4bFgzWUFsQkhyZ0dkYlhSN3FwSFB4OEpudGhLMk01MXZUNzlMdUg3dUE5T1lvbHZ3NWRYMi1CdVo0cU5TVkdxZFdhOU00RTY4c0hDdFdxYTVBSVFYSmlLRkVlUnBsdzVFdERNZWg1T3JWVjJ1NUwtUlBnd3ZyaHVQOU1iazczN1k0WERONno3Q2NrX0M4c1dqZ0tSNy0taHFSRHVJVlpvYlhzbTVoNTRZUmF5cUpnYjNiM2tubEYtVFRJcWZr?oc=5",
+    "published": "2026-12-18T08:03:46+00:00",
+    "description": "Perez reflects on his F1 career in photos ahead of 300th GP Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "bdf0397a902ceebf37951a87",
+    "title": "Por bajo nivel físico, 'Chucky' Lozano puede volver a la banca contra Spezia",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRkQ2TDdBWWJ0WV9GbnpYQjZtSnFyYXIyd1pSR3J6RGZPV0FXTG9mT0JORmpCQ1NpR1VyYUh1WlFLQVl4amFZUEtzc2NZQ1I2YWZvSUhybTdVVGVOZEp0TFlYVVdGMXZvWng0SWVEdGhpR3V1QmI4a1JwZmZiVFpMcWlldEdlZ2M0bjdiYTRBaXF4Nmh4VXRFc3B5NHJGUXZsN2VvZ3U2VjJoUUQ1aFFLNGxoOA?oc=5",
+    "published": "2026-12-18T08:02:22+00:00",
+    "description": "Por bajo nivel físico, 'Chucky' Lozano puede volver a la banca contra Spezia TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Hirving Lozano",
+    "score": 0
+  },
+  {
+    "id": "1a3e995afc53f6d554e57360",
+    "title": "La historia de una década para ‘Checo’ Pérez en Fórmula 1",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzNWTEh4NzZSZ2o2WldXTHNSSktaUW5DRjdLRmpvSC1qaFR1WFQ0N2hCMXVYbHJNM1RUanZEcVJELUZxRW5pNm1JbmVjTXUtVWEyS1YyT0lmLWlvbXBiMnctaG43aTQzRjhCZkh4LTk4R0ZGNkhlNzJfbVZkcjJIa0NWbjZoWG1LUGo3Z1VhQjIxTXlFVHk2RjBPcFZXR0k?oc=5",
+    "published": "2026-12-18T08:01:57+00:00",
+    "description": "La historia de una década para ‘Checo’ Pérez en Fórmula 1 TUDN",
+    "source": "TUDN",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "5e00b3b27ff137038b22bf88",
+    "title": "Kimi Räikkönen not affected by 'scary' Grosjean accident",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSTQxQ2V4WE9PcWlrb2lYLXp6Z3B5VkxxSVZMWFI2YllhR1BjTy0wUTFHc2M3WERwSThwdlhBbUU0OUZVelpmR3VXWlF2WFFJakdwTHVVYzE4TUZSX0UzRFBiQjd5U0RxSTJub2FlVTBrZFNoUXNXVldLQWFMSURXeng2WjdYRG02TEVMc3Bkek84X0dhQTFERnNxY2MyVE1FTWprM3lOcVZsVTFpZDI3Tw?oc=5",
+    "published": "2026-12-18T07:58:27+00:00",
+    "description": "Kimi Räikkönen not affected by 'scary' Grosjean accident Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "c95bcb4039bcffd729537891",
+    "title": "‘It’s beyond everybody’s wildest imagination’ – Horner hails ‘golden moment’ for Red Bull after unbeaten start to season",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZEQ3S19qQjAxS2s1NEh4NjZkUEY0UEtjc0xkcGVIQXloTUM4SmpfQy1KbkdLS0pjNlRpN0x2ZHpHWVczcVpXb3ZUNXFUbGRJREh4MlE2UEdBdHE2RXVsUlIxSkRuTzhxbmcwUHU0MTFpNFZlQkUwbFhnc3RoTVEzQlU2NFgyLVdqNkliTXNKd0piMjVqWDNIOGR5YXNfNGc5SmlYb1FVTzNNQ3poQ1VwMVkyckY5dXdLazFONXZvczd2WVdRc201VFVEX0toQXlpZGF5ZVE0bjV0dk5DTFNXeW5vV1hROG0xVHhhOGFjYWVzcUtFSXNfUnRDLWo?oc=5",
+    "published": "2026-12-18T07:57:31+00:00",
+    "description": "‘It’s beyond everybody’s wildest imagination’ – Horner hails ‘golden moment’ for Red Bull after unbeaten start to season Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "30e6d1d8ab8123fef6560a67",
+    "title": "Resumen | ‘Canelo’ Álvarez gana por decisión unánime a Edgar Berlanga",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56TGJtZXBMc3ZtMkVJdUh5dzA3N092OUgwNVFpemZKSF9XSlU5ZDAwckN5SW9nOENXcjdST213a2M3eG1PYzZEV053SEd3OGgwbFBhZTNXeGxjSVhlMTJlYmJvaVhSWGF6RmxZaTJRM1hkZVA3SUxEQ1JfRQ?oc=5",
+    "published": "2026-12-18T07:54:55+00:00",
+    "description": "Resumen | ‘Canelo’ Álvarez gana por decisión unánime a Edgar Berlanga TUDN",
+    "source": "TUDN",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 4
+  },
+  {
+    "id": "03f14df0c9cd6790d1b94a2d",
+    "title": "Perez relieved his tyre ‘didn’t blow up’ en route to becoming first ever multiple Azerbaijan GP winner",
+    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOSktCdGU0bkd6U2J5M1hGZi1KYU5pM3diZExaUEpud3JfM0pkR3Z0aWI4cmZvbU94aVYyS3V0QmtLZ1d3Y0pmR292SlRkcm1SYWZvRS1VS1ZQY2Z1a2tXNkpDdDhOX0NrQVpOUGx0NHlYRFhDbzh6OGJJVG5FQzQ2Zjk2SmRSNFlRank3dTJvN2FUanFNcDkxQmE5cmZYdktMWHhDZmcxVDdSVHdERGlFN2psYkdqZ0NsamZhNkt1M0ZpeXJWTDdGamdfbzRoeGUzR2E3U2Q0Mm9VdHVwRy0yVEotZ2I4NnBMVjF4NmM4OUU0YjZTcXhZNzBibjhzUldIMklWNlFEUEdOVjV2aHc3NDJzZjIweHJLdnFxdEpJaDJVcTZmcDVfMW9fSzBsQjh0Rk9yTWNmWXI4R3BZMFF5eE92a0UyN0hIY3pySFYxUFp0dzJ4M2pVcmprc283ZUp3REpzSHNjMUtfekdC?oc=5",
+    "published": "2026-12-18T07:43:40+00:00",
+    "description": "Perez relieved his tyre ‘didn’t blow up’ en route to becoming first ever multiple Azerbaijan GP winner Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "0ec2b2e32706fdaf31f7729d",
+    "title": "Perez enjoys ‘epic’ final laps at Silverstone after recovering from last to P2",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdWppRE54bWxNZE5nOHF5YWZ0azh6OUVTUVh0LTEwRHRzaTVuSW5INm9aQ082cEl2SXJIVU45Z0xoX3NLVlpNakhudm1OdHV3d0FzLU1ncmN4bGJSQjh2ZExoM1U0TUxjdXVnb0F0bFhPSTJrNUVhT0tVekk0WWx0R2xXU1hyYVAwcWlBdllvTFNlNzU1NkMySWVVYjZaZGd1OVFhQjhKMjloSktqMzBDMU1pQjRmS0JCY1NoQUFDamd1YzdzRy1makFNbzFvUTNuZFRLSHdKbGlveXRpUWVHdnd0emlPcTE1M1JqZ0ZvTFY3WDRTNU8tVkZXSEU?oc=5",
+    "published": "2026-12-18T07:42:17+00:00",
+    "description": "Perez enjoys ‘epic’ final laps at Silverstone after recovering from last to P2 Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "f2bfe9d88cb1a6f92c791717",
+    "title": "Perez apologises for Cadillac collision in China",
+    "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNRWxldVRqVWd0cUxUWGMzMkpzWkVWeHQwdmVPUTFoSjllTnJ0MGtzMEZMbjdWZ0ZUZnhjTU9JcURZc2JmODNNVEw0NWFHUVo1SzNWc3FUVzF4WkFiTnNRY2NVZjlPZGZCVzlkTnc4N193REpMTi1MNHVjSVQtOFJWS00zdkJYOWo0NEJXaE1WaEVKNXBPYWloSkZBUTYwNVFXdmwtWTZMb09zY3MyWWVMY1dqTFI5b2ZIQUR6SE1fMlpDZDkzVGxEam1JRy1zZ056ZU5aNDRDTGlKNkJfRWM5T084ci0zWUJGWV9YV3JPek14OWZCaFZJbkZCZ04zeUhHbHhrMFJWLWZDeHhDeFlMZVBEeGdIUEFrOUlEX0VJODZSMGdFdldnYmtNa09Kb1ZvOG9VUlBkSTFXN0tMZWZINUhLTzlJUTlwYmZGUnBjNjg5SDhX?oc=5",
+    "published": "2026-12-18T07:35:54+00:00",
+    "description": "Perez apologises for Cadillac collision in China Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "e65b73b9917ab7453cf889c8",
+    "title": "'I obviously wanted more' – Perez disappointed to miss out on home victory in Mexico after P3 finish",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTDBtLURjWkNlaUpucVlwajdjRXBWNDVvcWt0eEJidTlaendpVEJXYml2WHRoLUhRTXdpaXhYcFN3MEZRQTlMUDh4TUE0TVdjUzZnczdjSFZ3VUd0UXpYdjhZV1hadDFyWndXSHQ0bHdpVzNIS09jd0J5X1VRVlFzYlpYeUFBMGduZm5wV1RGTGpEYmlEVWNBWU9LYnlsRnZuVWp4TjNjbU5wUEphUXFtYkMyQXZuNS0zWjBmSmJXQ3RnOHZWOWRFcXRFZTE4YkJlNERZUUh3SlF0NEV2eXZZak4xSTJBWjhKbC1sd0pxMVliVld2ckNkNg?oc=5",
+    "published": "2026-12-18T07:30:15+00:00",
+    "description": "'I obviously wanted more' – Perez disappointed to miss out on home victory in Mexico after P3 finish Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "651a0b8507dde717a000df9f",
+    "title": "‘A massive opportunity’ – Sergio Perez and Alex Albon offer Hadjar advice on second Red Bull seat",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1JLNWlGTTl5bHkxTnBycGhsR1F3a2M4el9LX3ZXVVBBck4yRzBPZmFLYm9nVHJXRUc1SE93Rzh1QWtSUWtTTU80NlVTU2NNbTFBZ3Y3SDRCLWdiZHFoUDYtZ0FodzdIQi1uaUNSWlM0UU5ibmpKWlByQ2JrWlhTdlpVQlp4b2VxenhYUmpldWZmRnExQ0hCT0huNlFoSHZOZEVoTEVIZzJnbzVOcHZUSWNtdGY5cGhHN2FBQWJzYjFFNG9qYUZKUjZmVmdId1RpaTZlaU5DdUhzYkViTHc?oc=5",
+    "published": "2026-12-18T07:28:04+00:00",
+    "description": "‘A massive opportunity’ – Sergio Perez and Alex Albon offer Hadjar advice on second Red Bull seat Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "6cff261591332f28aa5dc1d0",
+    "title": "‘Easily preventable’ – Cadillac boss Lowdon vows there won’t be repeat of Montreal suspension failure",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdEhXV0VBNG5OcmZVTk1Eek5CR1JIWnZRdWJxZlpxemJ1MGRUaEE4RnZueVdJYnBFTXdfWUU5a3JZWG9wRmFLbURkOWNfS2V6Z0cyVTNMN2hvT204OU1CYkIwSGh1Y1ZTbXh1Y3BWNURnZEtHekZNSF80SE1qUFF2X3pyUk84b1hSZnNhMTdYa3VYSF9ZaDJvNlJQUmlkYnlXZktKV0duc0VHV0NfUlkxTFpfMElrMGNSNkEtdVhPYUNGUEFYS0UxYXBtZXpZV0dqcWl4Q09LQkNkV2FCby1OTGtaSm9selVZbmtnOW00WmFSS3lWYWpqcQ?oc=5",
+    "published": "2026-12-18T07:18:04+00:00",
+    "description": "‘Easily preventable’ – Cadillac boss Lowdon vows there won’t be repeat of Montreal suspension failure Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 6
+  },
+  {
+    "id": "11552658c84670cf34d0994c",
+    "title": "‘Anything can happen’ – Perez refusing to rule out title charge in remaining 9 races of 2022",
+    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPQVZmMU80eDlrNEJ3WWZDbFhBZ2pwY3gyaXB2emZOcVdqQ0RCM1BXckl3LVBMUG5mLWl5d2YyR21qX0N5NnFsWG9sajJBSk9qVDlXQTNTLWVYU2wwVTVGd2NFMkpwSlI0MDh2bXRNNXB6bTVSUGFYdnd2UVFSdWRmelRJbXc5MDZGLVJJTGwxc0hjNGZ4cEJtTTl5YnozXzgwU0pnSFhrQmtJdVhPZk8xX01hdWdoVFduWWR2V0RGV05DWF9NQkFJWXNSUnBvUXRZckpROUZNZHlEOU96TnNtaU41YkhWVWRaUFdvSlR6OEtwd2pyZW1HVmxYSFhydUVPbkVhb1dKZHAxam9MRFhiZkRsMUZHM2tTUExIUGktUFZKX0YyMlNrdmE3eGp1UzZYeV9idTRuSFZlTV9KZkNidUZvQXVVdEpQdFB0eUxpejBVSDBtTjJUY2xmUVozQ0VMTl9IVTFDSVJuN1l5M0U1RVlOdlI?oc=5",
+    "published": "2026-12-18T07:06:41+00:00",
+    "description": "‘Anything can happen’ – Perez refusing to rule out title charge in remaining 9 races of 2022 Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "5d58cc45e977a3bda09f0226",
+    "title": "Red Bull to give Albon ‘best opportunity’ to retain his seat, amid Gasly resurgence | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNMmZVSzJUYjJvaWExQTk5R3l3ckRfaEJISFdlcTN0WDBtMVExaG5IRlV3OWVWUHhjSXM3d2V5ZUo0N0xTYkhObDVtVEhUc1hIeDlSTEVsSm8zYUJpbjlfNGU5UTFmeUw2T29DenppSjVNV2dHSzF0X0U2NjdKaHA2ODhVZURhUEwzN2I4bEtyUHpuejJZdzJlbURXZjlvWnl4VURFZlFBNjdOcUdkRkw2cjhsQ1lSelpaN1pLMTJvLWJJNXRmODF4M19aOWNsaTVsbEVQNnRwY1pvN184aDNQMDFaN2JHZ1BCUE9OekRRNXFOZmlfX0VLYzlUaDVycVNXem1ZdnBkeGFqc1FldWYzQ2FRNU01c2dpSE9lb3dxMjJUOXNTRVE5aVA3bmVwelk4R0ZqTWpfeFFwQnp6RmQ4NFNCa1VoZWI5aWtfdldjajN0UGNnWmdhWEN1c2NHS2E4VHl5eng5Uk9vNWZuelZiTQ?oc=5",
+    "published": "2026-12-18T07:06:32+00:00",
+    "description": "Red Bull to give Albon ‘best opportunity’ to retain his seat, amid Gasly resurgence | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "576327bcc7a6d580d9eeac51",
+    "title": "Haas insist Perez move not a ‘no-brainer’, as Mexican says he’ll be in position to decide future in a week",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTg4TE14WmlONG1hSkhxX24wdl9pTFUzT1pUaGZqSVpYSmFWRFB0a1VEWXVLVGRnT0JxNUJWcUE1WU0za3h4XzNCbzdCNnRmamIwc1ozb0lGX1U4dTJ3UUU2NXVqbVpfWEFFMVJTQ0hIS3A0OGJXcXNwTVBrWHh5djFDQ3ZscHhZTXdINjFlV1FaVUNYSlNCNEk0S1VoaU91WEZVdF9vbDR6VmdUT001Y1QwWDNkN0FMWGNRYm9nWS1rLVFRQ3FVTzZkRDJpZGNmbl8wbW5hQm1qYkpDYXJwTW9fZHE1UEl2dzFzOEFYbnVidS1xQjZsbkhnQQ?oc=5",
+    "published": "2026-12-18T07:04:57+00:00",
+    "description": "Haas insist Perez move not a ‘no-brainer’, as Mexican says he’ll be in position to decide future in a week Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "c19e54bc04ae9f6ea8095ed8",
+    "title": "De Mauricio Pereyra a Juan Álvez: los 14 exjugadores que recibieron el primer fondo de retiro de la Mutual",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQlBxNF93STM4RXE0R2dOcU01OTVWbmdzWFFOczdEM3YwcUNYRDNSZXJDQ2JZNzFlNjhLT0ZIUjQ4S1VaRVRTQlhRaXg1YVgyOVlieDlnWVRLMWVPclZNRmJZSkV1Y0dwTUpSQkhMU1EtVnZVdi1GMS1tWWZ1bGU1WndaMDR2MXpHbFB5ajJrNjlob1dyNHV4VDZYSnk4aFA3SHg5cHM5c2VheFh2M1JsNU4yWmRjSzlvQUpVSG91d0dNVHJ0RnVIZmgxUkJMYlRtVE5SY0RqMU1UZHJybVZr?oc=5",
+    "published": "2026-12-18T06:46:53+00:00",
+    "description": "De Mauricio Pereyra a Juan Álvez: los 14 exjugadores que recibieron el primer fondo de retiro de la Mutual EL PAÍS Uruguay",
+    "source": "EL PAÍS Uruguay",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "098e5726b96e7a7754d4bf26",
+    "title": "Perez edges out Ferraris for sensational maiden pole position in Saudi Arabia qualifying",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWVFGNkozdzZqMi1tYVl4Y0dQaEFab3pVQmsyYmV1TmI2aXlLVlpYWVFIT3A4b1lueW1SVUlyZE1ETTZrSmw2bURwaHJ5czhDdGVKNEpBMHgtdHEtOE1WWkYxZTdLZTNrd29rVDBHTHlWSjlnNjdWankwcnc0ZndSZGc2cjdwOXJxWnlzYVlQRVhPRS1qd1hncEFqOW4xbHVRQVV2dHRQTUVuV2ZodkFtSjQ2bWZUX0xfOGFUZnBvdE9ETG1UWVFmLVJXazFUMWpyMGdpRjFlN1E4SmtKUG9TVFFMMWM0YVN1WkdkcjJfd1dkdEwt?oc=5",
+    "published": "2026-12-18T06:41:51+00:00",
+    "description": "Perez edges out Ferraris for sensational maiden pole position in Saudi Arabia qualifying Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "d7035577d562faab270bfdc1",
+    "title": "Sergio Pérez y Red Bull, una asociación de ganar-ganar",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXZfbm9KcmhTTDBrTEo1Y2ZvNnRRMDJiT1o4Q1hsT1Y5RXFtNE85elRKR0EyaFBDbjlhWHZhb2VEMThkNkpOS3pMTGFqckJqdWNYVDhVbnBwMXMyTno5M3hKTFh5ak1Ub21ISUhLSmotLXZSWDZKMmd6QnRXaDFKektrbjlyYVVFUmIzOG9CRmZhNXl0eENKYkxKVXM?oc=5",
+    "published": "2026-12-18T06:20:01+00:00",
+    "description": "Sergio Pérez y Red Bull, una asociación de ganar-ganar TUDN",
+    "source": "TUDN",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "8b4b35eb9acfccaec39ead27",
+    "title": "Eddie Hearn pone sobre la mesa la gran cuenta pendiente de Canelo Álvarez con Dmitri Bivol: \"Debería intentar vengar esa derrota\"",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNck84TlpfYWd0RjFUbFlkZEQyamxHZFZWX3A5SUYwWFFnODNUTzRPc01mVkQyN3M4djgwNFRfNkphMmFnaXBXaTN6VU10b2Y1M1IxWHh6a19fYnduOWJmTTRwTm9Wa28wcnZqYXZFZjVfWThQNUphcEltVDcyTWN5U24zQWZ4Q3g1eXJUWllmMUVDOG50SHNBSDd4UjlKNDFNVjZybVpHMVNyQnFyN1FuT1I3OXh5dEVVa241MUw3WGJST1hFd2tUejVHXzZuVEpvaW5Ed1FuUFlCd2NLLVpCaXc0MDNlNXN3YWJn?oc=5",
+    "published": "2026-12-18T06:15:19+00:00",
+    "description": "Eddie Hearn pone sobre la mesa la gran cuenta pendiente de Canelo Álvarez con Dmitri Bivol: \"Debería intentar vengar esa derrota\" DAZN",
+    "source": "DAZN",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "6f00a9e470135cfe0eca0ef6",
+    "title": "Horner hails ‘world class’ Perez but says Verstappen was carrying a ‘big wound’ in Singapore",
+    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOa3FCM0lsXzJ1eUlrMVFjTVM5SEo3Vkh0SS04eGc4TkhYeWE3WFBNWjZhbWxJbnFvdXFrMDZxQkwtLUZTck40dGxHQXB1NmNsY0xtaTRkeWJ0QU5IbGNUMHpEVFpIblVyVUxZOEFZQl8zeUtaNnhZQUpVU3JkMVAtaG5QMDZRaHFqdTkya1lxaDhrVTc0c20ycDNYM0dnbGxVU210RmY4NE94SnNVWEpqSFhaRGs5bDJ2M05rMnZLU3lUZWtRSFB4WTFkclk1dEVBY0toNlAwdnhMWWpLaDdJeDBnTjk3dXRvQmZ6QzB6Yl9Yb2JxYmY2Ulh1SXBqSjhYWGE1cGluUk5aSHoycm0yNWFabFlRTlo4TDM3TXRwSmZuU3JaN1BlME1wSlhrSWdEQWFfVURWSi0xTVRwa1BocG1fVmZSYVBrREEzNmczODl3dm5Ubjcw?oc=5",
+    "published": "2026-12-18T06:14:48+00:00",
+    "description": "Horner hails ‘world class’ Perez but says Verstappen was carrying a ‘big wound’ in Singapore Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "7545e7e3879583597c966a52",
+    "title": "‘Chicharito’ y la MLS: “Me costó dejar Europa, tenía para dar más”",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXFyVW93NTBROWxnaGdqOWF0bnZGd2NWWmdhQVFBeXJiUFJXSFVER3FNVTlDRlFiYUlOYkF2WXZqbk9zYVBhdXlUa2o4eTItT0JpMEhnTFBBMjlKR3BQZVpqdC03N1JTZ1VrbzByUjNTdDQ3S2tzUW42VlFhcVR2QmZwNE1EMm10SGozQ2pCUkNtVFFCT2NZbGFrNjFqNWNjTXc?oc=5",
+    "published": "2026-12-18T06:02:09+00:00",
+    "description": "‘Chicharito’ y la MLS: “Me costó dejar Europa, tenía para dar más” TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 0
+  },
+  {
+    "id": "8aa876bcd027de922083b974",
+    "title": "Perez found ‘intense’ battle with Alonso ‘super enjoyable’ despite missing out on the podium",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONVprX05pazFUc1dINFpZS0NRTGwyVE9iOEgxR2t0c3ZMRlgxWEVRMExmbDFNR0dNSVRjTEFpN3Jpd2hrdExMWXN6dk1oZVpLV0dNakFpbllLTTVJYXlxQ0h0YmtnenpYdkFtczFEaFlSZVJSaXFKU1M1VkhzQzF4aklhN291T0NQWkxHU1pVMzFlNjMydXA3UzBaYTA0WHZSc091dUZNNUVyVUZUa3VmWFZMOUhHaXNITlBIRUlXRjNkRU52cGdHbkU1elNjd2htUlJnY1ItbFg0RXYtWmdDb2I2ZGVEQ25FbFFHaXpaTldLcWdPMXZSaU13X0tuS1pvbGExZmhzbG1QSXBpdndRZGZ0OXk?oc=5",
+    "published": "2026-12-18T05:59:11+00:00",
+    "description": "Perez found ‘intense’ battle with Alonso ‘super enjoyable’ despite missing out on the podium Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "d1f53b529adbd08bf749b8f4",
+    "title": "Javier 'Chicharito' Hernández le dio el \"sí\" a LA Galaxy",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXp5V2hFeHlaNWdxQUN3VTFFV0dRQ2l5MHA1YTlWNU5WbVRLODJRX011akJmOGRMUWFJUFRZVktlanlhQ1JtakFUN3VPaFA4M0pfXzdvWFdpRmNKVmI5WDc2OTRGbHNBd3dOM24zc3E5elVaRFcxRGRNS2VWT2NsaFpFRG1vX1NBeXZ5blZQcXdFSTFlQlhn?oc=5",
+    "published": "2026-12-18T05:37:51+00:00",
+    "description": "Javier 'Chicharito' Hernández le dio el \"sí\" a LA Galaxy TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 0
+  },
+  {
+    "id": "b1a3233e34af6f76951569a3",
+    "title": "El 'Chucky' Lozano jugó con el PSV en la Europa League",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnZFYm5GekpiWWRwNVZhcTZuRHZySU5ueFNCY3dvdDY0QWV0TXg2VG8yQm02OUJYU3ozME45NURmSXBCY0pqeDEwV0RqY3Voa1IzbXQzS1FjZUVtMHp0VWUwZVAxUW9tSU5pREFGSFFONmljZ0tHZ211bWNNajlreWpqUmlacDZzdWV4S0o3WHZZMWZ1RlZv?oc=5",
+    "published": "2026-12-18T05:31:04+00:00",
+    "description": "El 'Chucky' Lozano jugó con el PSV en la Europa League TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Hirving Lozano",
+    "score": 0
+  },
+  {
+    "id": "b13a4271c1946240dfcb004a",
+    "title": "‘It’s incredibly frustrating’ – Verstappen rues aborted final lap after going ‘2.7 seconds’ quicker",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONkd5RlpGSEtWdGVPNGxzblZscjRyV0xydWswVjh4N3BfYlZMZGRfR1RPWTcwcGUyVUZBdFcyTjZlMVVKRGRnUjl2aEpVdldsQlNqZHhna0ptNjFsTFp1QklaY1o3eTNiWHBrZ0hQUUVFaUUtdkdkbWRwVHFpZExFVmxZUjVtYUJkVUdOOGtJaldTVXFkR3YwclRtREdoRjlLa2lhTzEtOVBSc2JRU0tuZ2dSanhoLW1TNUxQaEpfY0Y3UWZHU2xMZEFXNTBnQmVwV0s5M2RZaGFMRDd4RU00bGxES05RUXF0aVB2T0pNSjhCblRPTXhmNFBQZEw?oc=5",
+    "published": "2026-12-18T05:16:04+00:00",
+    "description": "‘It’s incredibly frustrating’ – Verstappen rues aborted final lap after going ‘2.7 seconds’ quicker Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "35d9eedaa1d21953b6d6543a",
+    "title": "Perez targets season ‘restart’ in Canada as he looks to ‘get rid’ of bad weekends and challenge Verstappen",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTG5uZ1QwdXBZY2RBa1RmYjAxclJKeEptM0owMGxVd1lOUmw0aXZRaDNXbnFiZmVrQXNCcVQtcms3dWN6QnFYVDNXYTc3XzJBd0d2Wm5tRWtMVmpBcXFSS2NhdkVKQ01xNGFoLW9TUkE2NFZhdkVVWjNZVURRVDNfLUpNRERuaVktZlpmNXdQczgxNWJqaDBzRGJmOHhtbU5pb3lKOUV3YTh6QnFhQmU5N3c4Q3lCcFlxQktDN01FSEZHbjNNQTQ2ZW5mY2hUWG1pYUxyVjdfTXNJb1I2Tm1WdzM4ak93SmlFeU5hUDlKTFo1QQ?oc=5",
+    "published": "2026-12-18T05:15:23+00:00",
+    "description": "Perez targets season ‘restart’ in Canada as he looks to ‘get rid’ of bad weekends and challenge Verstappen Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "99cc0a886c7aceb82bc3b824",
+    "title": "'Nobody told me anything’ – Sergio Perez weighs up future as he admits surprise at Racing Point exit | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONUd6Nm9vS1NSQWJUMDd5cEZ1ODJZNmhINWhBQThROGJ6U3BJRm1Fb0NZQk05X2tSd05EM3M3ZTZXdTlrSVhibFdGMjFIc3JDcE56MDZrY19DWjMxWEpWVXg3Sm90ZUI3aC1zTW10QzBZalFvLUt0RU9PSlZaRFByU3lBUnRvdzRsUFFkU3d3dEl4ZU1YYUk2cy1FWlJWV3JmZ3o0YjNDVXdNZVkteDNZX2lmbnJUa3N1OXRtejhmSGhFcTlCLXVOVjhrOXA0MVVPaVZIQXFzb1J5TU9BclVOV0VtS0R5aUdrTUFmSTBpd28talFjNmc?oc=5",
+    "published": "2026-12-18T05:12:20+00:00",
+    "description": "'Nobody told me anything’ – Sergio Perez weighs up future as he admits surprise at Racing Point exit | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
     "id": "f16b7248df34a9ce303d6174",
     "title": "Revelan detalles de la pelea de Canelo Álvarez en Japón; Jermall Charlo es el elegido",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHFCZzF4aGtKcFI0SjdCYlFLY3hkR2VXVU1QdHA0TFhxOVU0UlBDNXVXTGpES2xPb2dLekJSSzVMSEV2eE1lR3dGamdfSml5MUhiV1RLSWo3X3Y5U3dXVElBMG95Ql9hSmlnektKa3RnNEl1Nzk4QU5ROEdrdUhqRmpqMEhjNVFIQldOdEVYRkRpODdwc01XazFsbm9jQndRQWtwa05HcnF4SUEyd0gwTFktMzRSTmkxUFc1WHJnNG5xUjRYU3VR?oc=5",
@@ -22,6 +572,72 @@
     "score": 0
   },
   {
+    "id": "33eeb8dd1e15b77526ecba2b",
+    "title": "How Cadillac's improved pace at Silverstone showed the team are gaining on the midfield",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSXNVTjBBREdiNFFTLUs3TDVrVFJ1c2lNSmRyRXNrWFBMdnE5YkVyUG5leTQxSWFBV1doZ0VGV3hkU2lIdFozdHYxLXNBb3dpUTZ2WFZHRFlOdkNUOEhSVkpDZXRRc1JLMzRGamtraGF6cVVYNHB1d3RUNkdqREE1NGNGeTBrZ0hrSnR2Z2FwNjZfTW5qTFdnaXBqdWZ3bkZ5WWhnYXB2X2ZMYWU0dDJ5WGJWYmRUMjdtajl6UVBXdlNoWWRpRE10b1BEQTlaSUF5MUFTVVUtTG10SzhxNUc2MEdldjZzQ1Fsc1E?oc=5",
+    "published": "2026-12-18T04:58:59+00:00",
+    "description": "How Cadillac's improved pace at Silverstone showed the team are gaining on the midfield Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "59d1e6f9139feb1475416d95",
+    "title": "Verstappen concedes Aston Martin look 'very competitive' as he and Perez reflect on 'tricky' start to Bahrain weekend",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaXRxS2dObFpaVEs2VlFWaVNJT0JIQWduVmNGbk9Ua2RYQWllaXl1eHRNbU9BbDlFUFRmVUc5YnlNYm9Qam50UTQwVmRiclRBbFVsZ0duVGNXUzBOMjhJZHpiNVNHREMxcHh1UzRGbkI1U2kta253WU1NRWo5UElncVBjaVlGM2lOVVp5ajcxMTE2UE1vcS02ZzBibDRQZGprQUhvMFdKMXQtNEhPUDBoRXFXeDQtWVloM3BlMHpFbVJYN2JJVkFmSUppY0VOLUk4YzhSeU5kVGJ2LVR4ekY2MWk2T3dacFpId1NxaDVVTVlOU0ZJ?oc=5",
+    "published": "2026-12-18T04:49:11+00:00",
+    "description": "Verstappen concedes Aston Martin look 'very competitive' as he and Perez reflect on 'tricky' start to Bahrain weekend Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "f96b0538ac12c822f242f767",
+    "title": "'There was nothing I could have done differently' – Perez reveals frustration as Russell clash causes early DNF in Austria",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQenZVRlRXTjhQdWEtTXBVTVQ2NnMwMTNPNzNmc2lIRllSckI0SW5UOE01d09WZHRGV2xkZTFYVG9PQ2lfZW1vTC1fYm5naDRZNktKaDhZdG5GV0N0Z3dwMEl4QUpib1hYTm9xeUdaMUgwTzR0eWptV1d5OFhvSzdMejBOU3ZwV0FIWWhLNi1mNUk5Zmk3SV8xcnlMLWxSdG0wQkNodWJ2QUFJdHloRkdlNzNlUWF6Y1ZOc0NtM3FZdEVTcFRCSXFTdU1mVlpoaHpSZ3FEaEVLd0wyd0phVUlGTUlnTUFYTWlONnJndzZGeEdQdHRQYkZqTVR0UWQ?oc=5",
+    "published": "2026-12-18T04:48:23+00:00",
+    "description": "'There was nothing I could have done differently' – Perez reveals frustration as Russell clash causes early DNF in Austria Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 3
+  },
+  {
+    "id": "a3ea9bdc1bd7bb33f205e8e4",
+    "title": "'I felt like this could be my day' says Sergio Perez as he misses out on maiden pole in Texas | Formula 1®",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdERrbkFNVU9HUndXaEJ6Z2ZNZGpZN1FhWGttTUJfM0dOZHNxbnprLTE3eDFmNTBCSUtzQlFXdG5OZWdjRGtVbDMzWlQxTXoyQlc4aWVndDBrYjRXcW5yU2h0bWt6UG16ZVh4cFZfYVd1QU5ZTEZ3N0o2SlRqNUVrMlF0ZDlxU1ZMbzFMQi1SZllmTzQ1SjFUR2hqamFILS1YdnoyaTVNNnB0ZjN1VV9Zd3REdHdJTmdWUW9hWXotLTA4dzlYWlptSGlFcTJadWJyQ3E2bTlZZEJlTlVhT2RyUklqbW5idlpNYjZFWHJCa2pwQXEtNFdNc3NnQQ?oc=5",
+    "published": "2026-12-18T04:44:52+00:00",
+    "description": "'I felt like this could be my day' says Sergio Perez as he misses out on maiden pole in Texas | Formula 1® Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "4e6061f02b72ed0949761983",
+    "title": "‘He just needs an arm around his shoulder’ – Horner throws support behind Perez amid poor qualifying run",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaWxBR1ZWclFrSHRRRi15UzhHODhrSVZyTkRPcU0zT3p5aGEzQnNucU5Pem9CQm1hdmd6SFVrUEluVnNJUWY4V1pSeUxOZjUwcGVxQWpBWmc2S3hYRjFITDhBSG5rc29TYVpqTzFTZ3JTdjlZdUNDeGNwX2JHczRwMGFrYjBPWkNGTWpjdHp5RkdGcHhNWUZWZldLbzJRcWhVMkdrZlJDZjlwNTNpZ2FKZlJKeTV1ajRNczlZUUhtaEZwNWZyUVJlU1FWc0ZFb0ZJX3hHRFk1NWcySWRMekw1SjZSSVpVSUhIZnZpLUNCMFlJQ3N1cnM5Zw?oc=5",
+    "published": "2026-12-18T04:43:44+00:00",
+    "description": "‘He just needs an arm around his shoulder’ – Horner throws support behind Perez amid poor qualifying run Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "5b3d09ca8f601cb57dce8864",
+    "title": "Guadalajara y el impulso del legado panamericano rumbo a 2027.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmR0QXRGa0tXakFnRkpzVVdxSndPMFNNVGR6akNWbTkybGFwcjVOVXhGcUQ4WDhFb2FxRGZNZnY5U2FJYnRzUEFKN3B6N0lQOXlsdkZEbXoxdlpDcktqWGd0U28yNGpubk9LVXlXYW8ySm1kOUpFWUZ3OV9NR3BydjlnRWhBdGRLSW8yemh3M2lDa0RwUG1SdDhxMHlpTG5RUkhNTWJrM1Q?oc=5",
+    "published": "2026-12-18T04:43:20+00:00",
+    "description": "Guadalajara y el impulso del legado panamericano rumbo a 2027. ContraRéplica",
+    "source": "ContraRéplica",
+    "category": "ciclismo",
+    "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
     "id": "69ee5c864b3d31705dab0ce2",
     "title": "‘Max was in a league of his own’ – Verstappen’s Spa win ‘up there with the best we achieved in 2010’ says Horner",
     "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQaGh2TTg2WDVxWlJMWlBQaW1TMC1nbThpcVdrOVU4YVFhYnF1bG1Bc3VKeUZxZi00aFJfbGllV0c3SExJaTNDVV84V1Y1eXpEY09sN0huTTh5SktGX3FaTGNfeVMyOFhsMG83RzFFWG9sckFNWDA1WG9xVEFDdGFwVW1lUmpOeG10UnFWbDk4Z0x0a0xNMnNjZGRNbEpMWlZ0WUd5VkpuMnNoamljRWY3U3ZJYTBJZkZTcVpfNDEweEZZRnd3eTdvd09oamFURFJWeE9mRmkxdmMwdXg3ems3SFpHcjBwMVBPTk5qRzJqQ3hnLVBCd2FzM3JZeTVnY3JoTlE0Zmw2VUs3VElud2tSV2IwdS0wUGo2M1BuV1V4RXlFdXFUaDZkczlGVmdDY1NjMnRueWR1YkUyRmdCVXBpYUVwUE9vYm02S1N1QzZPNHJJZzFqejB1ZkN2S3JhUUJCUE8zSndGTm1VM29LcUxTdjBwZmVxQzA?oc=5",
@@ -30,6 +646,17 @@
     "source": "Formula 1",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "b82f764cbc0df8b50aac223b",
+    "title": "Reaprehenden en Texas a mexicano que admitió ser miembro de un cártel hace 19 años",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcjRnZm0yZzJvNHFud0JNb190NFpnN1Etc0ZVWFNZRDlpUVVyVnprdS1oVGgtc08wSVJtNkozaXdSSUlVdE83aFpRMTd4c01ZQ0VKUlpzM1hXUlk1YkJKc1hVMktXUGVOVlFjVExLSzFJRjg0aWZnMnRKcFY3bG5saWlfZXVaR21oREtTdEhnT2xOWlVjbkw2Q2pHUFVtSXJhR3JGcGowRW5pUUJHaGFjV25aYU9seWJVcnNabDVSZXdiSGJKZlE?oc=5",
+    "published": "2026-12-18T04:16:00+00:00",
+    "description": "Reaprehenden en Texas a mexicano que admitió ser miembro de un cártel hace 19 años LatinUS",
+    "source": "LatinUS",
+    "category": "ufc_mma",
+    "athlete": "David Martínez",
     "score": 0
   },
   {
@@ -44,14 +671,14 @@
     "score": 2
   },
   {
-    "id": "c980997e766ae0f5a57bfcc8",
-    "title": "Racing Point's Sergio Perez says he ‘didn’t understand the strategy’ that left him P10 in 2020 Belgian GP | Formula 1®",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOaE4yUHpmTHIwMktucWZfM2JSUEU4YUxKYVB5WkRKTU01dXltTzFCREU0b1UzbV9KeXI2OW9VOFJjMTBoMG04WVkycnV6SkdnSE9iY19TLTE0MG1iOVg0dnZPcmNPVTFYdHJLRmFSMXpRbzU2TFhFWnlCeGNMUWdyaHRHRUNPX0VlZFplMl8xaV95UkxyeHF1QXRTTjR4MjhicExtSGlNTHJBa1hBLTFtYnA2enhqNHdUbC14NDNpVDJscnN3NVJhSEJQZW0tYXNmS0Y3VHllOWhhdk44bk5oaXNtTzI1cmdKdXRTQlAyM1JkdWVRY1NQOFhfSHVWX0ZfVmNBV0xPTmhRNkRPN25YUFBkNV9oX2tZakE?oc=5",
-    "published": "2026-12-18T03:10:07+00:00",
-    "description": "Racing Point's Sergio Perez says he ‘didn’t understand the strategy’ that left him P10 in 2020 Belgian GP | Formula 1® Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
+    "id": "3dc04b7e2f464fed046e4a6d",
+    "title": "Presume Hades Aguilar que Morena renunció al excedente de la dieta, pero no comprobó el destino del recurso",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQnhFWWZRUUdRMHRpRUhZVmlOTGtQVTBJYUFsQjg2S0trNi1XV3pGOXRpYnlhQnZpcFBYYzl2UDFVT1ZfUkhMLTBEZDljS3FOWlhwdDY0My1KRFVLbTJFLWdZVnRCaDg4akdPbnFxZjJlaWpwdVFXWkFfYWhPeHlSRXJZN19DdFBZSG43dXp3S0NlQUN1MzVuNG5PbVVzU0RYNFM4UnpiNVY4Mnc5djZLZzItZ3BGOVQwN2VjVVhfc19jMUxGSUJQQ0M4c2hvTUxVVFQwVm5JZVZtUkF2U3gtcQ?oc=5",
+    "published": "2026-12-18T03:00:11+00:00",
+    "description": "Presume Hades Aguilar que Morena renunció al excedente de la dieta, pero no comprobó el destino del recurso Zona Franca",
+    "source": "Zona Franca",
+    "category": "ufc_mma",
+    "athlete": "David Martínez",
     "score": 0
   },
   {
@@ -64,17 +691,6 @@
     "category": "boxeo",
     "athlete": "Canelo Álvarez",
     "score": 0
-  },
-  {
-    "id": "669aff336d550763c7fbe5c6",
-    "title": "Perez explains Cadillac’s ‘biggest test’ in Miami",
-    "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNaWlPYlJkUGpNMHlLSlhncmtqTGdGSEhjMm5oR0E5c0dWT2tRTHhzVUd0Z3NMSjRSWEo1bjBneVl3NlFIZW9ZYVo4WlRQRlVoMmhqWWhBRDFwOThJdWhlUE1xXzJqMktKaUl6b05NS2t5d0N5ZDlYcFF5ZDRYMThEN1Bhd00wNFJUX28tLWY5RFZlVy1icWVnM2c1b3RvWTJTeUtLdzR6MVFNbjl3VWpQbFpoSWhsOFAzem9oaW9rSEEwb2tYOWhrVkI3TnJkVlJUaHllQjZnVkNTeWszVjV0T1ZGTUgwTVVDMFozOXhiOXI1OXNKZEdqTjZvcjdQd3RYWVRyaUJJTWkzRWdZMldYMWlUakt6Wk1GU2ZPR2pDN3kxdG9zRFlrNlFwRFJfNjB3TzBjUDhuMDhGY2ZVVllEUFN0ekpvNVhfZHc?oc=5",
-    "published": "2026-12-18T02:44:31+00:00",
-    "description": "Perez explains Cadillac’s ‘biggest test’ in Miami Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 2
   },
   {
     "id": "e624fc97633d059b47d00baf",
@@ -126,6 +742,17 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaFBpQzlnV1ZGOGE5ckpzLU9qZlRROXVDTUg4YlZtUHpuNTFSdWVQSUdyb0tLNDd4d0VWdVdFd2pfdG1wcUN6LURMd25tQWVlWDR0VkRVS3Y1Z1BGMkpPaXZhNjZBOHIxMDVzbGJfQ1UxZExQeGxJVGpvbWpxeFBQNzNmMzZnVDEtZEN3RUNucnNaUFpXdnZhX1ZYLVUyZkR6S1h6aDdwVWk0OEZhdG9JMWEza0k5QmZjRGFieWZzWjJNdW1TenlrOWViRFZ0MEdkNHpB?oc=5",
     "published": "2026-12-18T01:53:55+00:00",
     "description": "'It was a shame' – Perez laments Red Bull's call to pit 'too early' after Q2 knockout in Las Vegas Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "c3cdfb3be0200f4b80ff155f",
+    "title": "Red Bull boss Horner says he ‘winced’ at portrayal in latest Drive To Survive series",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUnRyTUJhM3NWTENJWGNOdXZjQVpNVXZYa0RnVmZiY3BWSGxqTjZ0VTRWRmRkTHkzU29zRnVNbHBzbmRQV2ZWNlpROWJmdVJaNzVoTUJCenBXUHlGbEkzMVlRQWxIOUlWaUtaUFo1VjJ5RnA5TXhyanVMWmdKUGN3aW1ZeDJ2aC1WcG9ZclZ2WFZrZDFDVGFGYW5TblJpRXRVMlROQkk3Rzl5WGlmLWZhMXBmbnNONzJjX3BrVk1zVnEyNW9meFJQdnI5dkhEN1lvVTNwZEx5Z3cxYUZzVmtMcEVBRTNUY2dVWGZPY29jcjM5VDlXU051VWtrbw?oc=5",
+    "published": "2026-12-18T01:53:13+00:00",
+    "description": "Red Bull boss Horner says he ‘winced’ at portrayal in latest Drive To Survive series Formula 1",
     "source": "Formula 1",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
@@ -198,17 +825,6 @@
     "score": 2
   },
   {
-    "id": "098ed6842fc17c21aa725287",
-    "title": "Perez found ‘intense’ battle with Alonso ‘super enjoyable’ despite missing out on the podium",
-    "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZmdIdzlpbWVacUszS2U0eExIR2M3Q28xQUNKc0ZYS2tXaUlvTmVocXZidU5oejFjdDFLRENRajJ0ckpkVDBPZEs2TjY0RzRWRV9SM2FnRkNPTndBQjVfOHBtRlFwSFhNcVkzWU9jYkVKRlppOEItNWJRUVhOTUR0bENrU3M4UlhJVDhBQ0g2Zy1LcFFiWWtBS25wcUx2QXV4N2U3TWJjbWZNWV9sMGljcG5ycEZtVXpmZzlVVVZmUV9RQkl6WUdSdHQ3QUlZUkNuOVJfc3NiLVE1STg4NFNhTVVWSkdTLVFTOWZUOE84YncxTzBqbkx4bk5yODJlMWx0SnBHaWtYV2IyT3Exem5aaHlzeHJIQUlyRi04RjlrVl85d0ZvMVBIQmJjYkNPdG5QSVRGMFVESUpaTjZDVzFweFl6UkY1aTkyRlVFQUZQTQ?oc=5",
-    "published": "2026-12-18T00:41:52+00:00",
-    "description": "Perez found ‘intense’ battle with Alonso ‘super enjoyable’ despite missing out on the podium Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
     "id": "d67f857b71c5ec28deb3846e",
     "title": "‘I paid a high price’ – Perez admits he ‘took a risk’ in race-ending incident after hoping to win in Mexico",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2kyZkgzQmZMSmdhR29TcFZvbHhqMTM0UF9HM1pGdnMteEFnenNUbEl4clljSnpwaFNXSkdSb3ZBb0pIczVNUHlNaGtZWkRZd2hMUXRUNjBMT2F1Uml4UG5xM0wxMVN4UVVOWTNUQWE1WWxhS1dHRmo5amtUdTgwUDVsU3F4YzJSUklycTEwVG4wcDBSVnJpczRjVWRmN3NFcXFrTjRyMDJuMy04N0s0X21reWNvcE5yTVR3dzRWMkRTVzRIanlsSFc2bHhQYkw1NGVyVm9Ydw?oc=5",
@@ -272,6 +888,17 @@
     "source": "Boxing News 24",
     "category": "boxeo",
     "athlete": "Jaime Munguía",
+    "score": 0
+  },
+  {
+    "id": "1f58f1e73016eeec7431ec9b",
+    "title": "Verstappen pays tribute to Mateschitz after US Grand Prix qualifying – ‘without him I wouldn’t be sitting here today’",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQW9uQnZBdHVhN0RzM1BHRDlWYWhDSE5DdXZfZGE3eHpGUlNMb3R0SUhEcXFZT0ZEdUN3N0tyWTJPVlo2aU9POE8yenY4RWJYM2U2eFVGWTlsUHRuZTJNTVdaNVd6WUp6dW01QV9pXzREaG85LU9qUUZQenM1cWtmLVFndnRwWTMyVlk3bkRCbDlvOGxlWmdjZ3RPZjltd0FtY2tmSUVjQklBbHJfRXlKSkM4T1lOQ3A2TjdGSEtSbGlhdldtYS1jOUN1QmhTeE5kNTFRYmJNb1EwMUlFSE5tYzUyekllQUQyU0JrWXNrQjR4QWFNLWhQSzUxbHA?oc=5",
+    "published": "2026-12-18T00:16:18+00:00",
+    "description": "Verstappen pays tribute to Mateschitz after US Grand Prix qualifying – ‘without him I wouldn’t be sitting here today’ Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
     "score": 0
   },
   {
@@ -341,17 +968,6 @@
     "score": 0
   },
   {
-    "id": "1e48bceeb846b3e2b5d714db",
-    "title": "Horner says Verstappen’s Hungary win was ‘one of his best drives’ and backs Perez to ‘come back stronger’",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWZmUDl2M0Y0UTRSN0pITkFOS2EyTVBtb2FYLWlkQUVRUmdjcG50cGd5emRsMk91azVoZ0Zqb2hIZU1wSndscHhwMnYtUzRnWTlWR1djWkRpRTg1VzVGNFFaNTBHYWU1ZnRteDk0OGxkTjlobFFWMmFDR1pJRnRORWRwYUNVT2ZiYnIxb2hLS21fR2V1ZFJlNnFyMzBDX181a0xvYmVxQ3JmSmtSM0k3Nm9aRHlTN0tfM2locXFLVmh3aEcxSEctbWZtVmVUdjZpYTdPbE1WUlU?oc=5",
-    "published": "2026-12-17T23:49:55+00:00",
-    "description": "Horner says Verstappen’s Hungary win was ‘one of his best drives’ and backs Perez to ‘come back stronger’ Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
     "id": "fcf33bfa2976e8c72f977a15",
     "title": "Perez handed 5-second post-race penalty for Safety Car infringement – but holds onto Singapore Grand Prix win",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbEw4MkU2V1hqdWRTWEpOSFlYWTVQME1vZGE2bTV3WHVEUUw3T1owU1ExaFotRUlURmtMS1R4OVg5aU9CSkZETDF6MXZhNTRVVDBsMm04TmlVRjlVRW5RTWdyOWtlTWgxOXAxaEpOSUgza2prZXU3cTNYZlVCYmNsc0RyVWdMWVpDeno5enlXdjFUNW1QczlPaW5fR3prdWJQSlZhcGE3a3VnRFo1N29OYTE0THZIdGJHYVJmYWJiU3VoVXJOMTNDRnV3bThzcGRITFZFVC14bw?oc=5",
@@ -371,6 +987,17 @@
     "source": "Debate",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "1e3d4efe9751205f8740b1a5",
+    "title": "Grizzlies List Quinten Post as Doubtful Against Rockets",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNWgycGI3NnY2UW84TzF2elZpQ2oxM0hwOERJNzlfd01ZNjZ3SXhueGVTcXN5M0lsOXJyVzRDa0NCSmpoeVBjcnNvNUlyVkh3TlduQXQ0WWZ5eWlPR2JDNURiVkxoaWxzdFZiaVR4REtyMUlTV28wTlZiaVBZVXZYTlRLdlpMVDd5dHlrRg?oc=5",
+    "published": "2026-12-17T23:35:01+00:00",
+    "description": "Grizzlies List Quinten Post as Doubtful Against Rockets Yahoo",
+    "source": "Yahoo",
+    "category": "basquetbol",
+    "athlete": "Karim López",
     "score": 0
   },
   {
@@ -418,6 +1045,17 @@
     "score": 0
   },
   {
+    "id": "17893dbafd568cc1f0dd17ae",
+    "title": "Suns vs. Skyhawks (19 de Dic., 2026) Resultados en Vivo",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVBPdGYzd3ZBUmdFdGxyYlJzclc2MW1yTnAzYlVaNEVxOGdWSVF2d3RjcW1ZbXdHZWtrUDZRT250bG1Sb1UxVF94TXF3dG5FbVBGQU5kSkdwc240Tlp4X1VDS0xJR3RjSUxhZHc3d3pWOGtLLUlkdlRLcjBINU9UenE5UkZ5LW5OTWRPZVBueEw?oc=5",
+    "published": "2026-12-17T23:11:56+00:00",
+    "description": "Suns vs. Skyhawks (19 de Dic., 2026) Resultados en Vivo ESPN México",
+    "source": "ESPN México",
+    "category": "basquetbol",
+    "athlete": "Karim López",
+    "score": 0
+  },
+  {
     "id": "e74db0e14803b43ec69c07a0",
     "title": "Perez targets his 'biggest dream' of winning in Mexico",
     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYzZxZGt0QjI5Sm9OMEFYVThxQ0JLazdHTnd4WEVVU1M4VklVbXJGYmxhYldmeFV1OUZXVEhSTll0MDRxdkk0bzM4UnIxWmhmcXpZUEdKaXRmUzgxZHZHdWJDNmE4MnpRXzZzSWNIYll5cTZNck40SDBXRm10X3huZ0J6OFRYVHJ6eE1BU3UwNVhWUXJfRlBrdG9SX3ZzRlQ4X3YySU5KWjBWdE4wLVJMVVMtN2N6emxIVTZRREJPdEpmOGpIVTgyRko1cmI1RGI4N3gxdDBsM2h5ZnF6RE03SG43QWZydjdYOFdHSE44ZWFmRTRycGZQdzFVdmc?oc=5",
@@ -427,6 +1065,17 @@
     "category": "formula_1",
     "athlete": "Sergio Pérez",
     "score": 0
+  },
+  {
+    "id": "05ffa197aa63fdfe5f3ec4de",
+    "title": "Arrestan a un hombre en Texas por ingresar ilegalmente al país y revelan que había confesado ser sicario de un cártel mexicano",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPREpfVDNXVnZZdEl2M0NsRzdNaVNzdEJYVDg5U3luakpvamdNNlVRcllhUldyb3lJLURJeUt2SmRENER3YURvc0dCb3dXdFBVOUluWXJCWU5KTEJaMVMyMnVZX2QxdElId3N3dWhBOTcxOXdOa0YxRzI2N0o4S0ZHNHFwVnNxZGlQSUNnaFVHcGhMd2hHTDF5RTR6aGVEUTRjcmpmamxJUVhERmJCV2xFN2FkM085VmdBNFgyM3JVblRoemRhRGNUeFg0UDBkUDFPdmlNQXAtaDI4UjIzWTJUYlBkOTFzTnBBWGpwUzlzejhJcmpKOHdrTTZNNjJrd9IBmAJBVV95cUxQcFpzaFY1SWxiSUpCcUdCd0dDMk9fSk9FeHpZQThremlOSXgyMzctZU41X2E3MmoxLWV4NDZvTHVDQnMyeElpSjlZU29XaVd0Xy1pOFJnMlR0WUN3VXBGR3JEUk5FUGtPMlRxek0wUTYyTTY1RWJhN3ZEOFBVaEhwVFdxcGpsbjJzemRoV1cyRzlBODFVWDlZTXpnWHNWb0NPVWZaTGpESmh1V3V6NURjMHhiZVljS3VidGtPenI3RmNna2d6RVFTQS1oNHBMVnRjSk01RGhSaU9aUTRyTFJBZkk0TFJzb0hwNjFJcE56NzVUZWNiNmZ3dGVYenNmQXdpR24zakN2TjBZbUhyTFNNRTlYbUlXeWFn?oc=5",
+    "published": "2026-12-17T23:01:00+00:00",
+    "description": "Arrestan a un hombre en Texas por ingresar ilegalmente al país y revelan que había confesado ser sicario de un cártel mexicano Infobae",
+    "source": "Infobae",
+    "category": "ufc_mma",
+    "athlete": "David Martínez",
+    "score": 3
   },
   {
     "id": "58bc1b8d13cc82922d482ded",
@@ -448,6 +1097,17 @@
     "source": "naiz:",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "880825fd484da265fc90330d",
+    "title": "Cameron Boozer Was the Youngest NBA Player on Opening Night in 2026–27",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXZOUUV5TXlSNFlhLVFwM3o0MDh5akVlRnRveEE0LTB2V09hdXRzbVVyN3dLRjNEZXRiVkg4dWRiZlFlZ29fNzlmRVN1OFVFTXlUamlOM1ZqNXE4OHM4T090UmhJYXlhMzZINFZPbmtjSnMwazlSVHZScjhITEFJbFM1SGdRX2NWMkE?oc=5",
+    "published": "2026-12-17T22:59:25+00:00",
+    "description": "Cameron Boozer Was the Youngest NBA Player on Opening Night in 2026–27 Hiptoro",
+    "source": "Hiptoro",
+    "category": "basquetbol",
+    "athlete": "Karim López",
     "score": 0
   },
   {
@@ -492,17 +1152,6 @@
     "source": "World Boxing Council",
     "category": "boxeo",
     "athlete": "William Zepeda",
-    "score": 0
-  },
-  {
-    "id": "aefa822e24ae8c76a12164b5",
-    "title": "‘We knew this was the price we were going to pay’ says Perez after quali crash results in P16 finish in Monaco",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbFE2dkktcEtreWFoams0REl4ellzS0VfR2VZTl9PYmRPX1Y3M1JBWmJrS1pZRVNkdnl3Mk1OV1FsSk1keFFXXzM4LV9rT08tZkx4bWNPNzFXWGIzVUpDZmJQM2xjM1ZsdFhPeDlDN2ZYd3d3cjNGVFZPcGZ1cUh5N2ZYTkJUS1RtYlMtb1pid2xPNVN2V1hlYWIzczBiSmhUT3otOUVJRzlVT1pXYzdNVkJkQ1dhSkc4dVlDdDByYkpOb3l1QkdWYzhVUjhVcXQwUWRkQXZGQ0ZfRlNl?oc=5",
-    "published": "2026-12-17T22:12:57+00:00",
-    "description": "‘We knew this was the price we were going to pay’ says Perez after quali crash results in P16 finish in Monaco Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
     "score": 0
   },
   {
@@ -583,6 +1232,17 @@
     "score": 0
   },
   {
+    "id": "3aeda9d63daacf945b8fb642",
+    "title": "Penalizan a Checo Pérez y pierde el podio en GP de Italia",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1dUM2Rlclc5d3NPcEd2OTRzTDNIZ0tKLV9ZNmtCdnkwWWxJMFJIczVmTllad1NmeW9tSTRhQWtaWTFGckR5eGJaYVNMbTI2TjBWU3Z6czJfNlhIdTQxYXNvLXlEdDg4ZmhPbkZUU1lKQUh0MjhHQVM0VjhYSjhvUFdtek1LTzJLY0FwSnlHMGRHMG9kaU9qc0hSLWRmZGVyckE?oc=5",
+    "published": "2026-12-17T21:38:45+00:00",
+    "description": "Penalizan a Checo Pérez y pierde el podio en GP de Italia TUDN",
+    "source": "TUDN",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
     "id": "d777f71bd9533d8a0046cf08",
     "title": "Race winner Sergio Pérez 'had the pace' to hold off late Russell charge",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeWdINTJLNGZLZTZ3WmxYVnRmQkMzUDNDX0E5TENxc2p4eDhXYTFTekVudktDelp2dmFwRGl5aEFZdGNYcElyOU9KZHpTMTJhY25kU2hWNDNNUzdMYmRGc01RanFlOEtTakVOY25kYXRrUWVkd09jNDdHOFJ5MHJvTHJXbEhNVmRQOGlzQnc2eUx5emJpMS1fRW5pdjJ5eS0wbzBWUVk2dktoUGo0RXVfVWJpWUMyemhZWkhFUkdYQmRhUmNB?oc=5",
@@ -627,6 +1287,17 @@
     "score": 3
   },
   {
+    "id": "ac54197ce82a5e3c283ad292",
+    "title": "David Martínez no será considerado en Defensa y Justicia y debe regresar a River",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQVdOVmdWSEtITDFlNmJ3R1JQeTI0YUhadXRMcHFhX21hRnRRSV9hbGdHV1FGYS1NY1dNSmdSQmpnVExhUk4yV1BTNGpzdHAyV0pQNUctUFRlZFdTejNhblFLbVpCY3VjWUtiZGo3MHdXSk5BejNsMVlDeFFmNVFRbHFZT3UwYmVCZ09Fb3ZRV0ljd1Z4MURkbnNkeE1taFZqTU9iakxJNU9aeXQtelExbjFXOVhKVi0waFA5TEJzSjFYSk5qbExIZjNZckh5WGs?oc=5",
+    "published": "2026-12-17T21:28:24+00:00",
+    "description": "David Martínez no será considerado en Defensa y Justicia y debe regresar a River Radio Bicentenario",
+    "source": "Radio Bicentenario",
+    "category": "ufc_mma",
+    "athlete": "David Martínez",
+    "score": 0
+  },
+  {
     "id": "8d23fdef4461c2e7ac85fc97",
     "title": "LMB: Luis Cessa, ex pitcher de Yankees y Rojos, firma con los campeones Toros de Tijuana para 2027",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ3Bqa3R2MVNEQUt6VjdLWEFuNURSeEptOFhYUkNDclZLUGdob1hJMVJhbjh1ZkRRZ0VVeHRXMUJydk1uNEJNc0t3amtTUGpfSG95cmFtd0JERFlXYjU2eDRUSENsaC1MZGJ1Rk41YjVBbUY4TzQ4Q21INjlCUDNqTkNIQVNjWXpzZllaV0FPbm9xWi1LTmNBTTlSY2I0RUVDbW9nZW5ZZFFKNlVGY3NycEFHbGM4SnpSNkZ0cUxFY3dJLThUb0hvM2xSWnNLSWszdWFuZ0lNSlltV0Vm0gHiAUFVX3lxTE9BV3lSb253STFMeV9hNTB3ZGY2bGwzOXZ1U1N6VjgzR0tpVW0zbFBvaElUdmlYSkRhQzE5UFJCWF83dTRKYklHbmMwY1oxNVFnSDBuelUwMzM4V2ZXUGVSMVR6WXRWS1BCdTBYSEpNMWtXTUtlcnBQTnduV21oWHFINXRoSDBtMnFTc0Q5cWNaNEk5RWpDWDBlN0FHNnFaM0hnR2JuT0ZuSjhxVDJWaktuNXBwcTlfYjRsS1NBUnVBc0pWX3RqeEJHNTVaUTlVQXBkU25UYXUxNnBhTldELWFfVkE?oc=5",
@@ -665,17 +1336,6 @@
     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOc001ZU9LdlBueHBvMUZwZElxMC1LLWRYeHI1RTZtWXVKOXpxVXFxU2R0RGtpYzZnYU1zLUprMjJ2ZmZLV3NxbDZSN2p4dmRfcjJ6ZDFhVGF6ZEdjTzZKVzJlcVRDb2RUdlNETEdGR09DbzJvNXptcUEydndrbEo5a2w1S2dncGJjRmJqVUpyT3BGMWlPV3IzMWNlc05hN2dVVzlzUjJqNG4yaUFiVFBocjNiQWI1dUNIUldlRERGME0zOWg0TVc4S3NxRFVvcVFDSnpkR25ydUV2TFNCUEM1SzFpMXZvVXRTZDhSUDVwcWRZd29ReC05R01CdzFTU3NRSW9WamVCemM4WTZreGp4RkQ4a05RZjJFNDhWN3ZZLVc4amtYS0VDRWVjXzcwMnJ3aEZSVGh6LUY3TzdjdVFJQ1NOdEU5OEhiLWZvbHViQ2I4YjZKNlRj?oc=5",
     "published": "2026-12-17T21:17:39+00:00",
     "description": "‘He knows it’s a big year’ – Christian Horner picks out what Sergio Perez needs to improve on for 2024 | Formula 1® Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "09606d57fa8bc7aa01e1a437",
-    "title": "Sergio Perez admits error that sparked penalty as he reflects on ‘chaotic’ race to P2 in Saudi Arabia | Formula 1®",
-    "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQNmUydVBHdmtfN09femFXT190Uk9CWkFmTTFFZVZCaFVsUVFvV1VmdTZmSnpNUWZBeVhpMFB5VDNpdk56MWNsa3NCQndUTDNybm5lTlkyNzl2al9vUkVSMzlpeU9US01qaWZSVFZBQzVzdUJ4aWpESExtVlk4WG03T0lPc2JGT0l0NmMxMkF6X3k0cXppcWdleWJwX1Q4MXVRaG52SEdydTRmMVRnNVpJUkZudEkzcVktTnFUaHlDb1V3b1E5UnZUTmtvN2RjeEFLaGNhMmtNbUhkX3NSQTkwWnJvOE5vREdsY0dpZzM1T25CbkhNNl9wMkstbUJvN1JtREpQR3VMejhEM3hMalhvYVlMdHhFMVNlNFRuUmNZM25GTmhZd09UOVZWTFI1cFYzTjA3aUdFdjg3T2JEcVlDYlRyd3R3cjBuWGU0MUo2ZTVRSGpvZVpiXw?oc=5",
-    "published": "2026-12-17T21:14:42+00:00",
-    "description": "Sergio Perez admits error that sparked penalty as he reflects on ‘chaotic’ race to P2 in Saudi Arabia | Formula 1® Formula 1",
     "source": "Formula 1",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
@@ -943,6 +1603,17 @@
     "source": "MARCA",
     "category": "futbol",
     "athlete": "Hirving Lozano",
+    "score": 0
+  },
+  {
+    "id": "4689574fd4f01184fb2f7c9e",
+    "title": "Cadillac Cleared Out the Men Who Got It on the Grid. Here Are the 3 Hires It Needs Before Bahrain",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckhmd1JDaEhOVVBOQkJCSjA0ZS1lWTRiTHdFdkl0LU01ZEM1aFVLel9sWDZwWVRMTTJHb0JQWWNIaGoyYlRoZ3JYaWE1djJBYUNoUllxTzFJMWhoWmZpa0JvVDhUYTJmbmJuN2FsUlVtQndnY2NzZnVfWUlXU3ZMY2t4M2tqR1BT?oc=5",
+    "published": "2026-12-17T19:00:00+00:00",
+    "description": "Cadillac Cleared Out the Men Who Got It on the Grid. Here Are the 3 Hires It Needs Before Bahrain Yahoo Sports",
+    "source": "Yahoo Sports",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
     "score": 0
   },
   {
@@ -1815,6 +2486,28 @@
     "score": 0
   },
   {
+    "id": "f9b63ff47f5d0efc7d2b7e23",
+    "title": "Charge vs. Blue (20 de Dic., 2026) Resultados en Vivo",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ESDlLeUhzcHk3RHNkb0ZGQjdkOFJiTldjR0VENU5MYlA3bVplU28zRHBsVUVPelY1M3NBWGhMZjFyU1R4c21jX0JJUzZyQXFoUnhDRWtlNlhNb1ZXOU1yTjlaREFmclVxN2l4SkIyNDBidlRQeFUzMGl2SlJZQQ?oc=5",
+    "published": "2026-12-17T12:25:04+00:00",
+    "description": "Charge vs. Blue (20 de Dic., 2026) Resultados en Vivo ESPN México",
+    "source": "ESPN México",
+    "category": "basquetbol",
+    "athlete": "Karim López",
+    "score": 0
+  },
+  {
+    "id": "aa76210f9e10142e4362aadb",
+    "title": "Go-Go vs. Hustle (21 de Dic., 2026) Resultados en Vivo",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxY2t5bEpLZElJRk1ZdTBDQWRjMU1oaUpzRE9WOThYR3ZzWXMzb1ZqUGRaOVZYMWtCMEZBUVRqWndFczRPZVlhbC0ycTZ3bllCQS1LNE01MldTWVlCQmlnLXh3U3hseHp2MHg3WVZ1UWxxZnBtM0UwQzctRlgtZw?oc=5",
+    "published": "2026-12-17T12:24:58+00:00",
+    "description": "Go-Go vs. Hustle (21 de Dic., 2026) Resultados en Vivo ESPN México",
+    "source": "ESPN México",
+    "category": "basquetbol",
+    "athlete": "Karim López",
+    "score": 0
+  },
+  {
     "id": "7880c1e4ebfdf8112452a1fe",
     "title": "Albacete estrenará un nuevo festival en 2027: ocho horas de música y artistas míticos de los 2000",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTXlRUXNlZkh2UU1tYlJBemkya0tCbElnMWlKYnhWNnNnbXhfRnpoZ1ZQMVFCam5aYXJqdkR5SlFZT0ctQjVDZnlhZ0MtNTdkMlMzU0Nmb2M2VnFSc0U2WGJSRTE3OWs0R0ZnMjVJS19fcmIyaWltcmVybHdkM1kzejdkV3F4a1JfYWhhUGJzVG85UUE2M2xuTDZkWUdfR2ZqSmRpdnBBX1RXWnhScjZObk5DMVgzUEF2VG43SzRISXV6LW9hWUNNZFJCS1diUXFmWlFMT3dOUm5ZNVVu?oc=5",
@@ -1834,6 +2527,17 @@
     "source": "ESPN",
     "category": "mlb",
     "athlete": "Alejandro Kirk",
+    "score": 0
+  },
+  {
+    "id": "8a3bb8fe29e66802a8d4aa85",
+    "title": "Stars vs. Herd (22 de Dic., 2026) Resultados en Vivo",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PUFdkN09qN1ZuRkhlQWx1U1lOelJ1cDBWNXBVMno5eDFqRkFGclJ3aXhDU0NpMWE0MnBON2ZONVJFQkRCclVWOENxbW54cXA5c2JwVFcycE80N1RhS2dfTmlkbWxpYVJ5SG4yYmdmVlZQZ2lVbzhWTXJDb1BjUQ?oc=5",
+    "published": "2026-12-17T11:52:13+00:00",
+    "description": "Stars vs. Herd (22 de Dic., 2026) Resultados en Vivo ESPN México",
+    "source": "ESPN México",
+    "category": "basquetbol",
+    "athlete": "Karim López",
     "score": 0
   },
   {
@@ -1890,6 +2594,17 @@
     "category": "formula_1",
     "athlete": "Sergio Pérez",
     "score": 0
+  },
+  {
+    "id": "48fd437cfd9da6b990206fc7",
+    "title": "Chicharito y Carlos Vela son baja del All-Star Game por lesión",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHc0T19KZTJLR1QzVG03YU1GSG9aQlhMYkJTTUZRdmUtd0pkQi1Pemk2UDhaQUkxOXdxMUlJa0dxQTlscDc4SW9CUDFwVkFFZGU4VlBtVzQ0cTlhYUgwYTg3MlVzM2k3b19aSUtYcmwzX2NlS3V6MHBtQk43cmtmcWJOUTR5d0ZvTnJOSG1nUEhLcVNjV1R1TWQwZHg5My1sbVRLTmNvVV9UQQ?oc=5",
+    "published": "2026-12-17T11:05:25+00:00",
+    "description": "Chicharito y Carlos Vela son baja del All-Star Game por lesión TUDN",
+    "source": "TUDN",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 6
   },
   {
     "id": "38fb3833c1dc9b2f024cffc2",
@@ -6191,17 +6906,6 @@
     "category": "boxeo",
     "athlete": "Isaac Pitbull Cruz",
     "score": 0
-  },
-  {
-    "id": "3e857bbfaa09c99f7a6e355b",
-    "title": "‘Easily preventable’ – Cadillac boss Lowdon vows there won’t be repeat of Montreal suspension failure",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTHpyVXNzeUVyODNnRVh1WWc2U0ZoQ0Y1OE5iMTFjUDhqajh5ZG9oUE1ETnRXUmVUNDlSaS00WjE4OFNTNFNjODMtQlQ0NFV6RHh3NkRzLXlGZTJQdjNlS1RIdHlPXzZ6Z1J4bjdkMUctbXB4OGFsRTYxNlpOdGJVa0JJaHNQeFByRVFVN3VPMU5fZjRFVENnaVNVUFNKR0JDUEhQSjVZNDQyNWJLZUdjNUlTNVBtbW9yWEtMVHpTeEhfdEtpY3E4ZUJnOGN2cGpwWUpqRy1OemdCdw?oc=5",
-    "published": "2026-12-15T18:00:05+00:00",
-    "description": "‘Easily preventable’ – Cadillac boss Lowdon vows there won’t be repeat of Montreal suspension failure Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 6
   },
   {
     "id": "84e8d8fea0cc386997d71645",
@@ -15232,226 +15936,6 @@
     "source": "E-Tlaxcala",
     "category": "ufc_mma",
     "athlete": "David Martínez",
-    "score": 0
-  },
-  {
-    "id": "737599075db5fe763f852ddc",
-    "title": "\"Rabia\" en Galicia por la reincidencia de Miñanco: \"El narcotráfico es más que una serie, sigue destrozando familas\"",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNElYUmpVSjZfckpaWk9XR1lrSW9nOENkOVljUTRQTXFjQmR3eUsyQ3pzeU5qbGVYZVNXa2lsSkpVX1BiaHRyM3JUdlZDaEw4RmtaZDFvZ3kwU1hXQnhaSG5GcUZuWUJyVU80VHhLeERkUGd6ZE5PNno3eEdVbTVteU5aanA4NzJFUElOQXJwV3VEVHZkNHZ6aUZGajF4azhBeWNxUnRvNk9HT1BKbElob3NIYzB6Z084Uk10QTlsdHI0Sk9TdWlhcE1BQUp5U2V6aklyOEpmbkpVY200NDNCSUk4cjVuZklQYnk4WHdYWERaOEItZ3pneWFYWWFVR0ZxRUlRQ0hsYWdISDZzVkHSAY4CQVVfeXFMTTRJWFJqVUo2X3JKWlpPV0dZa0lvZzhDZDlZY1E0UE1xY0Jkd3lLMkN6c3lOamxlWGVTV2tpbEpKVV9QYmh0cjNyVHZWQ2hMOEZrWmQxb2d5MFNYV0J4WkhuRnFGbllCclVPNFR4S3hEZFBnemROTzZ6N3hHVW01bXlOWmpwODcyRVBJTkFycFd1RFR2ZDR2emlGRmoxeGs4QXljcVJ0bzZPR09QSmxJaG9zSGMwemdPOFJNdEE5bHRyNEpPU3VpYXBNQUFKeVNlempJcjhKZm5KVWNtNDQzQklJOHI1bmZJUGJ5OFh3WFhEWjhCLWd6Z3lhWFlhVUdGcUVJUUNIbGFnSEg2c1ZB?oc=5",
-    "published": "2026-12-08T12:05:00+00:00",
-    "description": "\"Rabia\" en Galicia por la reincidencia de Miñanco: \"El narcotráfico es más que una serie, sigue destrozando familas\" Cadena SER",
-    "source": "Cadena SER",
-    "category": "ufc_mma",
-    "athlete": "David Martínez",
-    "score": 0
-  },
-  {
-    "id": "29f66d732c2e46310ff2fa95",
-    "title": "Top Rank ficha a los prospectos invictos: Benjamin Johnson y Jordan Roach",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjkydEdzNGNZdER2NHBkQ0ZXUk01bnFWQW56aURhQ1hrMDJySEVaVnprR2xDQkFfOWYzeDFCV1NSOWhSUkhONkFGaVFWRjRreXY5a2JBMkhZUkN5MVJRY2pQQmRYTzFwTEFTNTFEaWgySzdSTGdybl9CZVk1akZZWVlCSVYtWTBPSWFDTEVsajZPSkFBQjVSdlFtOThOY29XNzBsbGxhUWpWLTRXemk4?oc=5",
-    "published": "2026-12-08T11:45:23+00:00",
-    "description": "Top Rank ficha a los prospectos invictos: Benjamin Johnson y Jordan Roach Solo Boxeo",
-    "source": "Solo Boxeo",
-    "category": "boxeo",
-    "athlete": "Jaime Munguía",
-    "score": 0
-  },
-  {
-    "id": "ecc168ae797b3568a183824b",
-    "title": "Emilio Rodríguez, el ciclista mexicano que crece en Europa y apunta a Los Ángeles 2028",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUlMMXp2ZldmYnZFTkxOT3FrcUxGMkhmQnZJR2NUZTlQNGFWT0ZoM1U1S2RKd3NNSDJhWHpmeVNEa21yVjhtVDdpWFZheVFmUmVnWHhnTFZ2NktHcTRaLXotRTMzb1Y5aENQenV3THhLWlQ1SlNCeUtIUE9aaGlWX2lOc3pLa0lOYjl3aWpHbTgtbnNsMEoyMmpEeHkwWXUtdFB3NzhPdDEzWVkxTzVEVDZCdw?oc=5",
-    "published": "2026-12-08T11:25:00+00:00",
-    "description": "Emilio Rodríguez, el ciclista mexicano que crece en Europa y apunta a Los Ángeles 2028 24-horas",
-    "source": "24-horas",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "f38dd6b7fb04ddfb9e6dfdbe",
-    "title": "Luis Javier Hernández: \"Otro aumento en la factura será un desastre para hogares, comercios e industrias\"",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMi1mR05FWWZCOGs4WjlGSVdMc3F4dXJtVHRYUjdrOU0wSVJmY1hRM0ZudkkwdkZmdlhNRjhocThTVEJ6M3k1dHVIRmVvTEhjXzhLc3lFRV8zX011VkU3WjRmVjA3bmw2TFNYVlo3X2FfZVVnaGJNZ052blVFdWcyR2p0eXdxUkNIdUM3T0NuZ3kxVUkzRjIyeXNnVVVYcnJteGMxaUVCZHQ1WHVrZUVrQkM5ME9VUkk2aXJnc2VMN2NUZzR0V3RlUjVSSjR2NlZQMjFOQ2Z4eFlvM3BFaVk4OUtsT1pmMXEzV0VmMGE2d1hFTWlpZVl3RmFJTkxZTW1FRll4YnNPSnZ6ZlNDeHdzUmlsVVNtZkJKMXc?oc=5",
-    "published": "2026-12-08T11:19:00+00:00",
-    "description": "Luis Javier Hernández: \"Otro aumento en la factura será un desastre para hogares, comercios e industrias\" NotiUno.com",
-    "source": "NotiUno.com",
-    "category": "futbol",
-    "athlete": "Javier Hernández",
-    "score": 0
-  },
-  {
-    "id": "1bf6e1f02c74b8e745f6c501",
-    "title": "Canelo Álvarez anuncia pelea para finales de marzo de 2027, posible sede en Arabia Saudita",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZzhxZUMtYWFKemxOaU44TnVRVzVwZm1nTVNPclEtbFhWU25qT2JoZGUxQnRITzVuNHNVbmg2a2tqaXlRWTVzTEpRTXNwUEFERlk4UWFBWExEWkYtRExGLWdoVkx3TWxtaG94SVRfbEpvYnFrYXFaNmxuMkE1c3ktYWpwMA?oc=5",
-    "published": "2026-12-08T11:16:04+00:00",
-    "description": "Canelo Álvarez anuncia pelea para finales de marzo de 2027, posible sede en Arabia Saudita Columna Digital",
-    "source": "Columna Digital",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "c3912cfb7675c29d162026a3",
-    "title": "Checo Pérez cierra su primer año con Cadillac en F1 sin puntos",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZEVIWkhXRWV0VEctSm0tcWhackkwdnVTY0VPcHlRS2JpWEZuMXE1elV1b3dja2c4TjBISTd4aG5jR3RuZWlCcHlmeVB3YmQtcVBjNnM5TWUxOHBvZXl3VFRzU1ZzWVhIaFFMV1BKQTlYYU1DTDRxOHlMbnhnUnVyMXlB?oc=5",
-    "published": "2026-12-08T11:13:11+00:00",
-    "description": "Checo Pérez cierra su primer año con Cadillac en F1 sin puntos Columna Digital",
-    "source": "Columna Digital",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "8e503e3e3ebb06802a55aef7",
-    "title": "João Almeida offered UAE olive branch - But his bid to rediscover form overshadowed by Ayuso comparison",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbGFKQkpwM3MxSG1ORnNweVFVTjRKSWNuVjhQZXl6WVNQY2gxVjNtSjZtSmtlQ0YtUWlrTkJPSVdQYVJVVmE2NFdXUS1iZ2RwMzBaYlAyeVA4SmZubk1hWE9IZ1BNVG1MSVAtOE05RTgyejczS25aVldpcXNDa2k5cF9rZUJyZURwek1Kb1c3YTA3OENySmdQa2Y0SDlja1NzN0tCSVZENjlJSG53TjVuRUxiSVIxT1VIYWZyYWJYQzlIeVc4X3k5VThEQ3JVMV8xNEln?oc=5",
-    "published": "2026-12-08T11:09:00+00:00",
-    "description": "João Almeida offered UAE olive branch - But his bid to rediscover form overshadowed by Ayuso comparison CyclingUpToDate.com",
-    "source": "CyclingUpToDate.com",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "d61123f388fa8c0b58ff0ee7",
-    "title": "Pogacar, Vollering and now Vingegaard joins UCI Gala guest list - Cycling's governing body set to outline reform plan",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR0RUVWo1MVZwV01nVjVFMWd0bTBjMGptV01iT21DcFdtdlgwRVlVbFNjVFZTWUhSSFNsZThmajkzN3JFSXNtWEJJTi1xLWJNTERRZkdZR0R6S1l4N0xXdUVON1dVanZGUFc5ZERWcnFnbVhKMnZZbzFJVzVVZU44OHlqc2drSms2QjBvY0oyd1JyQTBCNzVhTXQ5VjZZWllpek9PbG1IM3d2TjJkQ19TRWFfVUxfbmFUMzF3QWxjQUpqajVrYmZ2T3d4Z0ZrdW9xUXJsd0xTRUo3SEtyNndz?oc=5",
-    "published": "2026-12-08T10:20:00+00:00",
-    "description": "Pogacar, Vollering and now Vingegaard joins UCI Gala guest list - Cycling's governing body set to outline reform plan CyclingUpToDate.com",
-    "source": "CyclingUpToDate.com",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "ffbcf94d3f8bdfd4df346dad",
-    "title": "Habrá alianzas entre los partidos políticos para las próximas elecciones",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0ZueXdVWXFQVmgyNXAzQjdQZ2RwNlduazRsYVllc0FBNHJaUDF1RTVSTWJpOENMbWJtcF9fU2FJeXZVWlZsbXJYaS1ZeUg1MDh5ejJOSFJBV2I0enJ5WDloZmZ4NHdkSmRSSWs3dzdFYnNfWXNRRkNmc3djNkZWNjlwc1JfTnFpWUd3VTZPUnhfRFRpTlJ0cEpOMW4xM0xJ?oc=5",
-    "published": "2026-12-08T10:04:14+00:00",
-    "description": "Habrá alianzas entre los partidos políticos para las próximas elecciones Periódico Zócalo",
-    "source": "Periódico Zócalo",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "8f2480c82abd2ff5e40a7e8b",
-    "title": "Benavidez Wants Opetaia: “I’m Not Scared; It’s Monstruo World”",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQVhoaS1GZFhuUFpCRDdrR3JkWWNYcVNNM1dJT21IWUxpeks1NmVGT0pDWmIyR09oRTVHMDBkT1VoREFrT0IzNkFYR0s0NTZUMkt5YlRsU2dFN2tXUnpNRFMwa2k4V3hYQWxLS1BqNk52Q054TGhWTUN4cU5BMGNUM3JnbGRaY0JZc3c?oc=5",
-    "published": "2026-12-08T10:03:21+00:00",
-    "description": "Benavidez Wants Opetaia: “I’m Not Scared; It’s Monstruo World” 3Kings Boxing",
-    "source": "3Kings Boxing",
-    "category": "boxeo",
-    "athlete": "Jaime Munguía",
-    "score": 0
-  },
-  {
-    "id": "4db3855f9eb28792e8e2f433",
-    "title": "Julián Quiñones supera marca de goles anotados en un año de Hugo Sánchez",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RZ2NWaVlxRXBfSmRWVkdUZFNwRGUwVlNueGZpbE8yQU9oYzdjdUNHM2FCWWRfVHJ6RjVtUGFTWkV2QS1icWFYUnZmMXpmYTE4cm1TbEJhWUc2U1p5UHJwMF9IelBvdw?oc=5",
-    "published": "2026-12-08T10:00:00+00:00",
-    "description": "Julián Quiñones supera marca de goles anotados en un año de Hugo Sánchez La Jornada",
-    "source": "La Jornada",
-    "category": "futbol",
-    "athlete": "Javier Hernández",
-    "score": 0
-  },
-  {
-    "id": "0ad816620562e17870c72a15",
-    "title": "Canelo se volvió irrelevante en los planes de Benavidez”",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83ZmZEX0NWQ0ZON0p5cEJfMnJjRHZiUU11YTdoVzZSd0hta2NSQ1RCWnNlVnU3WUJGcUtaSU52SnU4aG9lc0hXQUJTcE03SnFOcXctQnNVTTlVSl9HSEtpbXJ3bm1Cdw?oc=5",
-    "published": "2026-12-08T10:00:00+00:00",
-    "description": "Canelo se volvió irrelevante en los planes de Benavidez” La Jornada",
-    "source": "La Jornada",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "da34bf18892592568c19a4cf",
-    "title": "Saúl “El Canelo” Álvarez anuncia importante proyecto junto a Salma Hayek, ¿De qué se trata?",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbTFQOVdabzJnTW13ZWJTSmh4RjdVTlR3cGp5YUo3NldMQ1FyT2FuVF92MkhtZ0tGc1diLUQ4dlFJLVZEVjctYVhOZGVfY1VrcVNTYmFyZzR5WnExZFlvYmdDajhNekdhMmhRSEcya2lrdUxCR2tENGlPWG5uTkxxelJNMHhSRV9UdERwZEpkZ1h2UjNDblpiVFliV0s1RUFwWXpOa2hCc1RRS2lqRHdySTdoQURaU2JBSmY5WktqVERtdlJBd1lHM3Fic1FBenhp?oc=5",
-    "published": "2026-12-08T09:41:00+00:00",
-    "description": "Saúl “El Canelo” Álvarez anuncia importante proyecto junto a Salma Hayek, ¿De qué se trata? La Mejor FM",
-    "source": "La Mejor FM",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "ec9d82c207d7a98a41569624",
-    "title": "Benoît Cosnefroy hit by a car while training - Tadej Pogacar’s teammate suffers head injury",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVDNTZ2R6bzNYOUlDaVdMMFlRY1ZrVFoySzBnTXVFb0V3bTJkX0kzYkRyVnE1QndHNUhjTjNKZGJLcUdEV1B3RVJZZmR5UHpfWWloLWktV3hKN1h6UzE4SnJfODdvOXV5N0dyTjZoV2RKR0Q4NXdMZHhQN2ZjT2dlSWtzbUppX1pMT3RFeVFBelp4YmVKTlcwWnZiako1T3hZVTNyU0NNRmxQYl9sU2hGRkh1TEVpdk9WX3ZhU193?oc=5",
-    "published": "2026-12-08T08:07:00+00:00",
-    "description": "Benoît Cosnefroy hit by a car while training - Tadej Pogacar’s teammate suffers head injury CyclingUpToDate.com",
-    "source": "CyclingUpToDate.com",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 4
-  },
-  {
-    "id": "0f44f9c681e6291d0a3c38e7",
-    "title": "Entrega CONADE Premio Nacional de Deportes 2026",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU9yWFNLRGE5b05seWYzNDdlT1pxQThlSHVzQkNzbzNhVW5sSzZKcTJnZllHUUdkR2hHYWhkalRtb0FjMUNkUmN3NExjY1ZISEhnbGxzMV9kbmVvZTVDdHNETHUybHZ1ZDVOd2pzZ25Da2I2VVZyOTkyZGx4RGtqSHJpUDlFSFpYZ1FKQ3NMdFk3YlZCMS1Xc1gxeDZDLWxNMDh4aQ?oc=5",
-    "published": "2026-12-08T08:00:00+00:00",
-    "description": "Entrega CONADE Premio Nacional de Deportes 2026 El Vigía",
-    "source": "El Vigía",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "e62b8e2cc7dd5a3679228d85",
-    "title": "Tendrá Cadillac un segundo año más exigente en la F1",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORFBrTzBOWnVWRHlQMThMVFd6dUp0MEh6LWR5ZDFweXlJdmRHcENPblRXM1BfTnNFMGJ6cUtPUXpadWRxbHBSMVhmbkxXM3lHRmRPeE1JOEM3dmhhVXZlSkFNeHBKN0RoN0V2dHRaNXBvSHBSZUwweGtUTjFEV1A0YXdLT2dNQ2RRMk1GNTkzTkhwVktKOFHSAZsBQVVfeXFMTnpKcEg5RkVjTXpHaUxzaXZEalVLbDA3V3RmdDFnbjQ2SUNxV19SWXpzRnYwbG1Fem1ITnl1dFJod1ljMnFtZHFNVVcwMzI2c3dkdGZTcEFaTXNyVGk2Z01yblZhR1Z3SnUzdW5NeUZaV3lFYTJJQU5uZjFXWHZyT3dlV01oQl9MS2hOTnc1TFZXODRBV184cnEybkU?oc=5",
-    "published": "2026-12-08T07:24:00+00:00",
-    "description": "Tendrá Cadillac un segundo año más exigente en la F1 El Porvenir",
-    "source": "El Porvenir",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "3ded5ca2caee3bb2021423b1",
-    "title": "Chivas y Cruz Azul se vuelven a ver en una final 39 años después",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmJlbTFOOXVaZS1BeHh3cG5LdXQ0UmpWT1hUMWdELUVYei15dnpxVmluQU1FRmNzaUVsSnNJd3dEZHo3Tk1yV0lYNFhjakRTT2tRU01WS18wR0JRYkdnd3B3MkRJQTZQLXBjRVd6dWZVZmlIRjlZQ2dSSHpnZkxEYm9BQ182S0ZqSmVxMnpwLUdPSl9MSURieGZFWG4wb3gzN1FzQXVIdkhkU0RIOEhB0gHKAUFVX3lxTFBQNU9BSW5JOVJxa2xqbzRKYXBMZGRtOGVRNmNqQ29PLTBDYjFLQzA5QVpwekpWbHdwaFBMbnZST1V0M1k5dWVCOVJNbGFVXzFPd2txTlpYX1NNZFdRcnVucG10VWVSaW14X2VLNWhDNS02T18xdUQtUGZyQVpCMlpJNWRJWGpCMEw0YUVWVm9sLS1fYktBYk9IWXVITkFkM0l0YjJMYkMyc1A2QktGWWIwMHJOUGlqR1hfOWpiTHZBWW5hZWVPaWJlVVE?oc=5",
-    "published": "2026-12-08T07:00:00+00:00",
-    "description": "Chivas y Cruz Azul se vuelven a ver en una final 39 años después La Razón de México",
-    "source": "La Razón de México",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "2431c062089b388d892ce09b",
-    "title": "Senator urges emergency fund use to shield consumers from potential electricity rate hike",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY25WN2ZZbi1mTEhqM3BheXJrLVd3VlpzS21LRDZUcjhQZVgzUVJrNGN1cllocVVvVzRlQ3EyVkw4NWpJaDFaNzYwNDFqS0llS2Jjdzg5Xy0wWFREelZhYS1VV3p0N2tIdFhvbGFtRnBGVTAzekpRNnNQck5lTUlQRWdyVi0yVnJqRmwxeXZFNFhFTmZONnozUFk0VmRDUGE0YUdaYWg5SmlhN056TkV2eHl5bGNwN21kM0VSbC1renloX3B4UkE?oc=5",
-    "published": "2026-12-08T06:07:47+00:00",
-    "description": "Senator urges emergency fund use to shield consumers from potential electricity rate hike San Juan Daily Star",
-    "source": "San Juan Daily Star",
-    "category": "futbol",
-    "athlete": "Javier Hernández",
-    "score": 0
-  },
-  {
-    "id": "ba1bf5da865239c6bb3794f6",
-    "title": "João Almeida's role at UAE team Emirates revealed as Pogacar and Del Toro lead Grand Tour ambitions",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWZ0d09GS1h5TWY3VF9iQ0lPRTRTVXF2MHN4bFRPTnRfSGRaVXZ1cTNURUE2VHdLby14YTRXdy1sNktYMEdrdWVLbU5XNmxXbHdXbnpya0JDN2lNbHFSS0xWRnUzcmpWYTF0NTVUNnl6Q0s5bHRLWWdjdHc2enNqbUdITDAzalVWWkhXdWZaODc5QXVwcDBNTllzeWUwSE84Y1RyNDRuNjJfT1F5ZWZfZEhYaFJBOGlYQTNQNmpSRWFESjFxX2c?oc=5",
-    "published": "2026-12-08T06:00:00+00:00",
-    "description": "João Almeida's role at UAE team Emirates revealed as Pogacar and Del Toro lead Grand Tour ambitions Lente Desportiva",
-    "source": "Lente Desportiva",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "c08b03c7e8a106cace0219ed",
-    "title": "Desvelado el papel de João Almeida en el UAE Team Emirates: Pogačar y Del Toro liderarán las ambiciones en las Grandes Vueltas",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcU93a0hnaWpqeTY1aU9qeTJpUlZBRTh4RlNEUXBFVWZlcGNMYThnVlJ6S1hveFIzTnJIM294ZDBrN2tJalZ2Um5fZVd6czg3TS03QzI4dHNLWUlkc0JnSFVqSlQyNUFlT1VJei1Oa2tHN2x3SGIwR2VzTFU3X01jU1VEcWF4SmtDRFZEWTZwMk1ueHVkUjNjNWZEWWhnU0E3YkIzTmRIbVhTNXp4R25DQkdBVzBlT0NPRFFqOXhIY19OXzBEbTZqMW12TlVuY3VtVER4Q3F0STQ1Q2lPX3Zsa05NVWVyaUZKZm11TDVR?oc=5",
-    "published": "2026-12-08T06:00:00+00:00",
-    "description": "Desvelado el papel de João Almeida en el UAE Team Emirates: Pogačar y Del Toro liderarán las ambiciones en las Grandes Vueltas Lente Desportiva",
-    "source": "Lente Desportiva",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
     "score": 0
   }
 ]
