@@ -1,5 +1,456 @@
 [
   {
+    "id": "5262591edd722421c6098b48",
+    "title": "2 Biggest Issues Guardians Need To Address Before Opening Day",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXdJekxGSUxIRDJ4a1prTG1nSjhfcUhwVGJ6ZVJiVmZMZjdIcTdoMVJJYWtWeldxbFFfN2lKY3dFX181cDVyRVl4VzVwODN2WVB5cnNUSjVINUltYlQ2ZmEyMXF0ZmhUUVdJVHZxN1RZbnphZEQ2Q21MQ0RJVHdEa2x1ZHdUUzRvWnM4V1NPeGRscjVhX1NZRGVR?oc=5",
+    "published": "2026-12-25T21:31:31+00:00",
+    "description": "2 Biggest Issues Guardians Need To Address Before Opening Day Guardians Nation",
+    "source": "Guardians Nation",
+    "category": "mlb",
+    "athlete": "Isaac Paredes",
+    "score": 0
+  },
+  {
+    "id": "d7d251fa12c0b8d195935730",
+    "title": "Julián Quiñones and Raúl Jiménez Top Mexico’s Scoring Charts in 2026 – Who Found the Net More?",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbGxOXzVFMXdpYUdYWVdIUGZsd0NXcGg4akN1T01xQmthVVlpc2lBbHcxeWxkekZ3STl6Ml9Sckctb25fZnlxdlJ6czVaWDVaM2JCNkx1a0xOUFFyNTR4LVR5akhoU3c1Q3BkamRfYUdQM0E3aXFfeEdKR3lFY0tUVXhQcDVCS3BrRjNUUWhZSjMwWWItUGltR1RMOVNBNDFtWnl2OXVxckpsUzN4ZzBOaVNabTRoTzBzSEttQTBBcVdXWG8tMXB1U3FtTENmSkZPT1o0TDdTMVlXTFJy?oc=5",
+    "published": "2026-12-25T21:26:41+00:00",
+    "description": "Julián Quiñones and Raúl Jiménez Top Mexico’s Scoring Charts in 2026 – Who Found the Net More? Soy Futbol",
+    "source": "Soy Futbol",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 0
+  },
+  {
+    "id": "5e66d4b5d04dcc69afc9b011",
+    "title": "Checo Pérez: los retos que enfrenta con Cadillac en 2027",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVkdYU3pDVHdtcFZCVDFqY1BTVU9hbk1jS3BmMWU5MktZNE9jOENpMHFDSmJoT1JmZVhTWWdDWWlBWTA1cUhqMlJVMWxWd3hDbFpCTGJhenpLbjB5S0NGTjY5SUdfMm8xdlRvVFFlcERxekdHeG1hZ3dfZ0toQ0Z3X0NxYmpRd9IBjgFBVV95cUxQdmFmV1FoZUN5LXBaVThISl9FOXdhQW5jUkxnZ29QMFRIbi0xUzRwSWFhbjNZU0t6RklVMGhiU21zc084ZGEtZEVrQy1ZVVlXeFJJX3ctdkVhbUptdUdBLUNnVDNLTjRCOHVwbGZfMmJkenEwMUR1TWgzLWNYcVZrS3ctcTA4d2VoMzc1NTRn?oc=5",
+    "published": "2026-12-25T21:24:42+00:00",
+    "description": "Checo Pérez: los retos que enfrenta con Cadillac en 2027 La Verdad Noticias",
+    "source": "La Verdad Noticias",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "4f74663dbd688d9f4a35887e",
+    "title": "¿Cómo le fue a Checo Pérez en 2026 con Cadillac?",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2dzNy1RM3JacXVYQUkwZXdtLWU4UzlVQkFVS2tUX3g2UjZmOVFRWHBnMHRxMUMzUXBPMkxhd1cxM0Ria3hpeFBOQ1hmQWFfRV9MR0RvbjI4MDZxT1M3aEZrMi1PYnRFTlpWS0NsUWlBUGo3dGJSdWc3MURQOC1MaWxQREtrYTUtSDlZekRHYkRpLXBvaDY1d2NHQ2NuTUVaM0Uwcw?oc=5",
+    "published": "2026-12-25T21:12:00+00:00",
+    "description": "¿Cómo le fue a Checo Pérez en 2026 con Cadillac? La Silla Rota",
+    "source": "La Silla Rota",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "72d7e4cc8f30970fe445d80a",
+    "title": "Jake Paul reaparece tras KO de Cédric Doumbé en Dubai",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzlMNzhldElzQnNkTENWSHBuajJLbWdkNmo4NjhXaS1nNnM2TDV4SjFnUjFoSFF4cUY5YXV4dUU0eHZoM3ZjTmdFdlhVQ3Y0MXVlcV9pMWRtcUpZUDBvb2NGNXJvNDdrRlFGWEZNejlGb1RLUnNBTWZmSk5BaGo1RHFleUg4WXhrc2VVRWpuNkFlOTZvQ2Zja0ln0gGaAUFVX3lxTFB1Tk1tRUZNMDJ0anNjdnBSbEtlamp6dWtsTllCRjh1cWhTYnhwUnRXd2x6c3lmT0o3d21BVTdIWGxFUHVOeFRlZDRsUkk4c3FCaU9Id3pLei1Fa3duWThCRUwwTDlsT0k2ekRWcDEtenVCZ1kxakgtODVVTlhYUzU4MzZwUGM5bkowck91V2lQQWc1WDE2YlpGNGc?oc=5",
+    "published": "2026-12-25T20:54:21+00:00",
+    "description": "Jake Paul reaparece tras KO de Cédric Doumbé en Dubai MARCA",
+    "source": "MARCA",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "f6a871a35901765553f60413",
+    "title": "Rutina de Canelo Álvarez para mantenerse en forma: ejercicios que combinan cardio y fuerza",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUFvRnpGaHg5WDhGQU1kRDg4NWZ4cE4tMnNQaDU1MGp0MDdPZmJnQWdBeHlUaFNLNjhfaGtibjJhalJUdFRWT3FDMkZuaG1fQWNtV2tYWFVZZTljX1lCSHJCQkxaV2hRUHFWQnNFLW80TEp2NmVJd0lDcTZXbUkwYXBlLWZ1VkE2YkdZYmtsZC1ISERHWUhWemM0ZjlGdXk5clHSAaIBQVVfeXFMUGdKTFYxZ3R3TkZubGlVdWZTRXIzTm5mUXBnQUZhVy0tbUZaZ0lteG1yVC1kdUxFUkNJbW9BcUJLUDgxam9FeE1SNjQ5NjRRUEdCNmpJdDltS0YtcG55VEpwT3JCWnNfOEhUcEpoRmE1ZFlWLXNMbmNJbnFYb0h4S3FUM2VhM0NLdkU5OWpUcld1dFVLLWJEejY4TWNSdHpKWkhB?oc=5",
+    "published": "2026-12-25T20:32:00+00:00",
+    "description": "Rutina de Canelo Álvarez para mantenerse en forma: ejercicios que combinan cardio y fuerza MILENIO",
+    "source": "MILENIO",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "34378373c622a9ad4433034f",
+    "title": "Blue Jays still dealing with some major problems in the outfield",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjEzVFQyVng2UHpia2tQWE1DQlpkdzlTZjBGRmNhRk1qNHZ1c2hIYV9aTWo0MjBYYW80dDFRWm5KVWJXb3hqNEs3Vjh0VVlseGFUNE1uTFRCdndWQ2tDd216cTdGVXptMGduWjRjN1Z1aXVLbDQyMW5Lc1A0OF9keERxOGRKcFhlU0Noa3hobEpoSXk3VmJLdVBONDN0TFVOVmtTSmNnVlg0b1RMS1RXYVB6eXM1OUZuemNqUEFkLUI?oc=5",
+    "published": "2026-12-25T20:09:49+00:00",
+    "description": "Blue Jays still dealing with some major problems in the outfield Blue Jays Insider",
+    "source": "Blue Jays Insider",
+    "category": "mlb",
+    "athlete": "Alejandro Kirk",
+    "score": 0
+  },
+  {
+    "id": "f11a4c5c9cdeb52f870c1ba7",
+    "title": "No solo triunfan en el espectáculo: 6 celebridades mexicanas con marcas de comida y bebidas",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc3FjaGtGblhKTTB3NmVjRHNHMlZsQmtlWS1CeXZteGF5RGNTNGlJMWtGTnRrSHYwSjNaX2ZfVkJJMWFEdEVjRjlTS0QzUFN4NUxDUl9yTGh5SHktZ1NfZUh0T3dhTTFYYTN1TndOUDVMMUU1VlJDN0VvanBJY3Rsb0MyRkRWWEpZeHdVOWgwdDlkajhKVWIwVzZCQVA5ZXVxUXBnTkxQRXE0NFFmcF80V015Uk9ySC1JV2dYaXNXQmVPWE1PVzJ1RXNKbw?oc=5",
+    "published": "2026-12-25T20:00:01+00:00",
+    "description": "No solo triunfan en el espectáculo: 6 celebridades mexicanas con marcas de comida y bebidas Show News",
+    "source": "Show News",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "116a7a054044b81543701261",
+    "title": "Ravens' Josh Cuevas: Green light to face Cleveland",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmowdy02SkREem5yNE9aME5wN2RwT1VESDN1c182d2VyTWN0alZhNVNBaVh4S3JCUlI4NkdOUFRvaWNENjFEY3BHZktmSzVBckNVbG9KUHY1QTZnTklrdFFYX2JMdFVEalNRTjVMRS1ONFFWUmlyN1ZwMTA2UnZnalRxY0tGcVpoYUlocnNndkpKQXlUSU9qM3RaLVZ1dw?oc=5",
+    "published": "2026-12-25T19:57:32+00:00",
+    "description": "Ravens' Josh Cuevas: Green light to face Cleveland CBS Sports",
+    "source": "CBS Sports",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
+    "score": 0
+  },
+  {
+    "id": "3d3d1da78f9f0d3afb81d5c6",
+    "title": "Josh Cuevas News: Green light to face Cleveland",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOExLM2ZHOE92dHNsVDl1UC1QZlRXcHI4SVpjMHBEUHZSWFVHd1J0bl8zTWpWQVg5bDlIMEY3Nk44ZV9hTVd3NW5BTVZyNTEwUFdQWkJseUxtRmt6SGZqWVZqR0RNQjRKeE1ZdTB2ZVBGWWdZazI5NTI5X0pJenRIZmpYMmVWVFJnbWdfNW4ta3F1U0NYamJ4TmQtYkVKdw?oc=5",
+    "published": "2026-12-25T19:57:32+00:00",
+    "description": "Josh Cuevas News: Green light to face Cleveland RotoWire",
+    "source": "RotoWire",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
+    "score": 0
+  },
+  {
+    "id": "02f68034e01ea13c653cdb6b",
+    "title": "Los festejos más icónicos del futbol mexicano: celebraciones que nadie olvida, ¿cuál es tu favorita?",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGRKcFE0WFlpVmExT0ZmbTNsWUw2MXRud3JvM1hFQ2x4MGdaTko0T3pDOHVwTGZaZmpkRzFYTUtqSkdQdjVhcFA2cnZZWV9mU0liMmo0d3RQaEhPQ2FBZW5oWU9YR3htdXBvVkhnZEVQOEl5VzllelN6M0FQQklsUUFoZnYwOTNFc0dRQk1fQ1ZOMElPV0dUQ1VvYWN6VmFzdHpoREQ3aHBaWkprc1I2Nm9jQ25DNGNJX1VqUXc1Z0s2T0gxN19TWllBNjBlcDRvUWVrZ0lEQTE?oc=5",
+    "published": "2026-12-25T19:50:30+00:00",
+    "description": "Los festejos más icónicos del futbol mexicano: celebraciones que nadie olvida, ¿cuál es tu favorita? Soy Futbol",
+    "source": "Soy Futbol",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 0
+  },
+  {
+    "id": "cc29068f2acf0d3490defee4",
+    "title": "Los goles más recordados de México en los Mundiales: gritos que siguen vivos, ¿cuál te emocionó más?",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSDR3ZE5kWkxoQXhvdnZvS1dGYmdjSXBVXzhvOWh6WXNSUEhJVFUwY2NQTHNhZzh6c1c1dlZISWoxU2JLZmJMZW84NC1pY2kxYzBScG9yTXkxN25fQjRLUlFScG5iTUNwd2lfYmdPdERuNHZGaDVGN0JBWVR3RHo5b0Z0RmxiWHl4Q0JKZl9Id2ZYV1ZfSHd5T0ZIVTE2ZzNBdFZMRlR5d2JwV05rSzlGdThXMXVMQWlBUlZmOXg5X2ZPMWo5WUdoa3R1a0Y2T18yZWpGUG1xN2Q?oc=5",
+    "published": "2026-12-25T19:36:22+00:00",
+    "description": "Los goles más recordados de México en los Mundiales: gritos que siguen vivos, ¿cuál te emocionó más? Soy Futbol",
+    "source": "Soy Futbol",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 4
+  },
+  {
+    "id": "20cc2a78e8fbd5d93c2895d8",
+    "title": "Checo Pérez confía en el futuro de Cadillac: “Lo mejor está por venir” tras un difícil debut en la Fórmula 1",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU3FUSWRPY0pZMWNseVp5aGhOMVhZMWRqV1pSdWZlZTNzYmtRd1k0WTJEZldlQU92OUwyTW55aTdRZ1ZzNDhKelJRY2puSEFyU0dENEttZ3BJOWhkdVlwM2wyN0d5X3ZPbUpYZGlSbzhlaXFrRTFuazFIaDhRdGhlT3c4UnVpOUYyVFZod19saVZHQVIxYWNhdnpNTnE5SXJJWFZtc2NwUG4zNF9jV3BlYVczTGxVSURDWjJ2aG44aE9jSE53aUVKWlNaS0ZLOFU2WVJGVkpLVjQ5bW9LWENsOWZtalc0N3g2LV9FclZaY00wdzM5ZmE1WnlB?oc=5",
+    "published": "2026-12-25T19:24:45+00:00",
+    "description": "Checo Pérez confía en el futuro de Cadillac: “Lo mejor está por venir” tras un difícil debut en la Fórmula 1 Periódico AM",
+    "source": "Periódico AM",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "4b8be2d341a257239534422d",
+    "title": "Sergio Pérez abierto a Le Mans con Verstappen y Alonso después de la F1",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkxFdGhDc1V0YklJVFhjcVI5a2hvY3lrSklRQjNDLUF4c3NoLVc0a2dUTGVWVjdjRUdSQXU2Sl9HM2hNRmxaeDBMWmlLeEl5X1dRMXZyYU1IMzhoUk5ETDJoaFBfeFVOTWhPNmI1Nk1FUk1ZYjNoU3pfT1pEdUc2X0JVVmdXcURnNk40TjBQZklCbFZ2VEpsMTRXUlR6UDhDSTEyMDluQQ?oc=5",
+    "published": "2026-12-25T19:23:12+00:00",
+    "description": "Sergio Pérez abierto a Le Mans con Verstappen y Alonso después de la F1 Motorcycle Sports",
+    "source": "Motorcycle Sports",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "f2e7db0233e2cd675b85432d",
+    "title": "Sergio Pérez abierto a Le Mans con Verstappen y Alonso tras su etapa en la F1",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek0xeFVDYWpNbjBmWHB6Z19EZHFBalQtRndpNlZCOFdmUzZfUEY0dUhvLWRWeVgzQmRmeWxBZjhQUlVVV3F5Q05LUXJ2UnNLR0xhbFpLS1pCcTdBU2V6Y29ia1JBVlpKT1g1MVRham5kazZoNVEtZ0lzWjgxY0x1VnlRQlhvaGhWT2NQV2lkRUUzMjdQQlBRdUZ6Qm9naTQ?oc=5",
+    "published": "2026-12-25T19:23:12+00:00",
+    "description": "Sergio Pérez abierto a Le Mans con Verstappen y Alonso tras su etapa en la F1 Motorcycle Sports",
+    "source": "Motorcycle Sports",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "80a9cc0a7197b0a3a65b8e87",
+    "title": "Sergio Pérez open to Le Mans with Verstappen and Alonso after his F1 career",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFlpb0R0b3IyQmZQbGpYYkNSWHZqSmJWRV9kdHBjTHpVay1XVEJ3VzhYUy1Rc2xPZkEzVWIxRGdkVnprUDcyLTVXSDdhRTFnUXJ3QmtpWmM0c096bWpHcWVNUnlmSzBPNjRZdE9pUmVGMGl0S3YyNllMSnZqOHA3c2gzc2VRWjlfY0VQZjhqMldaR0xma0szb0JR?oc=5",
+    "published": "2026-12-25T19:23:12+00:00",
+    "description": "Sergio Pérez open to Le Mans with Verstappen and Alonso after his F1 career Motorcycle Sports",
+    "source": "Motorcycle Sports",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "1c2b4bd6a28a6e65a32cc9a3",
+    "title": "Boxeo mexicano en 2027: Canelo, Pitbull Cruz y otros seis campeones mundiales que defenderán sus títulos",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbnAwcmlrTWVfblJIRU11NDR4Ty1QYWNVakJsY0Q1SFh2aXIwY2NDbXZrbWVMaEZnbnd4NWl1eTRnTm15WkdOY05GRUF5c0RtaUJIamh2ODAzMHpkUm05VHg1VkJ4WUwwSmR1YmQ1c0pBeDBkcjVxTUxGbVk4VkUxMXBnMGU3RVNiSER1eEhFa2JpUTQ3STBWc2h1WnNnYTR0UVMzTEZxbWZoRGN4ZkNucURjOWZuZ3BLNjNpT0laT1JUTFpaZy05VEo5RzVuMEZQUUNxemlSYmp1OXAwdVI2R2xQZ1JvaHZJc1HSAYQCQVVfeXFMT2hHQ2dtTXAzd084VU9KNXRacDJ1NFdCMDhQckxfbkRIUjhHbjN6Q0dyb3NGRjJMM3ZNbnNsOUFtMjlLN3BDQW5CeXNHT3l4NEZNMDNHTU9RUVdDenBVUjV5aFVpWTkwaVdtVndxVTlIUHRXZVhJOW9yU2I3dHkzR1lyUUZfNTJNYy0ySDBFWVVOWUhzLWFvM01kSnhLOEtZNDlSaFQxWDFHYTFobi1SeDFBS1Jiam44VjBfNUtrSkpaSmZYVzhTSzBpcndveEVWWXlJUU95YnkweTZVeC16YV9YYVhEMkNzUmd0X3RKQm9zT0NQeHNtdDNUSmwydUk4bXR2Nm4?oc=5",
+    "published": "2026-12-25T19:14:00+00:00",
+    "description": "Boxeo mexicano en 2027: Canelo, Pitbull Cruz y otros seis campeones mundiales que defenderán sus títulos Infobae",
+    "source": "Infobae",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "b07c906a124612ca5524e1b3",
+    "title": "Manizales llegó a 44 homicidios, tras un nuevo crimen en el barrio Sinaí. Señalan al hijastro de atacar a su padrastro, con un cuchillo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ2xpMzRRbEt5T2RvZllxMU5aaktBMkM1bldtT09HTUIyZmxHLXptdzh6djYtbzVzaTA1cjVfWjFhNk41ZlVCU2M1aXYwNGV3WmhhcVh6MWkxSlNYaW8wZjk2TE1Mal9DZjhNOXRUZUpXTlFSVG9vekNPRTktdk5nSngxMjlZd1VUREcwam96RTB4OXphcGZTODJuWGVlVGo5aVJabFFrMmVRUWxjTm9PZllJWHhEYTdaQnpsaHhVbVI3WlotNzh1X3drM3EwZ3kzeDVjU25KWEZUY2ttNGU1d21jelRld3lFWVg4YTd2NGV3SFIwSDZB?oc=5",
+    "published": "2026-12-25T19:07:06+00:00",
+    "description": "Manizales llegó a 44 homicidios, tras un nuevo crimen en el barrio Sinaí. Señalan al hijastro de atacar a su padrastro, con un cuchillo. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️ Facebook",
+    "source": "Facebook",
+    "category": "mlb",
+    "athlete": "Andrés Muñoz",
+    "score": 0
+  },
+  {
+    "id": "c5c0ea80a6844faba0c97013",
+    "title": "Julio César Chávez festeja Navidad al lado de su familia e hijos",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFp0SzliRjQzS3BVU0VzcWtfQ3VydjlpRDZvdFJoeEpZNXNURWxmQmZWRUVScTZPRHpIS1dGX2N4OXdtUUFLVi16eVZJOEJOU1E3bUUwaTJlU2t0UlZadWlyV1F5NUEyNnk4LUJJQnE5b2R1bloxeTZuQ3FQRTlEcEJ2NmJXeWlFTUxSNUpVQ1dhZGxjWlQ4NndDUGdtQQ?oc=5",
+    "published": "2026-12-25T19:05:00+00:00",
+    "description": "Julio César Chávez festeja Navidad al lado de su familia e hijos Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 2
+  },
+  {
+    "id": "ee1e5504af307f1735560f2b",
+    "title": "Lomachenko no descarta quedarse a vivir en Puerto Rico y revela qué le gusta de la isla",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90TklqYXBXVk9fWmVsS2hLRHZRa0JVYVh2dzhlSmVHUjNJVHBGYXVCMldmOFRQYV9TbWFQZTl2Tmw4ZnFoZG10QXltdDJwNGhRSTZJNnQ3cU9FUU1TNkMzbnVhQTBPUVhWOW8wbS0wRWtWZlVIOXdjOGlaTFdDQQ?oc=5",
+    "published": "2026-12-25T18:59:00+00:00",
+    "description": "Lomachenko no descarta quedarse a vivir en Puerto Rico y revela qué le gusta de la isla Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 3
+  },
+  {
+    "id": "4ef5e248cae1bee5a3f1903c",
+    "title": "Checo Pérez y la ventaja que tendrá Cadillac para la temporada 2027 de F1",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHBhUHdpbHB4MU5NUTE3UkU1cWJwbXNPeVlOM2dfczNUbTI3MEE3WnVKVFZhY1lLOEhPdmpxWXVpbHQ3QXo5eXdmdExvUUR6ZUZsNDZ2X3FsWmJMVm02Q3JVM2VJcTFZNDlXdFBpY3o2VmlhR2t1Y01mTkFjNjJueEptc3RXLWVPdXVjam5mVE9QTW14bjJJ?oc=5",
+    "published": "2026-12-25T18:45:09+00:00",
+    "description": "Checo Pérez y la ventaja que tendrá Cadillac para la temporada 2027 de F1 Grupo Animal",
+    "source": "Grupo Animal",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "c262537bf5d207446761a4ff",
+    "title": "Nakisa Bidariandesconoce si Jake Paul cumplirá su palabra y anunciará su retiro",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX3o4SFdsN1FPemFmT0Q5UFBURzBIdjNRMnhLT2dUZ0E5TTlyZ1R0LVd2X1VZMUVhNllwM0lJVWk4SWExWmNyWUljQmFZdWRjVjlTbEdkZHZRNlFyaEwyX3lJTjdVZzVfRGhZMGhHOGJJcndUTDJpR1BvZ0p3RURfVDRwekpiakFtVUxwMFlyamxDMW8?oc=5",
+    "published": "2026-12-25T18:44:00+00:00",
+    "description": "Nakisa Bidariandesconoce si Jake Paul cumplirá su palabra y anunciará su retiro Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "c7c185ada427a7b9b6eb156e",
+    "title": "De La Hoya vuelve a perder una mina de oro: tras la guerra con Canelo, Ryan García prepara su salida de Golden",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMXNib2I5eDI5Mm1XZWVBcVMwdV9GdWF5bFpMMkV1clJVTWlPU1dKM21yZTZRbDk0UG9NT1EwSmowOExyWmpQbXhMSXJrRlJERmVtalBOaXUzR21BZk84SDNvcWp6WTg5YUw2YUgwS0t6MlhBbFFwRmNKSGdoQ25GblBPb2lEMjVCZklScGttMDNPWlRKWW15c282NDZza1ZNMTJrUzFFckdWV0hDSVk2Ni1aQXFTYk5ZZWdac3pGT0Q4d2xUUlltSEZCejB0N1I2ZFo5UmJzT29BNnpYaEdOWGdOSk0wbXPSAfsBQVVfeXFMTjE4bnN4UjE2WTZaUy1aT0h4MGNKVWx2cFJPMVQwa0N0ZS1HM3ZyNXljT0ROdU1YOXI4alBXckRLOHFlX3FaNkVxWFdzOXBtODdkQ21MajFtbXlTY19CMExrQVNGczJMNG9EWXNsZUVvZE95bTdRMXBRZ1RxU3ZVa1hjR3NXeXBocDQ5czRITDUzTzNQb0FrZFdXNExXVGFLcnFtRHJSV0Rld3gyUjdjcGJVTkRRbGVZZjAxMEdTUE5ic3NwMUpOMHRhR2laeklwYk5LYXlFRC0wOUxQdkpxMmo4MDNWN2wzSzM5UVpUdTd0N1I5SkNLNG5nMXM?oc=5",
+    "published": "2026-12-25T18:38:48+00:00",
+    "description": "De La Hoya vuelve a perder una mina de oro: tras la guerra con Canelo, Ryan García prepara su salida de Golden Diario AS",
+    "source": "Diario AS",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "32992133110bac5667dc0cf1",
+    "title": "Mexicana de Aviación recibe su aeronave número 12 y alcanza el 60% de su meta de flota",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOUphMDRKa3diUGJFOTNQNlN0X19qMi1wYnh5RDYxUThBZ1BHbmk0clJ5ZzJSVUxnYllRWTJfREJVbVFUQjNvMktjNzU3dEpaWjU5eGhJY1F3Wk1sUGlfbThkazBZQ3FRTGV1Q0lnSUo3VDdhMl9uMG5xWUVXeFdOeXVmQ1BXSEV1RHoxWFhxRVVOMV9oYVNxaEl1NE95MlMtT2ZkUVRTNEnSAa4BQVVfeXFMUDJuSWNHMDQ1QnNQaWhUcTJGUTNjSFJKd3hGaHNVc2x1ZGFPRk44NHZ4S3NoRUU2cnBiLXh6MXc4UGFtci1GM0QzWXhBTk9PRWVrZTM5dFBob2I5ZU9KT2dQRWZuS1dHeTVvZzBGRWtzQ2N2UDVONmozSjQ4QWxlUTN5LTZITzByYTlpYlFTaHdia0p5OHhzX3NWTTJYUXZpTE90SDRnSnlaU29mNkRn?oc=5",
+    "published": "2026-12-25T18:29:28+00:00",
+    "description": "Mexicana de Aviación recibe su aeronave número 12 y alcanza el 60% de su meta de flota Excélsior",
+    "source": "Excélsior",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
+    "id": "f00904924bd90234143f8940",
+    "title": "Llama Partido Verde a reducir basura y evitar uso de desechables en fiestas decembrinas",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1FIT0tway1WRWJ2WU1JUGFaRkdSN0hybnlZcWRNZW4xdXZ3RGRSRnk1WERWcWV5Zm9DS2FMaEpBeGZBOGI0MVNBWGV3VzBuY1Q0QVhuZFFLdm1QNTdqXzZqanhFSzNadGQ4LWlXXzI4bW1qWEx4R3Y1WVpFalg3N3FScGQzZHdiaGpNRURGZmlrSDY2T2gyYUh4WmlmYVNxd0dzZTJZVjd1U0UwbTNEWnNRazEwbEFE0gG-AUFVX3lxTFBhSGljOExDZUFfMm12M0xubUt2S0hBVWItRnBnTzZmYW5jRzkwMlg3SFJzLU5sSzF5TlRSS2V6Zi0tOVF0TnZHdHROQm5mQWtxTXdpWUZBd2p3WjJReUtZb3RqVDg2blU5X0VHS3c5THR1WlVMU1BVY2c4VGN3ak9QVm1NNFhLLVJEejhxLUNGcjA0UjJCcTJXRm82YzY4bDNpUzJTLWcwbDhrRG1UeEVkVVlxWUJnQnJxTUw3NlE?oc=5",
+    "published": "2026-12-25T18:08:04+00:00",
+    "description": "Llama Partido Verde a reducir basura y evitar uso de desechables en fiestas decembrinas Excélsior",
+    "source": "Excélsior",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
+    "id": "c539b965ba515bdaf51570ff",
+    "title": "DAZN analiza alianza con Disney o venta definitiva tras pérdidas millonarias",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObURnbkd0OHFZclFDZ3JHMFJDZkZrLXVHOVZFUWx0LWVoa2lBdVF5YUVyRTdIMUlFOWpCektzWUdsVFJhb2lpSnpvbFV2dTNnVWVSRU9JRjBUV1VXcEFGaVV1R0tzRjBaMDNTb05JSjlJY1Z3NUktUklhMVdVRDNlLW1NWkU5R0R6aTBjTWZLa3hYdXRaaVVGc1g5WS03T0xiVTFZVGY5NDVMWmVhZlE?oc=5",
+    "published": "2026-12-25T18:07:00+00:00",
+    "description": "DAZN analiza alianza con Disney o venta definitiva tras pérdidas millonarias Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "48b95a3dba48d1e46d5018a2",
+    "title": "Perez left ‘very concerned’ by lack of pace in Canada as he falls further off the championship lead",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTlY3UlFscW05OGNMWWg3SjB2VXFKbzBiNWVLQjdnMldrVVppWi1pVzZhNHRzQ09KN3F1S282Nklxcmk5WmZlNThZTzdMWU9BR1BlN3hlMUhHQ256a0xIalhrWktKM19JOGdQNjJSNmg5RTlUQW1OVG9xVXNJY19sS2VYTXJLSHVvT1ZXWVJoemhKUFVXdlJyWExUaC1aUnN3Zko4cjhSQjlISWpiNHdoLWN0NFF6cUxIRHY0YVk2RF9HcWt6cmtKVVF6SldCVjEtVmZ2VDEtQ0NJcU5H?oc=5",
+    "published": "2026-12-25T18:06:13+00:00",
+    "description": "Perez left ‘very concerned’ by lack of pace in Canada as he falls further off the championship lead Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "223ce3dc52e29c37aedfb959",
+    "title": "Inundaciones por El Niño en Paraguay: aumentó a 28 el número de muertos y hay más de 200.000 afectados",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeldOZ0NTTHFKemczRFVEbWhsNnZlNjZkcXZVWjVXdmpJQVJ4VXhYdHh6aGJBZ2t6SDFMQVRvS3NhLWx0Z3BoeTd1cVN0eE5hQ19yeU9mcGlwbnRSazRfa1FjWDIwQkdROWM0WDFFa3NFWmk3a2FPT3l1ZGVfMEZLbElLNktPR0tFUEd0dlYyS0VlazRSVUhJbE0wUmZTY1d3dG9Ub0FjUDBuNWtaTlFsTWdfWDNOWjA0V3FGeE9IUXdVYlE0N0RNNWJyakt4SkdMbTlsSl9WdUtyOUdKR3NoeUp6S1lEWGs1MnlyVFBwbE3SAYsCQVVfeXFMTi1nSHJLTzVtMVF5WHhEU1NaSncyQVVxMkVaak5pTnVMbUVIUlZEdFVwYzhVM0tkRkFhNHlaSTBscVhKcUg1QWluVm8zdTRtYTlETDBwX2pQU1phemtMcm1zTGlQcVZVOEFQMloyMWVHVkhULWx0QmVxWmEwWHVnd05kLTNYYmMxbmNSU01JQWE1cFF1TExQNnByc1J2RVNzVGs0eW1VV0pqTFdySDRpcDRHM1J4SzJNeFk2TEtRdTY0ak1rdUNjVWcyOS1UUm0tXy1mTVF6Z3ZmSmxVRmdpdWpfbjViRDJ3c3BJTnpLc2xIYW43TUM0Y0cySTdOMEd6X2hLVVRFQ1hiMFN3?oc=5",
+    "published": "2026-12-25T18:05:00+00:00",
+    "description": "Inundaciones por El Niño en Paraguay: aumentó a 28 el número de muertos y hay más de 200.000 afectados Infobae",
+    "source": "Infobae",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
+    "id": "658a5854ebe338e853863739",
+    "title": "Dos nuevas confirmaciones (una de ellas de rejones) en la Feria de San Isidro",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdlNWQXg1WFRpWF9lV2M5anBGbkp5a0p0SXlUVEt4NHhmQlVvY045VzFMQ2M1UUtXek5pUnR1ei1Ualk5VG9faG04LV9nZmFwbFRMYUp2WlpqeW9IYXFGNzNNZXVpLUl5TURGVXZFZjhLQ1NPbEVFYkhEUl9ZcTFlTzNIVW9UcnU0VzM5QXNjMWJhSGhrX1duc09SeUJna3kxbzNFdXBWVDRPczJzSlNna2hsZlZ1SU84bVFQRHIxcw?oc=5",
+    "published": "2026-12-25T18:03:29+00:00",
+    "description": "Dos nuevas confirmaciones (una de ellas de rejones) en la Feria de San Isidro mundotoro.com",
+    "source": "mundotoro.com",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 2
+  },
+  {
+    "id": "924be68d6065eb0c66ecfc26",
+    "title": "Congreso aprueba nueva ley para proteger a animales de trabajo; prohíben su abandono tras el retiro",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1pGeWhfenR6T0hsX1F0emxxbWhEVmlJS2JjN3Vqb0tzaXpXODRELU1jMG5mMUNRZUR2Mkd2UFRhZUFDRUUyUnNOakNuWXZITExIM0hCX0tqSmtna0o3NGlfc29MTHlEYW8zWlBBeFZtaFdrVEdNRVNVN3Z3a1FEUlZNTy15M1dXc25PTVB3eTYwb2ZwTlBZUHhlc0I1NUtJUzJRODFmNXBiV256UlBVNldXMXBGTGNhX3BvMGJrUUZKMGPSAcgBQVVfeXFMUFZ1bWlzNnd0N1VJMnhsQjNZR3JMYVN1emprWlA4SkR1NUYxTm1DQlJ6Y3NIbld4ZnQ3a1dYZFNob3FjOTlWQWJEOURBN0tDeEtjRnVlUXZtX2xQT2tacndDa3pQVXRleHNBTU82SndjTFM0N0NTMnA4WmdINWhpNkMtS1JCN1ZqaUFJaVZJNDc3U0p3bUcwY2VXanl3OTRLSGx5UkpRaFJfUXNZVjIta0pEZk9sZGwwVEZ6TldYM2VuY1BLaVlPWnU?oc=5",
+    "published": "2026-12-25T18:01:08+00:00",
+    "description": "Congreso aprueba nueva ley para proteger a animales de trabajo; prohíben su abandono tras el retiro Excélsior",
+    "source": "Excélsior",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
+    "id": "4107df56bc2c98d9a3a4f125",
+    "title": "Isaac del Toro, un contendiente a las medallas en Los Ángeles 2028: Bernardo de la Garza",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ1BSbDU3algxVjlFRmhiRG9tMDZoamNVakkwMzlhUkZfNzhkbTFEeTBsYzk1NW0tek96UG1wdkVST3pHM1B3TkNuLUtEYVdRcUNRTGhNeWRNMXZYN2h1WTNLeVVOZENoNWU2RWx3WnBnd0cxTVFvcGVIWnpublRfR21CcXNRcG11SlZIRGVwOTZSNER0cmpuQkNUQjlPallUZTlJeWM0aTRaN1RhUGhvOTE1NzdWQWZXR2RKTURJd1BPcU0tWTNHNXRJTFJybWFPMzJKUw?oc=5",
+    "published": "2026-12-25T18:00:45+00:00",
+    "description": "Isaac del Toro, un contendiente a las medallas en Los Ángeles 2028: Bernardo de la Garza El Sol de México",
+    "source": "El Sol de México",
+    "category": "ciclismo",
+    "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "821a6a0e49134fc7a85be990",
+    "title": "Así celebran la Navidad los famosos del cine y la música",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM041cTZCSVNwdC1kWFVFM0FQSGNZYlVTOVFzVF81Z010eTlfczdHNUhzRlUtaXE0QnUyckNvTUZDUUxkWGNMVk50ZVVsZVNxX1RURmxJOGl6d3ZTLUM3OFVYYXRXNm82Szk2bENTcWJTeGt1OHQ2UzBpeFNoc3Q1MXZBY1NpWER6T0dONlhuSVpicFFRcVpfMzVXczZFTVV4YjR3Y0hXZEh1SWpubDVxRGUwNkQ?oc=5",
+    "published": "2026-12-25T17:52:00+00:00",
+    "description": "Así celebran la Navidad los famosos del cine y la música www.laprensa.hn",
+    "source": "www.laprensa.hn",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "504cb2c8b11d2964fe6bcfbc",
+    "title": "Knicks renuevan a su estrella por 220 mdd",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEFtbkt0M0drVWZuSHg5Yk0zdEZDVDQzTGZXYzEzVFFhMXlBclN2VlA0YzlrZHd1cHBYVTQ1dGpaUVVXNmFjZ2JxQUtMek1IODFjUmtPOVJfV1JXZ3pnOUtsXzdkQkd3MDlSTlljTnIzWkVMbW9wUjZmbXl5NTVTTE9fclplM1V6ZURlTWdmNHBJUlExa1c5eF90RlFXVE83T0dwdXF6N20?oc=5",
+    "published": "2026-12-25T17:50:17+00:00",
+    "description": "Knicks renuevan a su estrella por 220 mdd El Heraldo de México",
+    "source": "El Heraldo de México",
+    "category": "basquetbol",
+    "athlete": "Karim López",
+    "score": 0
+  },
+  {
+    "id": "7fb577973db0ae734cf2dad4",
+    "title": "‘If there’s an opportunity, I’ll go for it’ – Leclerc eyeing early pass on P2 rival Perez in Abu Dhabi finale",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTURnMFNnN1lmcFhURUF1LWltS0YwQjlTV1JOaWVnY2pMQ3BZMU43Um5uUXpPcVNlMnJNT2tHRmJLT19KNXo1VXB4Skk3cEVhQXR4U1VyRmZwbWVDZm5YTHBNTkhvOFlJWG9PTGdDNG80TGNSa0pYR1VyM1ZmVzhJd0FaSFNQUU1ad0hSUFgweVNUaXlkazM0MnozVkRQM0UxX3RYcW43dlo4b3JnVzdNX05iN3VzUE0yV0x3enZfQ2p0TE1PdU9MMVBxS3YzaVlxNjN4b3hFMWVQUm1W?oc=5",
+    "published": "2026-12-25T17:37:52+00:00",
+    "description": "‘If there’s an opportunity, I’ll go for it’ – Leclerc eyeing early pass on P2 rival Perez in Abu Dhabi finale Formula 1",
+    "source": "Formula 1",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "24db0957f952df4aa28620c5",
+    "title": "¿Cómo bajar los kilos de más en Navidad? La rutina de Canelo Álvarez que combina cardio y fuerza",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS2V5QjY1cDNubFhoRUxwNUVhdG1VSTB6UjFDc3ZwbGhNVTRQRndacy03MFRUZWF1Y2N2SHFyd28xMVpLbl9QSFRpa2I4TFJKVmE4WElTY2N2X0JuSmVfMVd6aml2RFBiSk1QZEFjUnJiRklfZFA0bWM3Q0YwZk14TWF0V1d1RFFQMXVtWDFxUDduY3JjTTdTclFpcWxJT2JOME4wLXd1aFIwMmo3LWxzRWFsY2lldm9ydHVNcmxxekFVZ2V1ZlBEeThqNk94b3lpa2xzbGowY3NtZUpka3E40gH6AUFVX3lxTE84cVBab1lTTVFPdXlkallnNkxPT3otX0Q3MTJrMUVsdXFTOTZ6YmlwSmFSTFBKazk0UHloazZoQVZWcV9paEQyUHZDbnJITVBjdTZMMHRKamVKR2Z4WGV2aTFDQXBkYkVqTVhCY2dnOHBXY1RPdENfVU1TdVNpTzVIcERlazRrTzRRbWd4UlFkZ0Q2S1pUZWQwRS1HOHVWc3JsbFA4M0k2cG1GU3JBTF9fajNERDkxNXNEYXFoM0wyRm13REE5MWZZN25tVGl6V1ljMFdRU3hsUVd2T2cxMGNvZ29JeWY4OGlHZGtjMkpYMGJBU0prNHNtakE?oc=5",
+    "published": "2026-12-25T17:24:00+00:00",
+    "description": "¿Cómo bajar los kilos de más en Navidad? La rutina de Canelo Álvarez que combina cardio y fuerza Infobae",
+    "source": "Infobae",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "f32f6e2b907fc3b8ce9fd07f",
+    "title": "Así fue como Usyk se preocupó por salud de Jake Paul y lo buscó tras brutal nocaut",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYRmxvRk5oNEp1NFpuTUxwemlUS3hQN0lpVzdEa2NoUTM0YXFJZ1NUVDlUS2l5dnpuRDZmU09OWTV2MVpxRDJqeDZIYjlSci1fN2ROX3hFVGthekh6QkVCUDNPeThOOWxYcWlDczlWWmdEQ1FnUGFTSUljcEJpUQ?oc=5",
+    "published": "2026-12-25T17:11:00+00:00",
+    "description": "Así fue como Usyk se preocupó por salud de Jake Paul y lo buscó tras brutal nocaut Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "ee2b02bb76c63388c97a8f01",
+    "title": "Chivas va por Marcel Ruiz pese a su lesión y su contrato en Toluca abre una ventaja clave",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdzU5eWdiMDltdHJPRGdpVktac0lLYTV2MWR2WVc4aEowalU5SVUxdUx2Tno1TXFTU3V4SkJfZ1NBcmZyT3hna0tGZVJuWU0tVE1Xd1labmxodmZtdFBPeThNVjk3TnhIN2czYTdSU0tpVHZxNFAyWW9vMVI4UTVPdlRGLUFLTk53c0pEZW1BcnVNUXozV2xXMTEyYzRRSGZfd1JqbHZPRmhTdDhrTU5MQ3ZMWXhUMVJnN05ic2N5MnhDYW9MT2JDa09PODV3bVhLaENFRGhVYWxtMUFJeUpaTXBWWFU?oc=5",
+    "published": "2026-12-25T17:10:50+00:00",
+    "description": "Chivas va por Marcel Ruiz pese a su lesión y su contrato en Toluca abre una ventaja clave Somos Chivas",
+    "source": "Somos Chivas",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 9
+  },
+  {
+    "id": "691aa818b48a7322ebf841cc",
+    "title": "Jake Paul rompe el silencio tras brutal nocaut ante Doumbé: “Duele física y mentalmente”",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUZkNmZrRkxEN3hxUXl5dU12ck5vUFVVV05fM3NTaF9xUFFhT2pER2RwWVh6YmRJTzZXbDBBQWlqbm1qRlphQm9Zb0k1M0lUdnQ2cGtKUFgxMDNVdTNrWmhlX185YkFKeWxLOVI4d2FKOEZ6NUtyRHAxaVRkLXNydWlocGx2czMydlNoZDc0eUREa3dNcmdLVlVXRGtSUXpkT3lDZzE0WnZOWkJKYWtOTVFXalhaTTZKM2c?oc=5",
+    "published": "2026-12-25T17:07:00+00:00",
+    "description": "Jake Paul rompe el silencio tras brutal nocaut ante Doumbé: “Duele física y mentalmente” Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 3
+  },
+  {
+    "id": "7fb6e2087cc9ae75ae5d96e9",
+    "title": "Floyd Mayweather celebra Navidad entrenando con su nieto",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmxoQjVnd2xnaUFmd25td1BjcC1PWWZtNHNETGJpdEw1Y1Npb3RLOXYtR2dPWUF5eElHeERvOGctNEZySGFidFFtTG5yV0oxdjRWZG1TMWFoVDJxNno3RkFWMXZKNEFSbHJYYjRpQXQ0ak4tQTI1dG1ESzBJR0hGYXNqYmhRUV9ZdXB4Z2MwRDJDMEE?oc=5",
+    "published": "2026-12-25T16:55:00+00:00",
+    "description": "Floyd Mayweather celebra Navidad entrenando con su nieto Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "eb6133c45b5efa223c7b744e",
+    "title": "En México: Los destinos favoritos para vacacionar de Javier \"Chicharito\" Hernández",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVHlwbGlLazVZTTFUM0s4ZjJzeUZ6alZVSUlTTmp6aHNkVHFLdi1xU3k1WFljc3VlVUZiV0ZxVDYtZE42dWpzY2poOVBwMVBiMGFoN0RyMzIwVDFEZ1hDcHFVcGExVnc1cWgzWUo4cGVodXNnOV9BdDNKTElDaE40WWdxNVBkOXNhQ0xQd0xPdGdrVWFlTXRVZUxfeEZrbHV5OTdrSzJrYXZuam5nd2YzYTNWY1gxemZtOUNRWkZWeWI0cnVxblNYSFRVbS1fZHAtOWtLUnVUbkVBVGM?oc=5",
+    "published": "2026-12-25T16:30:00+00:00",
+    "description": "En México: Los destinos favoritos para vacacionar de Javier \"Chicharito\" Hernández El Heraldo de México",
+    "source": "El Heraldo de México",
+    "category": "futbol",
+    "athlete": "Javier Hernández",
+    "score": 0
+  },
+  {
+    "id": "b1c20a52db54bc3e40f9b58f",
+    "title": "En su cara, Carl Froch acusa a Andre Ward de haber peleado sucio contra Kovalev",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONExBVE5zVGtiQlhpZzdXMUdiWTZ3ZWxUb3FXb3pYYjRNamw1S19BMy1wNC1zUGp0Mml2bDhrY3NoYnE5M29aVjkwd040SGdfWUtySDVKd0FCVzBCWTBldVVKcGdHMC1tSEo2WVlieE55Z3FUTUZTRUY0RW5mRVo1VE1PUGNkaEhn?oc=5",
+    "published": "2026-12-25T16:24:00+00:00",
+    "description": "En su cara, Carl Froch acusa a Andre Ward de haber peleado sucio contra Kovalev Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
     "id": "4c32bc35333546d9cf348c04",
     "title": "Checo Pérez y Lily Collins se encontraron durante el rodaje de Emily in Paris",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeUdxQ0VnZmhfR2hENVQxRHVhS01sVE5rUHM1N0Mzc3pTdzJfVHlKbHhENDE0bU90VFI4RndheHBXdkp5LUVUWG5CYWpPS1dEanFMYk45RVh5ZEZqcW5NMnpCZEdPZlN6WW1qUUhuVmJBb2d2S1VJbjdKRWZDVll2VmxYT1VNdjNhaW01Q2xqZEpKRFliVTZscXRaU2NaT0o2cmZQSzQwaGc3dXVMdGI2Z1RKWEU1cFNhRUdQTjV4VFBGUU9yVGxJUGVVMWdNLVM50gHWAUFVX3lxTE1oZGMzcllqanQyWEktaUxyREhNVm54bHJGaHU2SlM1OHRrZ2hYTFQyZTZRcTF2b0hKT2hxNlFlTDFLS0tUdXM2YWZPUXJXdUprYlRvT1RBOTU1T3R2UVFZRV81bUlmaFpOYWlvVTFncFM0NGdpOERyaHFZX3ZwOEN3ZHo2dU1kSnhsZEI0V3BpSzNzTU9LaXNLbENfYWxMdkJBZmtxSjV1SzhaVzJrTWkxZlVmeldTcHlQRE9qRzNYVkp5VVZXenkyZ3Zud01PTkRZbnpkWVE?oc=5",
@@ -8,6 +459,28 @@
     "source": "MUNDIARIO",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "a5485cfbdee2539d7ea51ee1",
+    "title": "Avanzan viviendas del Bienestar en Jiménez; prevén entregar las primeras 100 casas en enero",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcjF0eEhkRXNNR01xcFRRTUFDeGNFXzZNNFpBMDFqbHNwSkFiTTdGcWxWTFBYdGtjX0lpOUlmZE9CYTFETTlMQmN4MHNNYkl4SEJNZzZTd2xyRkZxcVBQR1A1eGQ2VzFzZERsNENFZUZuRnFlYV91VFpBUGZtcHJCeW8xTlR2UWtZMm0tX2k5bGhIRW5xSmZUQ3plSWUzNExZVUd2MEw4SVJhdE1DTENTbmtwTThpR3QtUm9wazRud0pJREp1djAtSFdLcmh0N2lkaVEzQw?oc=5",
+    "published": "2026-12-25T16:21:03+00:00",
+    "description": "Avanzan viviendas del Bienestar en Jiménez; prevén entregar las primeras 100 casas en enero El Sol de México",
+    "source": "El Sol de México",
+    "category": "mlb",
+    "athlete": "Andrés Muñoz",
+    "score": 0
+  },
+  {
+    "id": "8c0ec810fc63fbe2a955a271",
+    "title": "Tanía Cruz Santos, ex diputada federal por Coatzacoalcos, regresó a la ciudad de Coatzacoalcos, no para hacer “grilla”, sino para recibirse como “Doctora” por la Universidad Istmo Americana, propiedad de Juan Manuel Rodríguez Caamaño",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQaGpJQXlYTGxieTNYQ055TG1CaFpobmxFUmdGLVkxNmxfNUd1RGs3WjZ4VmRuZEF3N3hHMlZmUVpTQ2tDdnM4SGkwM1ZZaF9ZZFg4MkF3QVFqNnlvWl9WcnZ5TmtnSl9LYXlBQ1RwUFdIVkZzN2xYcWdlUVFvOF9oMjU2VVdmdlFkSUptcWVlLVlBNGFDY1gtOVYtak1uWXpZdTVreGFVOUNwbTBLb0hwNXV4V3FlcHV4ZEZwb1ZnbldmU1BKSjFUNVc4eWtBUkV3aElTLU9aQmpBSHRXZEFjYjRtZ3RLQ3ctMGNOcWVjN3d5YU10V092Q05od0t1aHdnYTV6SzdzcVhCMlU2SHlEdEItdEp6cUUyYTd1Z2JLNm95a1nSAagCQVVfeXFMTXNuYTRVcDQxcDdJM3ZmcGhleUdWRkVnaWVJNDlUVWx5OExzdjgxZ1VMXzFNOGRRMHVMZ0FaWnFaRWFwRTFreEpnaEtfc3JCMVUyQzRZVTdNUzM5cUx4R25ENEluYnFRSEpYZ09COVg1WVQ1UGxJVHA2SlB3Z1J2QjRkN19VQWN2VVNkclM2NEZkTzllN3FGaFhralRHZzNoNzg4ZmJOUlZxTTE1LWFNUHZMTWNXRnVFYkQzeTBrTUhialBJWlo1WjJPTWdKdHI3VmZVZ0hzX3l3ZDQwN0kzWmhUNjZ0Z0VVUGVkREtzQXdZQm1wTTJUam9kNW9EbWFodUVGYkVEVVppaFZ0MjRqSXNXQjEzUmE0dXltYVJzdEF0djhwRlZ1bzk?oc=5",
+    "published": "2026-12-25T16:15:02+00:00",
+    "description": "Tanía Cruz Santos, ex diputada federal por Coatzacoalcos, regresó a la ciudad de Coatzacoalcos, no para hacer “grilla”, sino para recibirse como “Doctora” por la Universidad Istmo Americana, propiedad de Juan Manuel Rodríguez Caamaño MunicipioSur",
+    "source": "MunicipioSur",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
     "score": 0
   },
   {
@@ -33,6 +506,17 @@
     "score": 0
   },
   {
+    "id": "fa413341930a486994ad4a4d",
+    "title": "Wishlist for the 2027 Mariners",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3dWZGJLRGphT09VNm92UTFJSVR2VWRuR19UN1c3OHp5X0xqUHNDZWlFbDhJOFVLRy1ZZmdNalAxM0JZa1pTM1R0LVdaa29NckJkYkZHUzQ3YThkZ1F0Rl9RdE5YNThFZTlpSVhDWi11X1gycFlsREdaNmZmWnh4SQ?oc=5",
+    "published": "2026-12-25T16:00:00+00:00",
+    "description": "Wishlist for the 2027 Mariners Yahoo Sports",
+    "source": "Yahoo Sports",
+    "category": "mlb",
+    "athlete": "Andrés Muñoz",
+    "score": 0
+  },
+  {
     "id": "892b0501907398a0994ce51d",
     "title": "A Óscar de la Hoya no le gustó su regalo de Navidad y lo botó a la basura: era un cinturón de Zuffa",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEJ6TERsUUVaT1c1bVJGdnBoUzQtaENVbUhSallVRDYtMTFRTEZua0VjRVU0TEE4LVBMVElmYUEzMXpGb1lBUjVPNWRLdW1uaUUzRTdCcTVlT3Z5QW1kTEY1UnQ2WHhDMFBCNThObmpJYkRsUmRaNmllaVVaSlZVdlJPeHRsUQ?oc=5",
@@ -55,6 +539,17 @@
     "score": 1
   },
   {
+    "id": "b9933a152bbd437403cada02",
+    "title": "Ryan García considera que Jake Paul debe pensar en el retiro",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjd1TmVEQVRaRXZBOGp3dW9nMS1CZzdKa3Z4N1pJN2tXeXpXUVpHMzU5Wi1Qak1qdlQzVWRVX2NaaDV4V1RzT3ZfdUJqeHhHLXN2X2xtX2xrTldHQ3VfZ0FLbGVGY1Z5ZWtHWGZCUzVoZXoxajQ4aUU3UUs3MlQxbg?oc=5",
+    "published": "2026-12-25T15:24:00+00:00",
+    "description": "Ryan García considera que Jake Paul debe pensar en el retiro Izquierdazo",
+    "source": "Izquierdazo",
+    "category": "boxeo",
+    "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
     "id": "1bcf32a30a2c7aad450d4158",
     "title": "Resumen 2026 | Checo Pérez corren en el GP de México 2026 su carrera 300 en F1",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSE1uMjNZSmNKYTJ6S3BwdUxuUnd2Q2pZbmRHUkFZWHE1WkR0RXphUG9kVWhSTEZ0S3BSdUR0Sk5SbHUxYldnclhnbDBNX20xR1Z0ck91M3dRM29aTnhGMERyQUdfVUJwcEhzQUlNak9MeTJSVUhiNkJGc2VtWU9xMFY2RV84dThWZFUtMFZ3RUsxcDdUMDRsUEZJS1ZIY3I2Zy1HcFpMMlBMNkkyaDNCMk1TREhCZ3RmYzJyV25xMWRmX1QyUWJSbklR0gHPAUFVX3lxTE5Pc2l2dTdvLURpUDdlS1NZaVJGNFEzWlloQVpPRVFCVUpHN0Y5N21ZeGxMX1lwY3o0VlZsTmh2WTl3WFo4akxWaVFOR1VvNndCR0d1cEtMWFNVTE9YNmltLXRTMl9SeFFNcTdINllZSjV4ZzdXVFVMNDNMZURoTzlTMkwtVXB0VjlqYXJYVkJVMzlDeGF0NklRRjJSb2hmYjQ4VjExejl2RjVId3BqTmEzdjMxWUZteDZvbDlRU3ZkanFHTUNhc2pxa0N6bFBFWQ?oc=5",
@@ -63,6 +558,17 @@
     "source": "El Informador",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "457a20053c0cc9d5f6c9736c",
+    "title": "La electricidad en Boedo de Castrejón: tuvo luz en 1950 y podría recuperarla en 2027",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUZrdTZmSE1hazN1dDdOR2lDZk44U1ZyYkFhTW5xSUlmRXBQam8zUlJIVEF0Z3Nla09xeEJXR1E4Yl9XQTlkVmNPa0ZadUJqbW40ZXcxUXdhelotMnNkOURsaTFTRU9fTEt6c1Zna1pfX01YMl9OZDBSSFJNLTNfX1BOSGVEVTNhRGNjc3N4WDBwZEt4MXRNT2l2OThLc1RJclJNM25kZktya1V6WVE2RUNYZzJxRjZ5cTMwQWRVZXh4dk5CS0ZHZzRR?oc=5",
+    "published": "2026-12-25T15:03:00+00:00",
+    "description": "La electricidad en Boedo de Castrejón: tuvo luz en 1950 y podría recuperarla en 2027 Diario de Valderrueda",
+    "source": "Diario de Valderrueda",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
     "score": 0
   },
   {
@@ -118,6 +624,17 @@
     "source": "LaPatilla.com",
     "category": "ufc_mma",
     "athlete": "David Martínez",
+    "score": 0
+  },
+  {
+    "id": "6efeb6f83e4b8f360e8cd591",
+    "title": "Emily en París 6: Checo Pérez llevó al límite a Lily Collins en su Fórmula 1",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPekp3c2tQY2pmSldTeUlYajVrRUlUTzk0c0JtLUhEOGtLVWhoTlBFOFAyclQ3bVdHVFlXM2N4SHNfa0U3RVpyQkV5UktCZ0YyZ2pzUG1yRjZ2Z2hYdVNoNDRIdXVyNEp4M2IxLTd1UU40MGpuYndoREpoMFpYUzFmX0N5aEtyYmM?oc=5",
+    "published": "2026-12-25T14:09:00+00:00",
+    "description": "Emily en París 6: Checo Pérez llevó al límite a Lily Collins en su Fórmula 1 Estereofonica",
+    "source": "Estereofonica",
+    "category": "formula_1",
+    "athlete": "Sergio Pérez",
     "score": 0
   },
   {
@@ -187,6 +704,17 @@
     "score": 0
   },
   {
+    "id": "c8146f9ca155ddd37f0fecfb",
+    "title": "5 players mentioned by Mike McCarthy before Thursday’s practice in Week 16",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRW84OVM3M25TblN2Zk9ROTF1X2J5U1FfaXgwY2hxMXZBQnNqT3JYcEFNekNuTExpUEFFMW1xaklYcW1uNXJfYnhkS0ppN3pzU0s1XzI1Q3dEZmlPVkdBRHZhc1hxYVZBNDctQndLaTV3NFJPdVpOQjNnTC1NUVRlODNSMXNUUk13RTJQY3JnNm9hQng4X3lqdV9jVFcxR3djUWJGeFp2M1NqZw?oc=5",
+    "published": "2026-12-25T13:01:01+00:00",
+    "description": "5 players mentioned by Mike McCarthy before Thursday’s practice in Week 16 Steel Curtain Network",
+    "source": "Steel Curtain Network",
+    "category": "nfl",
+    "athlete": "Gabriel Rubio",
+    "score": 0
+  },
+  {
     "id": "d8addca81e63c6da68ed1bd9",
     "title": "El primer mexicano en primera ronda del Draft NBA: así marcó Karim López el 2026",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2dEdmZLb29GanYtSTBmeDFWa3Z6NFJBOUllZ0pJT1gtVHNhZUkxZ0RWQXpRN3pxbVFKX2FZOTBPNTFnUFNGOHFzTDNJZVNweGVEY0JaVVRkQlpDTEhVUktubHY0Q3QzNnpfVEk3YVFlVElBeHBWb18ybGZVU1MyRk5EaldubFM1bFhaWlBTSTlzQWw3YTRRNG1uTGdyOGVVUHfSAacBQVVfeXFMTnNiSERDNENINEFGS0hESWtBTnlRYnBHNHQ2OHN2REVJcVFlSTNLdWVFZE5ndHdlb0NTcGJYLU1MX2xjd1UtX01lQVhTRUJyeF9jdHViNUJfRHh5LXphb2dGOFdUV1c0UDJ5aFF2RDRfQnJ6Y3gwdlZQMm1Wd3ZFNGlGbGlDX2lRaHhTWnE5ZERyYWo5c0syOThyUHFCeHBzRm0ydGRmclk?oc=5",
@@ -231,6 +759,28 @@
     "score": 0
   },
   {
+    "id": "5e82227c22a643732bfe14d2",
+    "title": "Bleacher Report just proposed intriguing Astros trade partner for Isaac Paredes",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVF0akFHcEl2UTBIMlRDQ190bU5aYjNkbU95ajEyVEVmVnB5LWNvUms5dmdjT2tUMVNndjNYSFpDQkloVGUxcFZ5RUs2NFAzbDVEVF9ZRFp5eUxWbTZXUzE2WVBXY3NPUlJULVlRSEdkTzVmcEFqQUs5T3lQdjFOYlZVSEYzN3BaTkZEcWJTaUNJM3VqNW8tWEdZM2VwS2ZRaW02WHBSVF9YYjNB?oc=5",
+    "published": "2026-12-25T12:00:02+00:00",
+    "description": "Bleacher Report just proposed intriguing Astros trade partner for Isaac Paredes Climbing Tal's Hill",
+    "source": "Climbing Tal's Hill",
+    "category": "mlb",
+    "athlete": "Isaac Paredes",
+    "score": 3
+  },
+  {
+    "id": "abe049a90d82d4f8101b0ec9",
+    "title": "10 MLB trade package predictions on our Christmas wish list",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVF82clNzWWJZYkp3QW5XY0tFTmpIWnZRZmdNX20xQ0U1a3NnODZtZWRIRnRGRHNFT3FhNDdUejU3SVowN0pSbTdrM2p2eU01TFcweDRPeU9Rd1cxcURodVdGQ2xscFJFSUxBdm1RTER2dmVSLXdnU1piaFV3TnZjRUVBVDQ4QjJJeW9FbQ?oc=5",
+    "published": "2026-12-25T12:00:00+00:00",
+    "description": "10 MLB trade package predictions on our Christmas wish list FanSided",
+    "source": "FanSided",
+    "category": "mlb",
+    "athlete": "Isaac Paredes",
+    "score": 3
+  },
+  {
     "id": "81d077bc59e1fa57d2268c69",
     "title": "Nine 49ers players named NFL’s best at these specific skills",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSy12X2dLOTlfeVY5amxyZERQQ01qNjZGOVNOb3lINU1jeUdieHBLRElHOXJPdlNLbTM4d0lCejRRdXFORmJlOERDcjNubjczX0NJREQ0dzNpbWJKT1o3UlZTcFdUdkt2SDZBWUdTZW5ZbDZHZlVXc18yWTR3WHVOQWtndHQzU29N?oc=5",
@@ -250,6 +800,17 @@
     "source": "Lente Desportiva",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "9a5d59fcca3f1f8ac66ceb1e",
+    "title": "Mike McCarthy Gives Steelers' Esezi Otomewo, Gabriel Rubio Firm 'Step Up Big' Challenge",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObGhpNlppYW5BRGswbTdSSHlRTEZSMS1temRJbERaNm9YcFJMVmMxYVNjVGpEV19US3RRbXpDVjhOUUNSOGZLTW9KZmk2S0U1MWE3MTVtQ0FjdzNWUGl4R1l5Z3EwOXFQZzNyN1B0bzh4dGpkVk5pSWNmRUlKdEJJVkZRN0c?oc=5",
+    "published": "2026-12-25T11:03:03+00:00",
+    "description": "Mike McCarthy Gives Steelers' Esezi Otomewo, Gabriel Rubio Firm 'Step Up Big' Challenge Steeler Nation",
+    "source": "Steeler Nation",
+    "category": "nfl",
+    "athlete": "Gabriel Rubio",
     "score": 0
   },
   {
@@ -275,6 +836,17 @@
     "score": 0
   },
   {
+    "id": "9821be80b94d392ebe6a5d25",
+    "title": "Isaac del Toro va en contra de los deseos de Tadej Pogacar mientras el UAE desvela sus planes para las Grandes Vueltas de 2027",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRWU5U1FiQktmM1VCcElsSjdUSktYVGJXVmdNTjhRUFZ5Y0tVdXpxSllyTFJZc3JlSWk2R1o3YzVMMHJKYWVMSWxsUkNIX091c1FSUGZ4bGtjNG9PSjBWdW1nU19aeWNxZ2dxVm5oQk43blRrQ3BCeGdEenJFMzcxRHMyWEVtbTl1REFyUnpuQU9fOXlsVzZWUm1sd3lwSEc2VlB5WGNtOUpPVWFGVlEzTmNWZ3oybEV2Y3JEQUFpeUJSV0V5WU1QOFQ3SEZzcDZLUjZqMldEdlhYZFBBalBtWU5ScktJN3FWdGQzNWF1UQ?oc=5",
+    "published": "2026-12-25T10:30:00+00:00",
+    "description": "Isaac del Toro va en contra de los deseos de Tadej Pogacar mientras el UAE desvela sus planes para las Grandes Vueltas de 2027 Lente Desportiva",
+    "source": "Lente Desportiva",
+    "category": "ciclismo",
+    "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
     "id": "4235791ced74119eccf02595",
     "title": "Cadillac prepara un concepto nuevo para 2027 y esperan dar un gran salto en aerodinámica y mecánica",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEtEME5xVXp6RHNHWXlfdzk2cFd4WkNzWk9LcXQ4ekhFS2F2bEktUWF0WEZXQzRwNk5DUjZjWkdMZEFPWWNBZ3hxaHlkNHYwb29JTERnSkFUV1pKMXVRRllpemdJeDFBRUYtMHN3NnlMVUVSRUZsUFpTVzc2UkdjZVp6ZUFudWpWMlN4bGpLYUdWZkNKa1hfd2RmWU1ZMjVSeVo4c2lFZE9oaW0yRHZteWM2YzIweDZiWERqU3VYbTFlMkxGWllVdlBEZzNzQQ?oc=5",
@@ -284,6 +856,17 @@
     "category": "formula_1",
     "athlete": "Sergio Pérez",
     "score": 0
+  },
+  {
+    "id": "49e6dfe3ed9fd4bc3abe29d0",
+    "title": "Should I Trade (Half PPR) Jake Ferguson for Josh Cuevas (2026)?",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDF2ZERpWXFYYzAxUXJEQ05NNUdRXy1PdWpZaXNvR1hUWGl1UkVKLXdoWFE5ckxyRG9FTnI5TDlrUXVDNXdiLUFpbFduQ1JyREU3WWFxZXR3bUlYdVdneGt4UU94eVZDeFBweWxuTm1qSzZSUm5yemRlTU9nbWVMazBCaEo4V1k?oc=5",
+    "published": "2026-12-25T10:02:03+00:00",
+    "description": "Should I Trade (Half PPR) Jake Ferguson for Josh Cuevas (2026)? FantasyPros",
+    "source": "FantasyPros",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
+    "score": 3
   },
   {
     "id": "6531a165b668b5f472c3ad40",
@@ -330,6 +913,17 @@
     "score": 6
   },
   {
+    "id": "3b1280762a8a38831d3b41b8",
+    "title": "Emari Demercado or Josh Cuevas: Who Should I Start in Week 16? Fantasy Football",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFZOUUp5Y0NGNEFrSHZCR0VmWXowOHB5SG1hVzdwR1lNMkxmRnE5UEs4NHYxWXIzRzdIRi1FUDJqQy1nUEJjd1Z1OWJRb05kR2p3clV5Q0JRNTVEcTZhM1ZDVjNUaEZlVk1SdXBfNEk5OVlnckx4ektsYmttM2o1S3JQMHJwQ0dVSmFaRjJVYkttcjdnOHZZdFJhV2JOQ2xBRVNSR3h0bzVVeW1ZNEgxem9VOEY?oc=5",
+    "published": "2026-12-25T09:10:41+00:00",
+    "description": "Emari Demercado or Josh Cuevas: Who Should I Start in Week 16? Fantasy Football RotoBaller",
+    "source": "RotoBaller",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
+    "score": 0
+  },
+  {
     "id": "34250c66c933a1a68813753f",
     "title": "\"I feel like I have no limitations now\" - Lingering injuries no longer bothering Isaac del Toro into 2027",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb3Zlakc5NWlRQ2NyQTNiUFdBZmpnNXNrS3NISGdlb3Z1ME0xY3JLTTJsbnJOUWVUM3J3N0xpTDVxRVhROFZfVksteHQ0bnBFVTJYbWhWZWJDWGI1cW5sY3NCbXlob0lDREQ3V0YxdGhaYnRPeHZ1MmhoMkhCc1Q0R0VuQ1Yxa3liM3FqejdCM0paMFZjZ2hnRVFReTBHQ1ZtdFZoMzFqMjk5MTQtVXpFMFdSMjduc1dDWDBBTnp2aThXYnZRdVg2VE1VQ2JPekJOa19R?oc=5",
@@ -338,6 +932,17 @@
     "source": "CyclingUpToDate.com",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "230d684f61a302c819bd7adb",
+    "title": "Joe Mixon or Josh Cuevas: Who Should I Start in Week 16? Fantasy Football",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXhacTNxR0tOby1YTnVDWi1tM1gyVm81SnZvZExOM09XM29qbFprcVE3X2h2YnphQXlLZ1BFNEVuRnBsNk1pbnFfSEFhSVpsOFQ2WUdncVMyeXZ5N3pGcF9HcG1VT1YyLXFJRGlHS0ZsWTMyUExaS2pqZzhBY0tNeEFWdW0yOWJDdW9zejV5TU1aODcwaFJibkdiWkJtSzM3TWZVVjMwX2FUaHJa?oc=5",
+    "published": "2026-12-25T08:24:27+00:00",
+    "description": "Joe Mixon or Josh Cuevas: Who Should I Start in Week 16? Fantasy Football RotoBaller",
+    "source": "RotoBaller",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
     "score": 0
   },
   {
@@ -404,6 +1009,17 @@
     "source": "TodayCycling",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "48afc91b153dcbae7e411281",
+    "title": "Hitos de Cádiz, por Manuel Holgado García | Monumento a Manuel Rodríguez Morales",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjJHX1Z1Rm5KS2h3YjRBUVF5NGhDcFgwOXFrQXhWczVtU0xSZzZIMlVsWWZaOWpITExLZm5RN2dNNk5ETlRNRWdwRW0xVlRodE9QYVVVeTd6RS1tS3NRZzF6dVU1X29yV1p5Ql90SDZzWVdYZlJhOWxUZ0FGdUtOWkhhWEtYQnFZbXVKb3puVjRKRXF2UlNJUWhR?oc=5",
+    "published": "2026-12-25T06:00:02+00:00",
+    "description": "Hitos de Cádiz, por Manuel Holgado García | Monumento a Manuel Rodríguez Morales lavozdelsur.es",
+    "source": "lavozdelsur.es",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
     "score": 0
   },
   {
@@ -528,6 +1144,17 @@
     "score": 0
   },
   {
+    "id": "68aa6e9fb7b5dc44701191b7",
+    "title": "Should I Trade (Half PPR) Isaiah Davis for Josh Cuevas (2026)?",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQai01R0JzOWZMWGtLR25RdXRkVTBLVUVYR2VDLUlnVHV3MjdIYjZmX1NzdzJDM1VaR1M4TldUc1FNNWlrSmhmeHhwM2V2MFNnckstTFJEUXhfN3BoQ21wcTFPNk5jcGMtWktPWm9QdTRoMWthaWM3dldvRmJQLTl4eWIydV94UQ?oc=5",
+    "published": "2026-12-25T02:35:42+00:00",
+    "description": "Should I Trade (Half PPR) Isaiah Davis for Josh Cuevas (2026)? FantasyPros",
+    "source": "FantasyPros",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
+    "score": 3
+  },
+  {
     "id": "0daaeb7a8a7166df7ccc1a54",
     "title": "Fred Warner Has Beaten Everyone but the Chiefs, and Sunday Is His Best Shot",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZVJ3RDJ1dFA3YW01cGRMaldkd1FWUV9vLTliWGN0NGs2UUljdWFfaWhmVGdHQ2xxc2xBdVdJY1gtaW1tNTRlUWlsR0tsY19iZlhES0xjb01tbEJzekE2dHEzWHVFUzc0dW9ISDBNZUdXQjhwUWtfcWZwZEl6cmJmRGlDNmxfZHNyZHc?oc=5",
@@ -570,6 +1197,17 @@
     "category": "formula_1",
     "athlete": "Sergio Pérez",
     "score": 3
+  },
+  {
+    "id": "6e332df44c23fb5f8c5d5127",
+    "title": "Memphis Grizzlies vs LA Clippers Picks, Prediction and NBA Preview – Sat, Dec 26",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVWtsRHNtd2s2RDRna2gzb3Q3OFRJUTRnVHdiZjJCWEhyOVE1NU15cV96SGNSTzViV0dIYVdVM0RjSEZLS2hqamJJZ2t4bmVlYndqT3ZBdkVxbm1GS2ZOYU9TZ041TVR5TmFaU0pfcFVWLTJDZXhwTnZJYnNGMmNYUVI1aWNweldYejdtZ3Vxcw?oc=5",
+    "published": "2026-12-25T02:06:24+00:00",
+    "description": "Memphis Grizzlies vs LA Clippers Picks, Prediction and NBA Preview – Sat, Dec 26 Tony's Picks",
+    "source": "Tony's Picks",
+    "category": "basquetbol",
+    "athlete": "Karim López",
+    "score": 0
   },
   {
     "id": "4a3d04227df22f4738606b87",
@@ -679,6 +1317,17 @@
     "source": "Izquierdazo",
     "category": "boxeo",
     "athlete": "Canelo Álvarez",
+    "score": 0
+  },
+  {
+    "id": "1b02f10bd71d13c8be7d0c8a",
+    "title": "JoJo Parker vows to play shortstop for the Blue Jays",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDVYem1TdWR4QmVmRUJWdk9mbEd5RTFINF9kTkd6X1Fzd0c3Um01a2F5Y1I1QUQxcUFVb1JaZmtaemtLbEFvQ3FFbUtjeC1sVHBlWTBuM0sxM0dJdEZKTWN4aWd6WThDQmpFRVA3U3VkdmVTVUV5UFR6SUpNZzhKU3lTUU8xN0JhMWZQbXhkS21WTEFScEVOQktIRHAzMDNDMVhTQUY4WS1GMnJmX1M5UQ?oc=5",
+    "published": "2026-12-25T00:33:21+00:00",
+    "description": "JoJo Parker vows to play shortstop for the Blue Jays Blue Jays Insider",
+    "source": "Blue Jays Insider",
+    "category": "mlb",
+    "athlete": "Alejandro Kirk",
     "score": 0
   },
   {
@@ -891,6 +1540,17 @@
     "score": 0
   },
   {
+    "id": "5f0fa634d18b917a0fae6a21",
+    "title": "Trabajadores sindicalizados de Tepeapulco reciben arcones navideños",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1FIYWhLU0h0cFZqcURBcGpTOFVMSktOVHBRcUd1bmpxMXZJMEdPVVcxbzE1WTJSaUlTRnZqYl9QY2JnOG1lQ2F3bkl2SEZ5NjZzM29vR0Y2RVBIS25xODNWVDNuM1ZRQnFRQmN1Y3Vwal9lWndjY2NCN3VYOGh3bjcyQy1vejk5Uk9FOVI5WFktOG81cFNOeGs4MnR2UdIBngFBVV95cUxQZkhMamtyb2ctMmNKelRfUU9PdjBTaG5JQk16TDJGQ0lpSXhnYTRqRTVwLTgySEprZ2FfMFRoNjVqemNFLUYycmlIR2w5bW13ZHBtbFktYVlKRUxxVDhfX1FhWFV3VDN0WWhMMkgwaWdmWjZkVV9hcnJDb2VVem1EN1B6WTVSQUZOSWp3S1R6YlNRSXM1Q1Y3YmRzR25KQQ?oc=5",
+    "published": "2026-12-24T22:25:09+00:00",
+    "description": "Trabajadores sindicalizados de Tepeapulco reciben arcones navideños MILENIO",
+    "source": "MILENIO",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
     "id": "0f764b3f29ff4fdabd04c96f",
     "title": "Fred Warner (ankle/rest) returns to practice Thursday",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYW5sN1hSOC1kcjhMcGRZN20wUnJ0bXRRUE5pSFJvRS1sdDFPYmpPaTJhQzRUTjd5MXNQYXRZOFJuUFdWTm13Y2l2Rk1ONk1Va25QaFBfLUdXTlRxRnRxd2JMazQ2MUQxTm5raS0wcTF0dWYxcWlqMU5LRmkySkc4OE0tdHpYYnRPVVE2TnlCd3BUYWd1al96SWQ4eGxfNnPSAaQBQVVfeXFMUGNicFZwWTFsR1N2bm9zUEZZeThlcGFzcWhZYmZxdEVUcHU1aEF5VHpBS3FiMlpDNGhBTU4tam1CWVFtZ2hwb2tXb0l2S2tjM2Z3Qks0NzhLc3g1dVdHZWZIZWNScjNJWmZ4NUZTX0wtbkhMaTg5eFZ3U2h1R1Z6LTNOamNDVVZSSzVja0VrSnFNN1NjSWVQZzN1UExoY01rLWViaTQ?oc=5",
@@ -932,6 +1592,17 @@
     "source": "NBC Sports",
     "category": "nfl",
     "athlete": "Josh Cuevas",
+    "score": 0
+  },
+  {
+    "id": "cc4cde122b28ad0d6aabe6a6",
+    "title": "Dirk Shadd’s favorite photos of 2026: Hockey action and more",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40dFFxTXZfdUQ0clBBQWMwTDEtcDdndG1ITC0xT0thS3RVRkJMLW5vZlJDYk5qRnA5anV2VGRFOTNES2NiY2d2YmVETGJoQXc3bi1DSHZJUTBrcXFVcTRfVlBvcEl0VVlSUzFnczRhc0pNSFE?oc=5",
+    "published": "2026-12-24T22:07:24+00:00",
+    "description": "Dirk Shadd’s favorite photos of 2026: Hockey action and more Tampa Bay Times",
+    "source": "Tampa Bay Times",
+    "category": "mlb",
+    "athlete": "Jonathan Aranda",
     "score": 0
   },
   {
@@ -1672,6 +2343,17 @@
     "score": 0
   },
   {
+    "id": "6235785b63e6af84372c433c",
+    "title": "Concepción y Alberdi concentran la atención del comando de emergencia",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXZzR283Yzh1VVNjelFlNFhxNklrckhCZXoydkdvZXd2SGQwNFFwU002cEFGYjA2WWo4Rzk3SnQ5aEhWY1E0OW1pRXh1YS1CYjlzTnVUZmx1R3NlYmFkMTd4c1lnRWtHR0VhSlN2N0ZHY2wwOEVWcDZJellyWHNBX09menE3M1hEekF1WVVpMEpFeDVqSXhBRmxBa1ZnQ1ViRWZQOEM1XzBZT19UcjZHRlllSkRBdU9jcUE?oc=5",
+    "published": "2026-12-24T18:03:34+00:00",
+    "description": "Concepción y Alberdi concentran la atención del comando de emergencia La Nación",
+    "source": "La Nación",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
     "id": "431cd1f5ebc72636fb63c10b",
     "title": "Patrick Wisdom, ex de St. Louis Cardinals, firma en Japón",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeU1nVEVyeVVoNHVORTY1RWNxbjhwOFU2bjZUQ1hEQWNub1lZZDE2TU1MaWE4bUtTUDFWNDBFVVB4MU9NQThmVUdQcjB6c1pGWmM4LTBCVWRicG0xWjl2RU5ZVHA0QXdJMlJHeTFVOWFYUVNTSkx1b3JUcFdvQ2NaMDVtM1BTc2RDc2ZINTlMTnVpV3FJdVVmaHZyRG9TNUZBNFR5Z1BRdlpZV0tvMEhF?oc=5",
@@ -1881,6 +2563,17 @@
     "score": 0
   },
   {
+    "id": "eb9e41156c0770bab1f1bd74",
+    "title": "2027 Fantasy Baseball Third Base Rankings: Top 10",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sUUE2b3ZBUU8xZkpRek42S3gwOURHeFJqR2VNNGRZcTVweTBrUVNsVWp0ZW1XbWV0TE5zMHdHOTBqQXNfdWFSTFBFMmpRTVFINVU5SUVQeGo4OTY2R0ZqWnVDRlhCQTZJRVJfekdHcVRMdFEwc0lhSg?oc=5",
+    "published": "2026-12-24T16:59:06+00:00",
+    "description": "2027 Fantasy Baseball Third Base Rankings: Top 10 Fantasy Six Pack",
+    "source": "Fantasy Six Pack",
+    "category": "mlb",
+    "athlete": "Isaac Paredes",
+    "score": 0
+  },
+  {
     "id": "31d7ffa300f900af7ff6a722",
     "title": "Chicharito Hernández desata polémica con video irónico sobre género en redes sociales",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQkhLcXI1Ql81OGVNbkI0VnRQd1haaEIzNEZERWJHT0NmVVRia1Z1aU5rZ0JTcFFXdjFCNDV0eGY0am93MlFtN1lIOXYwdUJiOEhiWl9uWjAyVDRKNW5QRTFGb3A5SFZJZ3UzenFjN2gwTm15d0hNQlNKaGRSLTVuZ2J4UkJBUzdJVU02T3lSMHcxXy1rejg3THpJblFQeDB5ZkVNdXJ6TVl1YWhWWFNKNDUxTEY5OE5YYUNrNkhjS2hUbkdwWU9hVHVIR2ZKUXB3bmc?oc=5",
@@ -1944,6 +2637,17 @@
     "source": "Carburando",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
+    "score": 0
+  },
+  {
+    "id": "d6d3ded1daf94e3b0e2f42be",
+    "title": "Blue Jays should steal Casey Schmitt from the Yankees",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGs3eGx5aFdaSVhibTlSQmNDNXVob2t6Wm1sMkU4YVpOUm11em1XUjRZVXZtQjJMVS0xNVNHZ2ZSenZlZkY3UFR0THlvTWdYTGxiTmdLYWRsNU53cFJTd1dvZWRuSXU3cmhfYUNHOWRvdlZZMk16WG5fdFlKSWg1d2U0N2VvVFhlZDF6dzhyVVR2ZEdHdk1FRTRLS1VlOEl4U3VLbjhaQjJKeF9WX0o4blh3?oc=5",
+    "published": "2026-12-24T16:20:36+00:00",
+    "description": "Blue Jays should steal Casey Schmitt from the Yankees Blue Jays Insider",
+    "source": "Blue Jays Insider",
+    "category": "mlb",
+    "athlete": "Alejandro Kirk",
     "score": 0
   },
   {
@@ -2145,6 +2849,17 @@
     "score": 0
   },
   {
+    "id": "1c740894dde8a29e64b31d79",
+    "title": "El CSD advierte a ASOBAL que está \"actuando con el debido rigor jurídico\" para aclarar su viabilidad",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNEN3QjdIdXNJWVhpWEJaYngzdjJBNnoyM04xSXZnenRhMG9ucUhPZWxZMzExMzd0M3BPWTlUTXBKVmVBNXg3QXc5T2RELXZva1BIbHBJOVcxdll0aGlhTEZFQ3l5NnZqRTdwR0xNY2J2eXpINnFmckFzQUxhelNBUnJfc09ZQVZEOUpaSTBOTDM2VkdJclZnMkF3WnM4TTdSN2FNYlBJT3BYcnFzVWpJdld3WDZJbmhtaUNYZEllM1Q5aDNuUW9kQXJNcEhXdw?oc=5",
+    "published": "2026-12-24T15:22:43+00:00",
+    "description": "El CSD advierte a ASOBAL que está \"actuando con el debido rigor jurídico\" para aclarar su viabilidad Notimérica",
+    "source": "Notimérica",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
     "id": "77bef6ba4a877d30714121be",
     "title": "MLB: Viene de dar 30 jonrones, pero un movimiento de Yankees amenaza el puesto de Luis García Jr.",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOakgzMWpkZnk5VzV1c3hxZ0twYi1iMXp2TC1ITGRFeDhYTDhZZ1dRTzNGTUtsdlRZSVNfaTV1Rlc4ZHdnT3RkbmRwRDZUX1lwQjZHYzI2aVJSdWFERVM2a2phRVN2eF9nZGZMTnlGRG5vU0hVRWlISUJGZWFaNWtJVi0tcF9OOTJYNVoyOWZaQzV3ZXdoSUVxUUpfNkwtV3NoN2lkYXJUamQySUxoRDhHX0xtN3U0ZzVURHNLWVQ1dE5DYmdzUjdXX3hWQXRoTzdrNmNvd054TdIB3AFBVV95cUxOU0RnOHJJYnRObi1lWEY5bEh3R2d0X3ZkM2xSUGlBamQxaGFDTnVxTUctejZxa25kMkRzMHRWTzJVdTZQamlQUHVVRmxFT1VtOGt0dWxPVERaSW1BSXM1OVBubmZaMHAtNDNJVjA1NkQwLTlQUmd1NDJyZ1luNTEyTUQ2TURLcmFYTjgwR2dmSFJ4RGN3amFmc3MzcjlLWUR5WVNZNlA5SE5LQ2g0aFZNYnZJeWdlQkZ6cHhjbFd5UjRwTEloMnhfelRLekprZVlUR2s1TTdnQ1J5cUJH?oc=5",
@@ -2332,6 +3047,17 @@
     "score": 0
   },
   {
+    "id": "0f8f431c777e68a249e75c68",
+    "title": "Fundación Arquitectura Contemporánea destaca las 126.913 visualizaciones de Entreplanos 10 en 15 días",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3A4Vl9hWmo4R2c2OHE0RU1wRVdyYVFBaTNONjFyZkQwT3V4dzVXOFE0YTBnamJYZjEybXRFbXFLbTNOYlI1UTJ5clhPV0Q5ckg1V0VLa1dIQ0hTb0Y5SDkzeHAtRzQ2cDItYWdSb19PUWdyaDFXeVBKZDNTTjJuVVJhVWVSdWFabldaUG5wTC12YVJUUnV6cmk3TVVzSEsyUlUzNmZxQ2JXeHBzaTJoYnlEQ2lkcnp2V0NZOGI4V1NmaDjSAcgBQVVfeXFMTmVMSjVvaVVINmRQdWg0WXdZRkVsRC1MUXNNMEFZVk83RXZwdUwzSExUX0t0S2ljdnVzZTdmYTAwVjhwcGR2U1dGX2pENVZhX3BvclF0VHpPQnRJeHgySUplb1dSMmZaS3JTcmlVUFJfY1ZVd0pIblpKZXdKMlBvaHNkdGRkVHRab01QZ3ViTHpVM0JDV3ZmSEZ0MWxGY0sycTQydWtYYnBfRnJITkpnYndRR3EtZC1BelhkMmcyTHBWeWpkUFNOQmk?oc=5",
+    "published": "2026-12-24T14:07:22+00:00",
+    "description": "Fundación Arquitectura Contemporánea destaca las 126.913 visualizaciones de Entreplanos 10 en 15 días Cordoba Hoy",
+    "source": "Cordoba Hoy",
+    "category": "mlb",
+    "athlete": "Andrés Muñoz",
+    "score": 0
+  },
+  {
     "id": "63f75ea9f72c0f6e172e097a",
     "title": "Gustavo Álvarez definió la salida de cuatro futbolistas del plantel de Independiente",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY05XVmJXRjl3MGppN1lZUzBEb1hrb3ZCQXV5YmN2U1B4NXVmTU1rTFZISTF6Mk0wTW43SFNDd21UczBOeVh0Z0dyci1yZG02VUVVUnVjWWR1cmQ5UFJWY2FLUkVwZ0ZKRlRaTDVHT0xGTlAzbHhrYzc0ZmNPRmdrejlMQWRrR2lZYVVnZlEwQkhmNzJuZXgxTDZ2Y1U5QTUzZzFZS3Bua0x0YXFlb3ZIVm03b1Zjd0JtcU1vWFNDQ2RpbmVJNUtxd3NWM0diS2V5QXQ5UzdvV0hKTExJR2hVbnRROA?oc=5",
@@ -2464,6 +3190,17 @@
     "score": 0
   },
   {
+    "id": "d0dd08c9c1e4137c2b1a7c59",
+    "title": "Designaciones arbitrales de la Jornada 14 de la Liga Endesa 2026-27",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaUdScnRTcHhYNjdIbkFRS2l6SVF0OHQ3N3FUdEdkc1Zya1kxcElHd05ubUE0MTVzN2ZIZkNPSXVISzgwOXIySEpoTWpRU3FfSDJLSmdESld3QUM5VnFzV0JoVFo5WWZXclVtWGpxNmFQdE10ZHdDZGg5U05heDhBX2lGekNXYmE5UllTb1JDX1NCSkFud3RZX3lRWmlmcGRCYjRBZGo2MEFhOUE?oc=5",
+    "published": "2026-12-24T12:32:12+00:00",
+    "description": "Designaciones arbitrales de la Jornada 14 de la Liga Endesa 2026-27 ACB",
+    "source": "ACB",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
     "id": "71eda7adfe5627356906f8bf",
     "title": "F1, Pérez confía en el futuro de Cadillac y quiere correr Le Mans con Alonso y Verstappen",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlQ4V2pmcFhDQ3NTUjFKZWI5UGlRbGdjU1daRGxnajJyR3BwNmJhZ1ZlN2JPbUZCQlh6QlpncTZTMFRKbmJNalN2OGpmeXllWnJxdlBFSmg2UUNPVmxEdE0xTldzT200ZDZfUGtzV0ZKV1ByUmR1UkZMMmpkVUFqZWt2cEZJenQ4UkVzTFpTNzhZbmFpQWxTLTdwXzhsa09BbUNiNlZVRm8waGFKZmtIZm10QzNKckdCSm9QWkNfMWZHVnQ4Vmg5cGhR?oc=5",
@@ -2508,6 +3245,17 @@
     "score": 0
   },
   {
+    "id": "11d0d9331107fd0ad6b36a3a",
+    "title": "Paraguay declaró la catástrofe climática por El Niño: hay al menos 26 muertos y más de 42 mil familias afectadas",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONUVNUkV6YU00cHo4OUdJY3RUeTlZVnczXzV4TmJmRnU5aUlIcWlnQjdWSkFSeS1pM2p2TFdIQ1hxU1ZBUk9OY0M4QUp4Z3ExZUM4ekx5Rm5XQnR1WEc2bV9la1NEQ2lfYTRqcEJxS0lhZDVOQ0x5bHlvZWRIT18yTFFsUFdQOXFMdHJOLVFETFRPd3FtYlRtTHkyWEhoU1k0V1hKZV9sbmxWSlF0bUxucw?oc=5",
+    "published": "2026-12-24T11:30:00+00:00",
+    "description": "Paraguay declaró la catástrofe climática por El Niño: hay al menos 26 muertos y más de 42 mil familias afectadas Canal Doce Misiones",
+    "source": "Canal Doce Misiones",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 2
+  },
+  {
     "id": "fe135f1cf4c82271f94eb93a",
     "title": "Una pretemporada sin el Tour cuando podrías estar en el Tour",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aM3ZRU2dvQjZNcm9PellQOEJfblQ0Q3NhR0NaN3hLeF9kSGVVbUhhUFFaanRFbTUweVRKY1U0clhHVDN0bUF2UVBGLUIyZnBGTjlz?oc=5",
@@ -2516,6 +3264,17 @@
     "source": "JoanSeguidor",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "86680f5d117597237567c446",
+    "title": "San Benito restaurará el palio y el manto de la Virgen de la Encarnación",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ0o2UDFoZFliaVEwcHpFZjdWcmlTMkFZN282T1FsYkttOGpWekY5X3dTdkdoNDNndHZETVBOZjlhX01ZVGg2RDhGNExOeXFZY0hqSlZ2WDZaTG43M2xFOGp4N1hBeFp1VVhjYXVjWHFEQjJvT2NsVVQwX1l6TlpLNHIyMGtCYVd2akNVNmg2SWNRbWZ6ckpZeWl6d9IBoAFBVV95cUxNV25yNWsyZDJHZXd5RkdlY1NTMmItbGo3QTBpRWlEMGVINEZ3aHFFeXU4U0JDbk91UEl5cTZvUHdCQm5VUElqcUFoV1JQMzVneUxHVlRxbU5pRVd2QUxCX0hGUW1QNU1icFhLcU5MZDg3R2l1dWI3Zk15cURaMjZHOHVDdkJRV3RZWHNHa2daRkJPbDBhOFFPbzkxWjN0a0RW?oc=5",
+    "published": "2026-12-24T10:35:04+00:00",
+    "description": "San Benito restaurará el palio y el manto de la Virgen de la Encarnación Diario de Sevilla",
+    "source": "Diario de Sevilla",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
     "score": 0
   },
   {
@@ -2549,6 +3308,17 @@
     "source": "ESPN Guatemala",
     "category": "ciclismo",
     "athlete": "Isaac del Toro",
+    "score": 0
+  },
+  {
+    "id": "d52b16f41f25700c0c9381b9",
+    "title": "El Gran Poder, con la túnica persa, para la Navidad",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHdIeVV3SEFkdVpva0tOdDMyWWtta1c2MWpuMDRKcDVLQUVjYzFmNVMzM1hqSkxpaDFkQlNjeHRzb29ibEFWS1FIX3VBTEY2bzJDZ1dWYlliTmZvTGRMT3VUUmFIRk5OSjJ5WS1mN25PVkdzd0JtbUlSdXBkYy10WWdDVUM3T2dxdVRoSkdzZmZNOWVvQXU5dy05QjU3ZU9ra1dDaU8wczRWUnJaRFgzZXpoQ2dFNWFSUTljRjZNQkMwWm8wcTlj0gHMAUFVX3lxTE5TVl9PSmxHZDhLWkVrYnp5VkJrbm1aTnRDZmozVVYtWk15cXVjcHBpUVhLWFFzSUVXcV9nR2FoMGh3S3dBd2FLSmd6dTVqRV85UnV2QWZ5d2dwU0dvMHNyUUxZcC1TN2FVTGlvZ1MxVjNtNjRDMjZ4cUpTalhIMktaNmlqbzl0QUZLMTZlZ1ZNV0ZkLTVSZW1hQ3pBRzVaUGlJd2F3MXlkVnBYakYycWlKWl9Fc2Nib2JlM1lYWkt6ajFFNUNpU25OUjU4Yw?oc=5",
+    "published": "2026-12-24T09:43:44+00:00",
+    "description": "El Gran Poder, con la túnica persa, para la Navidad ABC",
+    "source": "ABC",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
     "score": 0
   },
   {
@@ -2871,6 +3641,17 @@
     "score": 0
   },
   {
+    "id": "29e2c40c1ef972fde70dcaa4",
+    "title": "La Constitución y el Reglamento del Congreso delimitan las propuestas más “ambiciosas” de Álvarez de Toledo con los pinganillos, los Presupuestos o las respuestas de los ministros",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxORUlMZGdDZ2d2QnZnYVNWT2tVUVpadktYRXFjWE16eGwxTkIweDNiRzFMQlFoWW1rU2lhMElpMkNnbGVpVUVSajk5MWprVlZTUzc1N3Rld2h3MzZtMFVBdmwzdEZ2b0o2Qk43RFJMeFA0QUdmbEhSWUpMc3J5REtlWU1lWENGdE9NLTRjYU9mdWEwdzBMMWVsZDZ4SUV1T2x3dW0xNzdCcnJaalRMYURVWndFVE9QTkFJRkJKbUdyV082TkhEbkNlSjlnVy15b242SW82VWRtSGp4N1o0dHFLeURzN29ieVlQYkhQRXh2ZjBpeG1JeUZkTkI0OWl4aGNoeVgxRGtwM2Jfd0UxOWdpdldibUpVTTMxR2dOaGpicjRuSFAzcDlDSXh2dTZpa3VDMDJwREJDRlRTZExSZzZhLdIB2wJBVV95cUxNRlRvMjE5YkdBbnY4VW14bkc1V0NlMWU1cE04YnM4MDVyMl9MRGZYNlI5Z05ZU1JkNTNPblB3V0R2UmwyLTd4U1ZBMEI1bjFtZEx4Um1pRHlRc2dZRTI4UXR1TmNUTjlkSDMyUlFWVXJDaEZBc21LQTVYRTJ6cHpmWXF5c1FOWWFFWUZBZVFTZ0M0NW1vSjlUQ0lIUU1wbWtEZmZFVzN1enVGMU8zd0pGcENMaldUeHVJeEJlTm1sNHNXWmxnUkV6cHRyVGdmcW1xajY1TzEwUlFPX2wtc25fTENKbGVOaDdmR29hZUxLSW85QUJRQ25HMWRiS0JFUnFuaXduZTFwOE91eXY4UWdESE5ZZXdJS2kzNWc0TDZYbVA1eGZqdWQyMVRZc19JWEVCWm5GVW9vMTBiX3pIeEdsUG5GZFpOU2FpX1hmRERpdjRqeDdfX1JVWU5fbw?oc=5",
+    "published": "2026-12-24T04:00:00+00:00",
+    "description": "La Constitución y el Reglamento del Congreso delimitan las propuestas más “ambiciosas” de Álvarez de Toledo con los pinganillos, los Presupuestos o las respuestas de los ministros Infobae",
+    "source": "Infobae",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
+  },
+  {
     "id": "c66cf86c39aa6ac2d89384c0",
     "title": "Boletos para San Francisco 49ers 2026: Cómo comprar y precios de los tickets para todos sus partidos",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlNVT3UxV1lvZmhYeDI4RHZYdUpvakJWYzh3QThpay1xMHFsVWcwU09HV29rQTE3Q05EdUd1ZjZySTlsd0s0Z3owZlFRMWEtdmJLSVh5MlVUcWdIb0VXMWY5MEcwc2VhQW5wVkMwaEpPVW9qU3ZyMEc0bVQ5MWRPMjN5ZlFEdTQ1MXdlT0x0NXBCOHU5OTdBWUthYjc1RzFVQlFWcVlzOTRCc3VCYnZMaEtZOFpUeld3R0VGWVYtN0c?oc=5",
@@ -3025,6 +3806,17 @@
     "score": 0
   },
   {
+    "id": "a3ec8c2b6f6e8e82c3850108",
+    "title": "St. Louis Cardinals Sign Dodgers 4-Year Player in Quiet Roster Move",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVmNnajFVOXJ6eEhkQmpoQjBWcm5vTnVfcmtnb1NWM1ZmSkFvaTdvYXViTHB2VW5CT0gtU0ZnZVkzWUxzZkIzc1BmV2dRaVdlV3RhQXBJVVNDNUhmM0xnMVd4NVNxcHcwVkFscUhxRDhEMDBrWFNmenpiWDc5X2FEOGJHY2piLUVfS2drZw?oc=5",
+    "published": "2026-12-24T02:04:00+00:00",
+    "description": "St. Louis Cardinals Sign Dodgers 4-Year Player in Quiet Roster Move Yahoo Sports",
+    "source": "Yahoo Sports",
+    "category": "mlb",
+    "athlete": "Isaac Paredes",
+    "score": 0
+  },
+  {
     "id": "2c668d7357e09797c04ad9e4",
     "title": "Así fue el 2026 para los pilotos mexicanos en el automovilismo internacional",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQmF5bmF2UlZoTGhQUnhfOFRobHh3c3ptekN3QXVPZWgtQ0FXTTVSdXh3ZnVuZFZ1emdVUGkyU3NjQl9ZaXVDTlhnV1BoYXlNdWNzb2NZV0pBdDhaRi1udGdlSUk1U1RhLW1RXzlLT2lySFZtVElueGVkMGNCTWZ4eGZsNlNIVWFzQjdkbHVQLV9iTlkwTldNSWlRZnRlU0hXOG0yVzJnZU4tM1hpdWo0eGd5anc5QVNpZkdRMTNBWGN0djVQUERYT2hB0gHPAUFVX3lxTE9RS2hMZVpoamVyckw3cVZvZkJLN3duaGQ2RzZ6LXJsb01JZVM3VS1WSGhMOXZGTDJrMnJWUUZxNXlvdHUxM0VRRFBYR2NrS3V5RHF2THpZWGktUFBRaW1VMnplTXFXN1psNGVRQmJzR3dpMjhwa0lueTVBMjBqUWx5YTFONlQ4eUljZ1Vmb0R3cGxZMnQ3THA5YXo2R05vSDJpMU1qbkFQSmlQdDN6Sm1wYXdMa0t2RDVzWDJRdmZXdFN3Z2kteW5ZUzN5emlfMA?oc=5",
@@ -3157,6 +3949,17 @@
     "score": 0
   },
   {
+    "id": "4f6d7e7bee04163b96615c2b",
+    "title": "Josh Cuevas or Tank Bigsby: Who Should I Start in Week 16? Fantasy Football",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUzR3YnUyV2FBc3gxTzY1bEpYVUp1OHVLOTMyN2x6V1U5Y2RzTnRMZkhlUF9IYkJ1SzNJVHI1MkczWGVnbXRsQ0EwUF9CS2plVTBvNHFXeXdXYmlZN0dMQkN3SkFLUlIzTndDM1Jnel9QZmgzSkVsaThxZWxSUUVmVnlYaFlDSzBDN0s0a2lORjVDLXkybmRsMzcyVHlUQ2ZNaWZmQl9HUHV3T1ZZWW9J?oc=5",
+    "published": "2026-12-24T00:15:31+00:00",
+    "description": "Josh Cuevas or Tank Bigsby: Who Should I Start in Week 16? Fantasy Football RotoBaller",
+    "source": "RotoBaller",
+    "category": "nfl",
+    "athlete": "Josh Cuevas",
+    "score": 0
+  },
+  {
     "id": "5ec276ebae41223bfd2c4fa2",
     "title": "Baltimore Ravens: Injury Report - Ravens vs. Browns (Wednesday)",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEJjc3lueFJFMVpVaGx5akNza1BSYVduOVZHdUJLOElnWWlWZl9OdnluT1JkRy1RbmVjSjFaZUF6MzM5RkdPMS01N0U4ZUlwT0IxMFBYNFl2NzBuR2E2M2RmMHYtenQycEt2U0c5aVpCYWZUZV9rUEZhUm1FZ1FvSV9WZm94b1hROTU5dWVaTHV2Y3JaMmc1VDlwY3VHNVoyREE?oc=5",
@@ -3166,6 +3969,17 @@
     "category": "nfl",
     "athlete": "Josh Cuevas",
     "score": 3
+  },
+  {
+    "id": "ea2c74f950303eeb5ef927eb",
+    "title": "En víspera de Nochebuena, hospitales reciben pacientes por afecciones respiratorias y dengue",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1FfRjhaQnpqMGxvZFdTVDBSUUpiSnV6bXNsTFY1OGc1d0ZtdXRpMzlNSXdMdkV5eXJEQTB4Q2xIaDFyVUdnT2RPcFJudHhWRGx6LW55eWlXdjhnaTh2bGZjVjRkVVVYd0lQTVR2M2hGVUg1QnRXMWEwOEJ4cDZmT1JNcWJ5Rms3cnptdG1udjc5MnJNZUkxSGRoOTNVdE9Gd2FiZEZ6SWF5Vlk0em1QU19BejRQYmJvUl9POE9oUTUwZExCZVByNUkyWS03UdIB0wFBVV95cUxPc0VTR3p1VE1JV19wM3Q3ZjNxRjMzY09VdkRIU0VHM3d6VE9NeURwMEgyUFozLVgxRXl5UXlyemY5bXRhc1JBYlItRUZRUGNQamNYczhxaXNCWDJadEVzdWJKZmFmdzVERG1fYURBTE4taUZSSHNSZWhtMTZpSlVWMS1Nd3h6bEZzZFMyZFFUUUNseE5LdjE2YTdWVU9DYmtJREJ5c0I0cmQ5Y1NRcUYzVnhhQjRvYnZCZV91Y3d5cEI2elJSbVBpeTFJWmV1Q0FxMU0w?oc=5",
+    "published": "2026-12-24T00:05:00+00:00",
+    "description": "En víspera de Nochebuena, hospitales reciben pacientes por afecciones respiratorias y dengue Diario Libre",
+    "source": "Diario Libre",
+    "category": "mlb",
+    "athlete": "Manuel Rodríguez",
+    "score": 0
   },
   {
     "id": "d343e7b54a2eb5bee801ea02",
@@ -3341,6 +4155,17 @@
     "source": "New York Post",
     "category": "nfl",
     "athlete": "Fred Warner",
+    "score": 0
+  },
+  {
+    "id": "c917713a42a29de221ecd9fe",
+    "title": "Técnico Universitario logró convencer a dos jugadores puntales de seguir en 2027 (FOTO)",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmFkRUFVMzdKRnByWjM1Sko1NThDQ3JfSnVQdXV4U2dfRDVuVnFuUlo2ZEVpUkNuMHRMT05yNVY3cTB5c1dNTm9xZ1Zqb2cxazFqMWdJTzFCd2FHVlhEenZ3cGdVbkFJMXF3T1pFc1ZKams4Yk05WTMxVTZHVjVOTjh6bXpSNU10TkNIQUdZTXpJV1FmcEtiTDlCOHdKWXNPVUxNRnRfUW9rYnBNaDlxVGVVajZZSkVKb1FIME5CVVNBQ2JlUGppdEh3?oc=5",
+    "published": "2026-12-23T22:49:25+00:00",
+    "description": "Técnico Universitario logró convencer a dos jugadores puntales de seguir en 2027 (FOTO) futbolecuador.com",
+    "source": "futbolecuador.com",
+    "category": "mlb",
+    "athlete": "Andrés Muñoz",
     "score": 0
   },
   {
@@ -3528,6 +4353,17 @@
     "source": "49ers Webzone",
     "category": "nfl",
     "athlete": "Fred Warner",
+    "score": 0
+  },
+  {
+    "id": "341ca30250ba1d1f2c7d7747",
+    "title": "Cameron Boozer Fantasy Outlook & Stats",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaVkxxcVZYTFRPMDhjSTZMRkJvOTRyel9ERzk1NFJHYUFpc1lLVTdnOXlHeVZBQ2t6cUNFTVMyZ3B0eHRQc3pyYm13UGQ5akxUczFzT00tRVBpbHhQRXlFNkc4bVNncHpf?oc=5",
+    "published": "2026-12-23T21:42:44+00:00",
+    "description": "Cameron Boozer Fantasy Outlook & Stats FantasySP",
+    "source": "FantasySP",
+    "category": "basquetbol",
+    "athlete": "Karim López",
     "score": 0
   },
   {
@@ -4144,17 +4980,6 @@
     "source": "InformaOriente",
     "category": "ufc_mma",
     "athlete": "David Martínez",
-    "score": 0
-  },
-  {
-    "id": "0a5fd05a33236d134a2ed7ce",
-    "title": "Técnico Universitario logró convencer a dos jugadores puntales de seguir en 2027 (FOTO)",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWxzcGlKNDVBdFNiQVVBRHFoNnlaNUJoQlJnMnp1YzRmemp0NUdUN0tHSDZKN21GM1FJS3o5SHlfTmtDWFF5cHoyWnUtRFZjS0MxZjViMmRLR3U4RXBmOEU0WnEtYVZwRzN5NHZzOEdLSzZ0RmJ1T0RZUEc4R0ljSG5WZHlaYldDci1ENC0wUFpFYm1fRnBILS1XY0Q5QlgxOUhwOTNIWW1CU01kWktTd2hZNnA?oc=5",
-    "published": "2026-12-23T18:31:00+00:00",
-    "description": "Técnico Universitario logró convencer a dos jugadores puntales de seguir en 2027 (FOTO) Yahoo",
-    "source": "Yahoo",
-    "category": "mlb",
-    "athlete": "Andrés Muñoz",
     "score": 0
   },
   {
@@ -7002,17 +7827,6 @@
     "published": "2026-12-22T20:12:51+00:00",
     "description": "Valtteri Bottas olvida rivalidad para rendirse ante Checo Pérez en Cadillac MARCA",
     "source": "MARCA",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "7fe8ad51b208a958c80fa187",
-    "title": "¿Cómo le fue a Checo Pérez en 2026 con Cadillac?",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0x2bDh1NWZ1dTM0QnM5bjIyaWxOeWxXM242VF9CZ09SRXFsdVhrdm9qcUNQRVBuMnlkSE1DMUtvSUFfMTMzYlJvek5nVTFfOFhUcTNJQTE1LWZReEZPelFiVGhMVVRmZ3IwX1hnQ0FEdUNwMW8zU2RGUEFkWWVJTVhRYzRYS0poa2F5N0F1cDZjRFFidHlNaEVFVGRCV0FWeGlvQg?oc=5",
-    "published": "2026-12-22T20:12:03+00:00",
-    "description": "¿Cómo le fue a Checo Pérez en 2026 con Cadillac? La Silla Rota",
-    "source": "La Silla Rota",
     "category": "formula_1",
     "athlete": "Sergio Pérez",
     "score": 0
@@ -20834,17 +21648,6 @@
     "score": 0
   },
   {
-    "id": "2ddeb8392f5511567f2dadfb",
-    "title": "Perez left ‘very concerned’ by lack of pace in Canada as he falls further off the championship lead",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUzNiWjhRbkZjOUdMZ1A0ai1zR2V1VDN5NERUeUtYTjd0VV9Ha3FwT2lNUVMzZHpIVGttQ1ZHLUNSYlBRN3RNNFNydUludU5jN1cwbHktTWRnMVVubHpXTzNqRGZhVGZMdU1WN1lxQVFSb0JUVG9Fdl82bmZBSGc1N0NLcnZPU1llODdaX05XenM0cHB3ZGZ5d0I1cHN0T0J3bTdNQnY5bkI5blRYSV9vN0tGemZFcXRwMk9wSktzdndWb1F1TEh2MXQzVmN6T0NFMU9EWnBkeXlTTzVmTGNERjZOcndMeXZETmNqc3pNYTlzenBJTHJudWpROA?oc=5",
-    "published": "2026-12-18T14:48:45+00:00",
-    "description": "Perez left ‘very concerned’ by lack of pace in Canada as he falls further off the championship lead Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
     "id": "1d1079a2fd36c8de51d0985a",
     "title": "¡Llegó el día! Isaac del Toro presenta su calendario 2027",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTENZNXlRSXhGTkJPVERjODUyWXdkdW9SODZmNHhWNEw2Q1pVaEI2MHNvNzFQM0NaY3hra1pray1JcGpJMktDU2hiUEtVb084Y2N4bkxQa291TmJHMHhtSUhsUUdONUJwYVREMmYyeVpyRnhCSWVueUpRZGxCNmtoRmdDTEY1WjMzS2dHWTZ3WlNJSDQ3X0E2U3RxSXFrTmRMMGdjM0U4cw?oc=5",
@@ -28169,456 +28972,5 @@
     "category": "boxeo",
     "athlete": "Canelo Álvarez",
     "score": 3
-  },
-  {
-    "id": "39970a1d1984b79b28f49699",
-    "title": "Checo Pérez teme que en la F1 haya pilotos de relleno",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmdfOXpxVG9oZXBSVldXcWlWX2FwX2ZJT2VNZ2pON0VnLW10QWRJSFYzY0tnNmV5X191TUdNWGZKUFlFTmk4T0VsU19WZVBJeHRJaERSUXUwczBVTEZKRTdVVGx2T09oVmFwNnRKMHAyT3RSdnhQckVwSVFGQmRVOC1MV011MjREaUMxbWswQW0zdmdPZ1VXOWwzeUM?oc=5",
-    "published": "2026-12-15T21:25:36+00:00",
-    "description": "Checo Pérez teme que en la F1 haya pilotos de relleno TUDN",
-    "source": "TUDN",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "42e739bc708da8d96e37d702",
-    "title": "Pérez Responds to the Criticism After His First Year at Cadillac",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbVFMWnV6SVE1U25OM0tjVHY0VGJJdWh1ZVBqbmlLNzhuMS1NUXRkVjJSZzA2ZDlLclVuREtOQkZfVmp4NEdTaHlmQVE3UVgwMHNhY0FDNl94b2xDbzQ1WkM1UlFGbkExVTJONHJual9DSHZaUzJqZ2FJRnkzU2NQaGp6RGdHQ01USHRnX0w4QkpGWks5NkNoNmsyYy1FdnJmYzRj?oc=5",
-    "published": "2026-12-15T21:02:09+00:00",
-    "description": "Pérez Responds to the Criticism After His First Year at Cadillac roundtable.io",
-    "source": "roundtable.io",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "6cb03d8b2bb9c200e52a74aa",
-    "title": "Salma Hayek y ‘Canelo’ Álvarez llegan a la lista corta del Óscar",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd29qS0l0REctWDV5cnJXWXB3Xy1oT3ctaGgtdDhXZE52Ry1sZFg4TThXZWNIcGJrWW5JaWJpWC1JRVpiZFJteGlJVjdGM0ZNUXdBeFIzLUNxQjRYUlk5NjFuREtVWG9GajJXbXBXeHlDRWRBTlhmQktaWndhRXVzUHJPSldmd3FEc2VXaWo4WnBUb1I0OExHZHk5QmFOTEhvc0dwNUdDdkk2RGRXT2VncE9XUUhham1pNHppZFFib2o?oc=5",
-    "published": "2026-12-15T20:45:53+00:00",
-    "description": "Salma Hayek y ‘Canelo’ Álvarez llegan a la lista corta del Óscar Notigram",
-    "source": "Notigram",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "2dbb9c75d778888545615359",
-    "title": "¡José Urquidy se va a Japón! El mazatleco no lanzará más con Venados en la temporada 2026-27",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVGo0c1E1REp4cThwV3ROYlJwNDVnSVlfSGZjR3pBRzZiMjhaTk5vbzVzR0pnTGVrNmRkdXVSNTdVb1RFVldXYVBPTE1sdXphUnFlSmJ1TnlHVzMtdFVWU00xVHZ5aVVaa0RQV2p4Y3BzbzB6NGlBUlJNRkxNaUFwNkhCcU5iQ001YkltN0lrdWhnczJhVUdoaHd4bUFLTmtLWEdNb0VKbWJydU8xcjJIQ2hvcV82dEUydkJlRUVPZEtOQzdFeUF5eEJ0NURTQW91SWxUb21WaWNHb2Q0?oc=5",
-    "published": "2026-12-15T20:44:12+00:00",
-    "description": "¡José Urquidy se va a Japón! El mazatleco no lanzará más con Venados en la temporada 2026-27 Debate",
-    "source": "Debate",
-    "category": "mlb",
-    "athlete": "José Urquidy",
-    "score": 0
-  },
-  {
-    "id": "a512c7eb618eacdc961608bf",
-    "title": "Cinta producida por chilenos sigue en competencia por el Oscar a Mejor Cortometraje",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQzZpanJ2VmFLSXVTYzhwNUlIS1ZMNlZhdXNIV2ladGFoUlRob0FFU3hRZVM5NXM0N2NkUTBQNUUwSktXd1dKMzlPUVYwT2k4Vkc0RjFfYTBoak5rc2Vvd3pFUUVXbzI0MFdkRENacEdERGIzbDJHY0VoRXAxRzlrZUZ5TkNXeEFET1JJQUpQcDlmT0tnX0hMbU9BU0t0Z0hNaFdJREJZdjRCTTZUUGtVcjVycE1jMEVZRFRSYVpDN2RJQdIB4wFBVV95cUxPM01fc0hCeVdjaHYwcHJ5a3ZLQjVZZ21BOHZEQlVvRVlYQVhrWGhiVU9VQ2dUNWxPQVBGS2NBOGFvRVdsdkNzcDNGampjY2o1bG9BNlpqbUtNaDVKNThidTRMd3pvRXYxQzRESUhPOFZxN1Fkb3VfQzBxa3BMc09NYzNnNGp3V0hUX1hsTFlKaFlJaEhrOFFEWHpuTXJWdVpjNUFMcDVhWkxwRkwxbHYtOXlSYXM2NHhTMjZVaXZabnNNVnFHVFJOclRBcFNWQng5aWVLbVdZMy1lTEZMSlFobFhmNA?oc=5",
-    "published": "2026-12-15T20:36:01+00:00",
-    "description": "Cinta producida por chilenos sigue en competencia por el Oscar a Mejor Cortometraje La Tercera",
-    "source": "La Tercera",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "c9d02d5afedc5c979904c42f",
-    "title": "Infantino reconoce a Memo Ochoa por acudir a 6 Mundiales, logro que comparte con Messi y Cristiano",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFhRNjlLMlVBcGdPajFhVjBWWGs0T2ZzVk4ycG5jLWtOeHpNamc4S21PTDhwUmhDTWNUcEEtVnRRZS1KX0N5Z09mQmJTSDNXVUdOZ2FxZHVCWUxNZEVuVXFrYVEyUm1BVjZoQnU4VHZHTnBOUkZnMnVXMURxYjhOVXlHN21KQ1M3QVZPZy1icmg1ZGlHTC1semZTbU9MTThLSUlwNUhMMFVMLVdRRk1oVUhFTnhOa1JXakNEamFBVkoyVjI5OGRTejFJaG1UZWZ6eFhudU1GWmFpVDl6WVFtU21YazR0akU?oc=5",
-    "published": "2026-12-15T20:32:00+00:00",
-    "description": "Infantino reconoce a Memo Ochoa por acudir a 6 Mundiales, logro que comparte con Messi y Cristiano La Jornada",
-    "source": "La Jornada",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "2fab50c280c46fb3f4f37039",
-    "title": "Video: Checo Pérez primer lugar de tiempo en la pretemporada de F1",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcV9WcFJPZ25laEFuSV9YREg3QV9YRVFrTzctQWFXY1dtOTQ1ZTg2MzlpN2RTcnZwb1pkMGkxNkthZHhGMGpyTWtJVzBXb3RSbk55TXhid09SRVJrczZGRHUwa1A0UmllcmtJMG4xXy1CX0pxU2R3ckJRdmMzcnduUHd6RlFmTXczalNXdmlBaGlSVFNlNXVkaDZqcEkxRzVnSXRsWl8tdGEzQTgx?oc=5",
-    "published": "2026-12-15T20:19:02+00:00",
-    "description": "Video: Checo Pérez primer lugar de tiempo en la pretemporada de F1 TUDN",
-    "source": "TUDN",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "bc30267f2ac03c5bed1fad3d",
-    "title": "Cadillac: dos ingenieros de alto rango salen del equipo, reporte",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1VaMzkyakZwSmo5d0VtUnhoN0thY0VhR1I1NlRFOEI1WWhNdm9lTmIzN2V6bkVzWldDM0IzZVpteFREVjNtcFdGaVBZQjlaQzB4dkNleGRBS19kXzBZYi1xM2NRWnM0YlhLUnZWQUdfMndfeDA2Ry1meE5jWGVfX05zMDZ1R0pMMWs4YkVPQjViVUZuVGpaaW94b1hJV1ZySWJzYUd4WlpZdzVxdVBJamVweElMamJa?oc=5",
-    "published": "2026-12-15T20:11:00+00:00",
-    "description": "Cadillac: dos ingenieros de alto rango salen del equipo, reporte ESPN Deportes",
-    "source": "ESPN Deportes",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "31947294db67ebb027ee8c3f",
-    "title": "Cadillac F1 lose Marc Hynes and Pat Symonds as Budkowski reshapes team",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81aUdOeF9aWG43cmhtQkw3X0kzWUpkVG9abi1NM216LTFxbmFHam82eWlPMGJmNWZpRjcwX3NOcFlTVnhCSGVDWjJQYkg3VU0?oc=5",
-    "published": "2026-12-15T20:03:00+00:00",
-    "description": "Cadillac F1 lose Marc Hynes and Pat Symonds as Budkowski reshapes team 懂球帝",
-    "source": "懂球帝",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "3953d42d157574fef049c2ea",
-    "title": "Cortometraje producido por chilenos sigue en carrera por los Oscar 2027: Ya ganó premio en Cannes",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU2NHWTNwc2ZYTkJWRURha1hnUnNjLTlBTFJwckY3djNjR0I5VmxyR3U3ZGZiWnl5S29uaFRmWjU4MEh2YS1TN3ZBQmozYno2akw0TXRWOGVzUkZLYkRjZkV0YWlqWnkybnctTERPMVVuS2ZxeXBxbkRlSG1PdUdnVHkyNmxBRk9sRFc0NGZPQ3dPaldEOURIdlRyTk1ONkRoUzJmWVJ0NGlSODRuMUNjZm9DM1I1UkJUSGRDeC1WaWUyUXNQ0gHKAUFVX3lxTE5TTS1tckozanJJWWRlMnRBck9VWGVicmRyWmtDLWFaa0JnWEYwQ1ZNNHB1V3ExNk9mSE9QRWVsWkk2MDBOR29USjgtZ2dlMkd4ODVhZ0E4Rmo1ejNOcGR3SEg2Y0dKOVR2RGZEUmJDbnFhc180REw2bUF5c0JsSnFMWHJHZmFhN05MZkVPSEE4YXFrMHVhXzlkOWxBTnlyN05KT0s5cVZkTTJwWUZGYzJnc2lXMkxweGM2R1NUcjF6ZDVHSlBvMGUtT1E?oc=5",
-    "published": "2026-12-15T19:59:00+00:00",
-    "description": "Cortometraje producido por chilenos sigue en carrera por los Oscar 2027: Ya ganó premio en Cannes Meganoticias",
-    "source": "Meganoticias",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "155cefe452b0af6fd3c9e6d4",
-    "title": "One injured, one arrested after shooting, deputies say",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONzUzR2F3VUhhT2lnWm8tMjNjNU5BM2doSU5paWVSTnpRem95cDFVa2o3em5IMENGZTZiTG1icGRWYzlpeUk4R2xHTGx5Q09hcGJxTWZKYk1reUhUUGEzQXZaQUNLazB5cjRBVHY1aUhNUHlQcmU5U1BpRWdWdl9rMDNIaldTQQ?oc=5",
-    "published": "2026-12-15T19:49:00+00:00",
-    "description": "One injured, one arrested after shooting, deputies say WYFF",
-    "source": "WYFF",
-    "category": "ufc_mma",
-    "athlete": "Manuel Torres",
-    "score": 0
-  },
-  {
-    "id": "0b4bbf04af1dc6da9d14835b",
-    "title": "Fury y Joshua quedaron exhibidos en Netflix: Canelo reunió casi el doble de espectadores",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUnBaOXNLazJ4ODlpa1VxUnk1MDljZmNfYWZHcnpRV3Vpb3RXdnV5dHNDc3BpRHRiZG5RaUw3UEowZzVsSE05SkVZTzFPSjJ6dWRvVVpOWTNiaTBTMWhtWUt1VWRjXzU4YnNzVDY3eHNURUQwRHBjSnZLcl9YeHUyanpGcmdNUWRGRzRHbU5jejRKVDBZSkFtcFl5RzY1cWkxbkthTTQyQ2tHQ05VSUNrQTBSLUtqeHU0Qi1hZjNoTFNrcktCWkHSAdoBQVVfeXFMT3FyZ2xKTUlPZW5jVTNkYzhZbnJRblpnOGpwek9oZGdETVowYXp2bnpZaFBOSHM0S1otaUo0aGFvU3U4N1AxM2hfNi0zS2F3VllqMjRzLXhHUVVuTjRnU2xFa2lwTFRJbXJQRmp2M3lLMTljTkJoZFVDcU1QeU9FajlkV19SUnZBNGUzTllqQnpCbXMwdjNPdmxnV0JMYThqc2R1T29iSGtoVHl6eXZqMlhwbG9hVFlGQ1IyUzBPeGF3dmpZNWQwNG9TUUR2bXJ3UDB6LUxvaXZ3M2c?oc=5",
-    "published": "2026-12-15T19:36:39+00:00",
-    "description": "Fury y Joshua quedaron exhibidos en Netflix: Canelo reunió casi el doble de espectadores Diario AS",
-    "source": "Diario AS",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "486ce0d750648abec4167d63",
-    "title": "Tienen Del Toro y UAE Cycling nueva imagen en 2027",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2lvZ1ZMcWNWV1lTZktBRXN4MTdEc1doX1JHSGZmYmZUTWRTU0JpSE5pSjBzSTRwQ25PbGxneVRuWlo5Zk0wU25EMUNuOGxERGNQQTlMVmI0Sm1IOVFWZnRIT0Z4RVBCLVBwZWtwUVZKbjJsY3pRVzR3aVhiXzJyNWhqRWdhZ2p6aDN0OA?oc=5",
-    "published": "2026-12-15T19:36:02+00:00",
-    "description": "Tienen Del Toro y UAE Cycling nueva imagen en 2027 Reforma",
-    "source": "Reforma",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "0a5f7dd0759c13fcb1e59475",
-    "title": "Retan a Canelo Álvarez para la revancha con Bivol: “Quizás no tenga ganas”",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjJKMmhLMDFNcWZqbW91RndWaXA0bEJQRWtDS2d0NHQ3RXRsSU1SS2ZibHI5YU1FLVFnWk5pbXRTcjNYcThXQklnbmdMX1REOFZ6NGtSSGNHTXI2TDlEeGZrS1FkV2FPWENGM2VkMjBjeVlqMGxjMDFwTlB5eVZ1Ym1JWkJENi1HNDRwQ0d2c3YwTHMwcjJ6eW1yVmxEbk1Bbk1J0gGjAUFVX3lxTE03X3djV2RTX1IyYk1SaGN5QzhRSWlmU3BhanNYT0F5RDh3bzc3dUx2R1VGMzAzaklQdDd5eVRSR0x3SGIwYUZ6NW0xRjctb0FUZ2tRZ2w3cExrS2Zfd3ZXSzlNbkE0VzlxeGlOVjBiMEpJeW9IMEVDMjU0dWZyY1JSOHdQR0ZlUUJRV2hTMXBmbkpsX180QkU5NEFFMHhhLW8xNzA?oc=5",
-    "published": "2026-12-15T19:35:59+00:00",
-    "description": "Retan a Canelo Álvarez para la revancha con Bivol: “Quizás no tenga ganas” MARCA",
-    "source": "MARCA",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "8f06a71043dbc073c8353b2b",
-    "title": "Estos son los podios de Checo Pérez en la F1",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSmZSR2N6cTYtY0pIVmo2THpxSng3a18xemZfZXRyWldhbENtaGUybmV0cjdJVEVtcEEteUpOQ1M2MnJqZ1J4dHlJeFp2RGlMcW5ZNVkzRVRtMm1wWDlYNHJQMXIxWE5BY2pCc0Jsa2NnSTZJWkFWQ2RaaHlERUpBUW4yRTU1TXl0aUZpLU5CYnI?oc=5",
-    "published": "2026-12-15T19:22:10+00:00",
-    "description": "Estos son los podios de Checo Pérez en la F1 TUDN",
-    "source": "TUDN",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "99367f07ad787a5eea94434f",
-    "title": "Juan Manuel Márquez aplaude que Canelo Álvarez siga abriendo puertas internacionales tras confirmar pelea en Japón",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb3d2MWRIVlpYdWJsMWs3QmxwNmhWUzZkdjJBU0NMeW8zV3VoM2hVTnhGeDZCTmVtUVdDZXNmRF9iYnBHZTJoc1lRM05jdlhSbm5CbUo5ZWJtYzdieTZzd0hKa1JWNHhtemlKZ3hKV29EM05pMm1HUHdoNTEwUUc5Z1BYOUloWGtlZnJKMG9XQ294a0hXY3c0MHdmSjVXdHczV2daU0RiZUVXNVNxa0VBdnAxcktJWnhWMkVsV3FTZkZmWDdmR2dzYzR1UHYtQVppS0VkSGFtWEI5cUZmdHBuT3BJVWJVMlF4MW9R0gHrAUFVX3lxTE9hRlZrUDlTUHJTQ3Rxb1pNUk1DaGtSTkhGcmhtZHNiT0R2eUlnbks3XzQxdkFrNnRDZUpkYzcxN2ZBMDEzTEM5Z0xIVF9oRFczdXQybV94dU9NS0MtLVVJS0EzRWRjckhhUFJtc0RMbmZoOUc1LVdKUGxEcHE3VkxsNnp2dDFuVTR4MXdxMWF1TUh4QVlRX0VIZFhKZ19PVTVUdTZadjdLamYzQ1huRHpyQlJjbEs3cXhwWS0xaWR6ZU1uZThYOTBZVnltUVpsVHZna2s4ZzZKbUtheWo5UFROSXNMMEt4VnhKc1k?oc=5",
-    "published": "2026-12-15T19:19:00+00:00",
-    "description": "Juan Manuel Márquez aplaude que Canelo Álvarez siga abriendo puertas internacionales tras confirmar pelea en Japón MARCA",
-    "source": "MARCA",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 2
-  },
-  {
-    "id": "1d1b5711163ce9fa0260cd9c",
-    "title": "Revived Paul Seixas rumours are the best argument yet for a salary cap",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRk83YWNxMkF6dXBvTVlHY2ludVVOdXlWV2RObDRXV2J3N2p5NjdJRkdLSl9VVXFXa0pfVmpkWC1PSERqN295amxhWHJteGlzczVxTVhUTEdXbDhZblZKUWJnN0dpcmVFdFNkTjhKeG4tYzZ5R3FmVWpIMHJ5NnYzNXRFN0pFX1JmM0poZzVGdy1FVFhrZTFkWW90N0FBaklKWFNEU1prZ215bkh0aTY2TTZR?oc=5",
-    "published": "2026-12-15T19:13:30+00:00",
-    "description": "Revived Paul Seixas rumours are the best argument yet for a salary cap Canadian Cycling Magazine",
-    "source": "Canadian Cycling Magazine",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "d82c3061f2c8001f401c77ea",
-    "title": "Falta de lluvias y escasez de jornaleros golpean el rendimiento del guandú en Palo Grande de Parita",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMlBMemNEWWNUXzk4TjdqdjVnQ2VYMkQxQVI4aHRjbHJZQ1N4eDBSLXk0OUl6Y2N3TThyR1lIeFJGbGI0Yy1LNVQ2Z25jT2w3N240M3ZWc3BJLWw3ckpLSER6NkhjWFZMMlJIeTgtRHlSWGNNUUdodVJINXJqYktvYkdFOGhvNnlnSE9vaE9hd1E2VktJaEtQUDhqRHlscGtRZllZRzh5UUpqaTNXR1VzU2VEakZiNWZzQWs3WTdYRlo3SWxxcVFSeHpnZFo1YlR4REJYcTVaek8tenBHSExQbGhpcTlydw?oc=5",
-    "published": "2026-12-15T18:50:12+00:00",
-    "description": "Falta de lluvias y escasez de jornaleros golpean el rendimiento del guandú en Palo Grande de Parita Panamá América",
-    "source": "Panamá América",
-    "category": "ufc_mma",
-    "athlete": "Raúl Rosas Jr.",
-    "score": 0
-  },
-  {
-    "id": "5f5b0f508791607ee8aea014",
-    "title": "Jake Paul quiere pelea con Mayweather y rescatarlo de la bancarrota: “Una de las peleas más grandes”",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0o0bk13WjlONnljNjBTOVQwN3kwbjE0dnM3V25Ldnp0MnRMbFBFSkRyTk1QNGh1VU14ZGZGSEpORy14WWpiR0pvMHk5RXhsVk0yZjk5TnRSSG41MmYwV25LdzFjUnJwcVY4Y2JWNlBfVzNHWmkzMGw5dWxLWDlWcl91UnZxa29SYVk3dVIzMVQtUmlhY3BWemlaUURpMHkxRXBKNlVCWWlLZy1IQUtPUl9MOVVnSFNZaGJpWUtwS19yX2duaU95a0pn?oc=5",
-    "published": "2026-12-15T18:48:00+00:00",
-    "description": "Jake Paul quiere pelea con Mayweather y rescatarlo de la bancarrota: “Una de las peleas más grandes” Izquierdazo",
-    "source": "Izquierdazo",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "b351fc4e77166588e6c976e0",
-    "title": "LMB: La regla extraordinaria que abriría la puerta a peloteros de Grandes Ligas si el lockout se extiende a 2027",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX2M1eHZEekVzdkhDdHFGRlp1cGNvYWRpdHhDZ0hFOU41Zkg2em9NREhqTmk2VFJ6dVRwQmJ6Qm9kY2dBRUR1bF9MRnFVLWktOUNQR3R6NTBmZDZaWDRuaFJ3cHdhVnR3SHh1cjZaUUduUUZ5UnBUUU8xd1lNRl9GVTZVazdZbk55MDZpekxkcDdYQXFvckFRdUdXNDJONzY4MXh0Y253RWw1OHhOa2tKeF9FRmZMWmxOaXhFamYyZHZ4cXB2YmE0Q0ZXM01RMlN6Y1hjMHZGSHZ0QzBfQU1GMkNCb1Z4UjNES3RyUlVrM2oyd9IB9wFBVV95cUxPbTNIcDRKUGpPN0Y1UnhEb0dVQ19MZXJQMGdWZWJLZVEzMUtVdWlEMTdrWU9QbjdKcVFlcTlZNXdLVGFfQ1JVQTBGOUpkbEctSTM4cVRNdW9ITjJSNXhjQmF6UTY5Q0hJS1FsMy1VNEdic2FfZ2c3VTUxRklVMkdkcnB2QUJqNEdyTUZqNHlzbFFFLTV6aGF1Q1d2NXlhaVN1Z05kN1lTQV9JN2xFMEdZNkNKYkxGa05aNUFkRnRXWDdvVjVaNi1Say1XQUlvX0tnV0Frakw3QjJ6dEFKWkFpWWNncllJVG01ZUo3U0tYeldCa25vYWx3?oc=5",
-    "published": "2026-12-15T18:43:00+00:00",
-    "description": "LMB: La regla extraordinaria que abriría la puerta a peloteros de Grandes Ligas si el lockout se extiende a 2027 Al Bat",
-    "source": "Al Bat",
-    "category": "mlb",
-    "athlete": "José Urquidy",
-    "score": 0
-  },
-  {
-    "id": "3f3198c8401ff86d0cdd6953",
-    "title": "Premios de los concursos de Cuartetas y Ovillejos",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONDZZclJfUk5TLTFmUDNzU3F0LUFFUDNlQ3ZScW1ONEF3d1FwYm1vbWtELTFZTmd5S2VIU2w0allnNG9GT0s2aUZSSlV4SklWYzlpa0NIUFpkSXJuM2RaRGRkX0hlaUhQaHkxUGJkamphalZ6SFE3N3daenhEV0RrSm9STEVqZG96Z0ZkOERuMWNQNlBWcURoZ3czX0I5bmtsNmZDV2pveGpNSnBPTHVhZE9pcW1zc3RqZG0tbk1RREFScUdGUXd6OUlkVHpPRklUNDEtaHlkU1hKT3MyaGNXSWVFTms5bTA?oc=5",
-    "published": "2026-12-15T18:36:00+00:00",
-    "description": "Premios de los concursos de Cuartetas y Ovillejos GuadalajaraDiario.es",
-    "source": "GuadalajaraDiario.es",
-    "category": "ufc_mma",
-    "athlete": "Manuel Torres",
-    "score": 0
-  },
-  {
-    "id": "7b4b22cd7b7970b06043e056",
-    "title": "La LMB permitirá hasta 6 jugadores de MLB para la temporada 2027 ante paro patronal",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS1A0ZHV4SlBncUsyUnJOd1RlMnoxazQwOUQ3b0FFWGlEMUgyNlpHRWM2WmsxcEF0dEhaX3J4SVhoa0J5MGtHemxBNHZJc0RoSFozSmFkQTh4bVY4X2JFSXg0bVh1eHhWWndOTTBZYkduN2hhS250VUlNVmVTaEZfdE1aa2xXTFRJYVVra1VZRWx5LUF4V0tNaHExdnNzRmR4VndJdG1RY0g2OGJQem56cTdXczFXdFJ3cHdrSzM3SmVJY0k?oc=5",
-    "published": "2026-12-15T18:28:41+00:00",
-    "description": "La LMB permitirá hasta 6 jugadores de MLB para la temporada 2027 ante paro patronal Los Noticieristas",
-    "source": "Los Noticieristas",
-    "category": "mlb",
-    "athlete": "José Urquidy",
-    "score": 0
-  },
-  {
-    "id": "26260c5427b70467d54fca4e",
-    "title": "Diabólico gol de ‘Chucky’ Lozano ante Empoli",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdU5EazB2Y0pkN2dQQ1d5elFleTl0RjljNncwbW5PbTJKdFpIcjFSM3hIME5iVVo2enF3enpPWmJoUU83Y2hpNkYySGxPYTRzSjdPaWJXQVBib2t6R0FtRTh5dTBPOGdJdWlUYXlXbkZEZkZJdTl1M1BHbjhlMXViaVVpVUpGaEJ3bWc?oc=5",
-    "published": "2026-12-15T18:25:30+00:00",
-    "description": "Diabólico gol de ‘Chucky’ Lozano ante Empoli TUDN",
-    "source": "TUDN",
-    "category": "futbol",
-    "athlete": "Hirving Lozano",
-    "score": 0
-  },
-  {
-    "id": "ffeb07970a5152fac70ea74d",
-    "title": "Cadillac: Equipo de carreras de F1 | Bottas, Pérez",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uQURQRmRVd1JHeGZrcFItc3pnOEw5V1l2c1F5UjlPOHJDb0ZKbGxfVHUzZXYtc3doOEJNN0tZTzFxRmdIdXJwZFJ3OEF3d2c1Uk0wRkRCbS0?oc=5",
-    "published": "2026-12-15T18:22:29+00:00",
-    "description": "Cadillac: Equipo de carreras de F1 | Bottas, Pérez Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "222b8cefd55a9949d27e4281",
-    "title": "F1: Checo Pérez dice que habrá que esperar hasta 2027 para ver los resultados de Cadillac",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTnNQWmJkT0pYblVkV3E2R1dWVEV4SjZCQ0QyM1NuTjFNTHVRV19qZldKY3FhMEJSaVBiYUFQRWNTTzV2UUdWdklYVmZuaTZ6MFZzaWQtUmdCbFozNjdIV2JNMW9tSHFPeW5xM213OWlaSUt1NmRfNjVHQ05uQUFfOU1JREY5YU11YnhOR3cyekJZTjVlcWpDQjNsS1ZBc21ZV21WWVIzUlRmMTFZVUVzTXlpdU5qT3VOZWFYaFFQUXdoZEtHVHlLdWUxV2VxaVh0aE1fSdIB2gFBVV95cUxNMC1IbjhwQ3R4SlFJZ3pMTWlxY3dENzlIRGdxa1phbkhDZkpuWTFjZnVpalFkbGxaMGpnOWNYc1hNemtkTVZBeFpkcEh5YnhRYlVqVkZRMjRFWFJMSFhfdVhzUkw1eTEwcjRnd2lOVDRnZkZRWUFhMURRSUJRMjYwWGdLOUVmSWhKSXJjdEJJSDRseVNqSkVPN3Q3R2tES01VSkNsVDBMa01FVTJRWkRFcm5YcG5VWVQxLUo5MHJ0cy1yMndtMjA5N1o0N2hXcGRPMzg5QWVDc3BUQQ?oc=5",
-    "published": "2026-12-15T18:03:00+00:00",
-    "description": "F1: Checo Pérez dice que habrá que esperar hasta 2027 para ver los resultados de Cadillac Al Bat",
-    "source": "Al Bat",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "f84c61904393621ef5ec4339",
-    "title": "Checo Pérez sube al Olimpo junto a Pedro Rodríguez",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVnpES3BwUkpVQVB5VndEUTVTRHZUYXFuR1B0N1I4NDhfcnhXM1hYa1hqTGhZWV9ydmVoZUo2S1Rzc0VNWGt0bGIwcmpWMWI2cTctRmxRbVdIVmVxczgwM0gycVdiUlF0UjhkNjdMeGR1dmx6SU12dnlBbmRPOWNrcG9VeEdmT3ZiMTJFY1RTanhXOWlNd2t0TQ?oc=5",
-    "published": "2026-12-15T18:01:27+00:00",
-    "description": "Checo Pérez sube al Olimpo junto a Pedro Rodríguez TUDN",
-    "source": "TUDN",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "3774f402aa8c859b81db02a2",
-    "title": "Animal Humane New Mexico raising funds with Spay it Forward campaign",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdV94OHV1SWh3MUpqTHJidUxtX012bmctVF9uY2Q4YTN2cnB0Vko4Z25fNzdWN0hVOGlDY3Blcmp2QVRIa2lHYkhXaVJIREdvR2ZRTWpjNGlBWXAxTW9yeERSc2ViZmdNak9TRTRFVVBPVGpqTUNhYTNqczZqZnJOMGdTaElVa3JyVENQNnh3?oc=5",
-    "published": "2026-12-15T18:00:16+00:00",
-    "description": "Animal Humane New Mexico raising funds with Spay it Forward campaign Yahoo",
-    "source": "Yahoo",
-    "category": "boxeo",
-    "athlete": "Isaac Pitbull Cruz",
-    "score": 0
-  },
-  {
-    "id": "84e8d8fea0cc386997d71645",
-    "title": "Eddie Hearn asegura que Dmitry Bivol está dispuesto a enfrentar otra vez a Canelo",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS2tEOWNkSTRJMmFHUncwR2UzVUowVUp4MzRkMlF2Q3pfOHpENlV4aFU3UGxMcEtxR3BTMXZ5MDV5cWo0c2x0akpyUmd5Zk83Smt3X1h1X19EWTJzZjRZbVN6bXNtUFJhVGxua0RaaVg2UjNVd0kyTG0xTkc0dWRaa1hpNkZqb3NPX3FKVUF1b0ZlMDU0Zl9tUVhYX3FtcTBjQ1Q5WVJxeG56QmhodjhJbXhIQUlwMDN1WV9yZm5RUi1VZXlNa0VTaVhGUWFHckdjSE9HaHRRajF1WDJRcFE?oc=5",
-    "published": "2026-12-15T17:59:37+00:00",
-    "description": "Eddie Hearn asegura que Dmitry Bivol está dispuesto a enfrentar otra vez a Canelo El Heraldo de México",
-    "source": "El Heraldo de México",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
-  },
-  {
-    "id": "0d26da37a4b2a6254fa25b24",
-    "title": "Colón: Mujeres cierran carretera para exigir entrega de apartamentos en Alto de Los Lagos",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSFpnd3NqRGd6bHB5Z1JMdUtiM0N6dEJER1N5TXJQaGdVd3EwX29EMFdmOG52Mnp5TldhSjk0ZThNMk5SX1B2NXJ2X3pqM21VVUprVzlqOEFVamdmUlNtU3JqNTd6RG9wN200Y2ctM3lIMUZmUFN6bm9VV1RNUEZXMlB6cXd3VVpadFhiOE90VmVReGxIbVFCOUlpRmZDOHh5bzBfSkdHdU83S2RNUDJHeVQzMDZGMHZrQnRKVVZ6NHhUbldMREd2OG1BNy10Zkp4M0ZJUDFfMA?oc=5",
-    "published": "2026-12-15T17:38:52+00:00",
-    "description": "Colón: Mujeres cierran carretera para exigir entrega de apartamentos en Alto de Los Lagos Panamá América",
-    "source": "Panamá América",
-    "category": "ufc_mma",
-    "athlete": "Raúl Rosas Jr.",
-    "score": 0
-  },
-  {
-    "id": "559358e5c5176156d8dc86fc",
-    "title": "Sergio Pérez: piloto de F1 de Cadillac",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OZXMybWJ0b0ZOSGkwTktfMUlpc3V3LXUxMTZtNmxSUWNncmI2SXhNV3JuOTB2dVBoS0dqU0d3RWlTbld0b2JyaGpkTzhOd1RBc0MxYm5iYk1ZbjF4aWNteA?oc=5",
-    "published": "2026-12-15T17:24:47+00:00",
-    "description": "Sergio Pérez: piloto de F1 de Cadillac Formula 1",
-    "source": "Formula 1",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "bc9f3c58b8105ddfadbd29fc",
-    "title": "“You Fired the Only Good Thing About Your Team?” – Fans React in Shock as Rockies Move On From Drew Goodman and Jeff Huson After Two Decades",
-    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQdUFORFhwSy0ydVhCdlhUaDB0S3lxNUtKamJuR2ZMUGJSeUJ1RWpGZVdaQ2ZuaWxtNnBnOE5fTG5JZXNPcTBJSmZHQmwtSER3SnE4Yk50dUw1MndRR0pVeEdBWVRDb0RCS0tfWldoeDNzRWl6SnhqUVZHMkhhU3pJdE5YTl80Qm9RMjg3ZmxhMkNaMmZXUWRjQ2JYeTJtczV4Zm9vR0tZejhpOVVXaG9ZR01mV0xpRzl2TUZGTUR0VUtYWk5aWTFqZ3pHYlV3elBWZVkwTmNhQjRaa01ZYkdTVjNCZ0M3VmtVNFlsUm4yeXZwZlRCV2VFZ0w4TUpPY0lCS2FJYVlKTS1nc1hqSGgwZFhJSXprU0F6U1ptRE9obldkV3FQdTBvVlVyVVZjX05Qc0E?oc=5",
-    "published": "2026-12-15T17:20:16+00:00",
-    "description": "“You Fired the Only Good Thing About Your Team?” – Fans React in Shock as Rockies Move On From Drew Goodman and Jeff Huson After Two Decades NewsBreak: Local News & Alerts",
-    "source": "NewsBreak: Local News & Alerts",
-    "category": "mlb",
-    "athlete": "Patrick Sandoval",
-    "score": 0
-  },
-  {
-    "id": "27fc90ea6931baf7a51e4c10",
-    "title": "Messi gana el MVP de la MLS por tercer año consecutivo",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWduUmFwSDJIeXpVSTFqSlVzWEFhMWpSSXBvdVFzLXJKSzBvT2JteTJEbG5GX2tVOE5UcEdIV0Q4R2MxTGVreEVSUV8zSnRBdXgwZG9mODd1ZDNISkVEY2VseGdRWGZHejhPbUpLTjR1XzgtLWxramdxSlJhRkU0QXBxUy1RWWJxR1IwRUxMTmctUQ?oc=5",
-    "published": "2026-12-15T17:15:59+00:00",
-    "description": "Messi gana el MVP de la MLS por tercer año consecutivo La Noticia Regional",
-    "source": "La Noticia Regional",
-    "category": "ciclismo",
-    "athlete": "Isaac del Toro",
-    "score": 0
-  },
-  {
-    "id": "c5864f8313f1308287210199",
-    "title": "No seguirá Hirving Lozano en el Napoli",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnVha2JPXy1VSXF3aF9HWmNZd09fWFRVWjVnT2hfNlh5RTRBR1VfOEpKdmw3MU54U0ZVamtTUU0wdXFnV3d3cHhKUExmN3hkZURDaDZ6aG5lZU8zNjFmV3RyM3I3R3hFUTUxOC02UmpvaHotUWFnQjhJMk9QNHdhNU1mbEM?oc=5",
-    "published": "2026-12-15T17:15:26+00:00",
-    "description": "No seguirá Hirving Lozano en el Napoli TUDN",
-    "source": "TUDN",
-    "category": "futbol",
-    "athlete": "Hirving Lozano",
-    "score": 0
-  },
-  {
-    "id": "88fadcf4a7a8794f4c0887b9",
-    "title": "¿Por qué Karim López no viajó a México para jugar contra los Capitanes CdMx en la NBA G League?",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9xdFlNcGw0TnhGRlVvN3Y1bnlyNW0wWlV1NkV5ZFE4amU3YmRpaWowS01MVHBzR0lIenl6N1NCRUw5TGVwanV3X3ZTUlRVempYcTRhYnNubEhNTk1kVzRGa1E1UnExQkxFUkFPbktOeGpqRlN4SGF2M2l3YVA0TFBVcXNxMUVDSEFzRTgtR0dPSFJXMDRpMDRSNNIBmwFBVV95cUxOd2J5NTNHU0hrLXdPNFdGcmRvQnFPanl0TlNmaHNULVlxc25yTzVvWXE2cE9TTlBPTnpfSTZJNHhqVXNTengxdGpiSzNldjh2X2F5WmllX1lBWm16bWZmTFgtVklwdjJYMGNZVURVUjRyNXpQQVF1cFJoaHVJNmF3SGQ2dkdwZXFMS1VhTVBpSXdCdWhzdjdrd3g4cw?oc=5",
-    "published": "2026-12-15T17:14:00+00:00",
-    "description": "¿Por qué Karim López no viajó a México para jugar contra los Capitanes CdMx en la NBA G League? Telediario",
-    "source": "Telediario",
-    "category": "basquetbol",
-    "athlete": "Karim López",
-    "score": 0
-  },
-  {
-    "id": "639fbfcb02095710febb1f6b",
-    "title": "Cadillac hace inesperada limpia de dos peces gordos y claves para la vuelta de Checo Pérez a F1",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObzJ1ZjNuZFhBY1lxdW90STdUVTlfZl9HbGxaRUJETFFQQW1vb25Xd3lVX2JaRVZGZW5YRDNwbF9VX3lMRnFzbVFfelNEY1kzZGxzNFVzWW5aWG9xVzFwdnVlV1dJVXlkTFEzSXVDWFI4d2t1d010UmpGRnRYNU51SHh5enRwY2I1bU4weGVSNThSeHFkZjVPMGkyaVpkOGtDUTRxc1FJbEVtY0IxLS1OelAyN0hrNF9PdzdkSHhrUVA5clJIblJDbdIByAFBVV95cUxNd0U3ZWJ1RDFNYWMwRTZVdFd5V2NCOEZ3NUhqTDVfU2YwUVY2SVBwUEtsRXRBS1k0ZUxVNTNQUlJPV1diNVQ5dEttenBFMWZMb2NkM3pnWnhQdE5tdlJVbG10Tk9hNmIyNzBkZEZnUnFlbnF0cmFrLWNWQ3NsR2RMM3BzTllUTW5iWEpTWmhQaWQxdGZVVnkxakd5aDBJeG5kUmdNLTQ4V1B6RnFvSFllMFdXVC13UHhHNFE2UkJEWUViY2JweHVmbg?oc=5",
-    "published": "2026-12-15T17:09:00+00:00",
-    "description": "Cadillac hace inesperada limpia de dos peces gordos y claves para la vuelta de Checo Pérez a F1 MARCA",
-    "source": "MARCA",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "79c80ded1450299d86e20b59",
-    "title": "La noticia que todo mundo esperaba de Checo Pérez, más cerca que nunca",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDhuaDFlSFhrWm9WWXl3MkFmazZxVjI3QURBWXI3YTZIa3ZJLWUxcTBpdmlSRWpnRUZaTlZrNDlUR1BaejVjdUwyTmNmNDhFVlYwaTRFTm1MMTJpclZIZEtSODZqYVBGWDhvVXFhRndGbmZiUV9Sa2M0Z1Rzc1k4YVdfNDhlQ0RaTU14Vjl4eUhiZk5RcHkxQlRYVGNyUGNoUjFLNG92eDBwN3lYMFJpMXJB?oc=5",
-    "published": "2026-12-15T16:53:34+00:00",
-    "description": "La noticia que todo mundo esperaba de Checo Pérez, más cerca que nunca TUDN",
-    "source": "TUDN",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "e2af2851d4ffd33e037da47c",
-    "title": "'La bola negra' arrasa con 20 nominaciones a los Goya",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGs2OGlHb3dZb1hUSkJoVW1uQ3RvM1ROR1d5WVlmUFJoamxWcDFud1QxMEtKalNrUFhkaUtKWGZkQXJiNk9fUS1hTC1tLXdSemZFQU5Bdld2dkpsUG44TkRPTWY5WjFBbi1QQ2RlOFM4ZmtRVFNONm8wTmRLalFta2ZPeHYzdXZxVUg0dnVGLWR6SUprQ0VRalhvcF96WG5WTi1uZklkTzRqcnpZbnJvZnFLb1BKVk1UUV9kenlKbE8ycmJBb3FhSlBHbjRnQk55YXBR?oc=5",
-    "published": "2026-12-15T16:50:09+00:00",
-    "description": "'La bola negra' arrasa con 20 nominaciones a los Goya El Día de Valladolid",
-    "source": "El Día de Valladolid",
-    "category": "formula_1",
-    "athlete": "Sergio Pérez",
-    "score": 0
-  },
-  {
-    "id": "5fc67bcf5fa03660f6ccc535",
-    "title": "Michael Magnesi Brings Joy to Children and Teens Through WBC Cares",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnpuODVxRFgzaHlrYTJLd25Sel9wZk16ak1VV0w1eTFvU2dyTGVBLWJ3c2t2OTJDLWNlaU5pNjR1endlUWJXa3dnbWZ4R1A2YmdzeUNGbkFDdC0zZ3NyOFZka0FFcUl4eE5KaUw3MWg0MGZRM1UxdHZ3Q3lBRnBGZGw3WC1Ha1l4ZnlMRkVGTUlfTkZ1M0NB?oc=5",
-    "published": "2026-12-15T16:43:03+00:00",
-    "description": "Michael Magnesi Brings Joy to Children and Teens Through WBC Cares World Boxing Council",
-    "source": "World Boxing Council",
-    "category": "boxeo",
-    "athlete": "William Zepeda",
-    "score": 0
-  },
-  {
-    "id": "164d374a5103f261df6c01bd",
-    "title": "'No basta con jugar bien': Tras perder Final, Milito tiene exigencia de corona en Guadalajara",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdmZOc1BTaHcwLVk5bjQ1TkhZd0Ntb0pfMmF0SlpGN0x2aVI5T0xVdDYzYTB2R0xyZmlpSG1IY0ZKb25XUHdvd3FTcW4yQ3YzSWFOVUhSRVZ5NWxOOGFJUHFIcWxrTnZVQmJHQjhvTHFWbVpwVkNIUF9tY3NsVWJLTWR1bkxyZVZmc3B6RGxfYWpzX1FhRUd4OFFLbURNMGhLSHpHQ0xkTTh0dGx1YVp2S09VZkI0Y05oNl9RNUMzZllRSGMxTFJVai1DakViMkN3OTFMYzZHMA?oc=5",
-    "published": "2026-12-15T16:35:00+00:00",
-    "description": "'No basta con jugar bien': Tras perder Final, Milito tiene exigencia de corona en Guadalajara Plano Informativo",
-    "source": "Plano Informativo",
-    "category": "futbol",
-    "athlete": "Javier Hernández",
-    "score": 0
-  },
-  {
-    "id": "9269a17570edd20de7fa8700",
-    "title": "Ryusho Endo and Rento Miyazawa capture WBC Youth world titles in Ichinomiya, Japan",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHRsQ1UtZWNxUHR6cC1kYUpWTGMtN29LYUNkRF9oOUpqcHVNSF9QUUZtYWd4TnBHNHZCcExidXZnWHE5RldxU2J2NHBmaXRFZzBuSlFMNE0wN3VGdnZVMjdFdG9oVHI3OUYyNURRVmJ4dzl3ZmxDUGtJZy0wNlpHeUFwQmw0MVNON3VmVzZDV2l5YnMweWRMSTdOTmZJNkJMNnhnOEh4U0Yyek0?oc=5",
-    "published": "2026-12-15T16:34:10+00:00",
-    "description": "Ryusho Endo and Rento Miyazawa capture WBC Youth world titles in Ichinomiya, Japan World Boxing Council",
-    "source": "World Boxing Council",
-    "category": "boxeo",
-    "athlete": "William Zepeda",
-    "score": 0
-  },
-  {
-    "id": "07bffd391d2db9448d4f6021",
-    "title": "Aseguran que Canelo Álvarez tendría revancha con Bivol: qué falta para concretar la pelea",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNalk2Mk5rUHFYQ3pSQ3NaNnVVV25jOGEwajB4N3cyTXowSUtmNVlCRHV4SjBIRFR4MllmUDFuREVtS1hSSVdTOTJFMzU4LUhNWGpuVkNycjZBdlZENTR4WERiUjY0aklPY2R1N2JBX3h5d0s4bENNQ1U4UlB5Yk93UnJ0bnFXcDVxVGEwTEktMU5jdEtCeWZSYWRLcmI5SE9hc2NKYlFXeW5FSHlVZkRtU1NvbzVjSzFsd291UmUxOTE4dTFhblFCMHFzb9IB5gFBVV95cUxQdmRybnlWcTZYdVdKVjlDLXVEdlo0MVIyVkQ5cW9BeVJTckpFZHl1VmtmR0hVQWl5RFlXakdmZlRUWlBlSEZEajdpa1g0TTdDT1FuX2pGRnEtNjhKRnJYTEJtem1abFFoWWNNeTl6dFg5a3ZHazZacmxLYUNvazJzd1VzaVZmSG1KeDNqMGtRTTdFRTl2bGt4c1haWF9BUV9mY3FjRE83eWdta09yanZVTC1XVU5xdlJvRVdSaFhNQVN1ay03TkFucXBmMktHODUyRzlWcVVtbUlub2U2V0o3aE8yMjFhdw?oc=5",
-    "published": "2026-12-15T16:34:00+00:00",
-    "description": "Aseguran que Canelo Álvarez tendría revancha con Bivol: qué falta para concretar la pelea Infobae",
-    "source": "Infobae",
-    "category": "boxeo",
-    "athlete": "Canelo Álvarez",
-    "score": 0
   }
 ]
